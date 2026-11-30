@@ -2,6 +2,19 @@
 
 Versions follow the plugin version in `.claude-plugin/plugin.json`.
 
+## 1.38.0 (2026-11-30)
+
+- New skill `seo-practice` (8 chapters): search intent and keyword research, choosing and prioritising keywords, content and on-page, site structure and internal links, technical SEO and indexation, link building and outreach, measurement and audits, errors and risky practices.
+- New skill `local-seo-and-service-sites` (7 chapters): business listing and data consistency, reviews, service and area pages without duplicate content, citations and local links, structure of a service-business site, measurement with grid rank maps, risky practices to refuse.
+- New skill `conversion-and-paid-growth` (8 chapters): diagnosing a site that does not convert, offer clarity and landing pages, calls to action, forms, trust and tests, persuasive copy, funnels and email, paid advertising and return, e-commerce, mistakes.
+- New skill `ai-assisted-content-and-automation` (8 chapters): prompts and context for writing, brand voice and reusable instructions, research and source verification, pipelines with approval gates, no-code automations and agents for publishing, synthetic media with consent, security of keys and data, errors and risks.
+- New skill `client-acquisition-and-service-offers` (8 chapters): niche and offer, packages and recurring revenue, finding clients, audits and proposals, sales calls and objections, onboarding and communication, international clients, mistakes and shortcuts to refuse.
+- New skill `small-agency-operations` (7 chapters): hiring and evaluating, delegation and documented processes, culture and accountability, community and events as a channel, founder-led content with cautions, growth, margins and acquisitions, common mistakes.
+- New skill `youtube-channel-growth` (8 chapters): niche and channel promise, ideas and keyword research, titles, thumbnails and packaging, hooks and retention, production routine, metadata, chapters, playlists and reuse, email list and monetisation, errors and dated facts to re-check.
+- `geo-ai-visibility` gains ch09-ch14 (query fan-out and citable content, third-party mentions, measuring AI visibility, from visibility to conversion, risks and safe workflows, site architecture, indexing and local surfaces); SKILL.md, cheatsheet, glossary and patterns updated.
+- `software-architecture` gains ch26 (physical and safety-critical systems: redundancy, staged testing, simulation, isolation of the critical core, levels of autonomy); `physics-and-math-ideas` gains ch11 (physical limits in engineering and measurement).
+- README skill count 50 -> 57, plugin and marketplace versions bumped. Theory only, source-free; figures that practitioners claim are marked unverified and risky tactics appear only as risks with a safe alternative.
+
 ## 1.37.0 (2026-11-26)
 
 - New skill `vintage-electronics-repair` (8 chapters): triage and used-unit evaluation; safety reasoning and when to stop; tape transports and VCR mechanics; power supplies and electrolytic capacitors; hi-fi audio; analogue video and CRT; retrocomputers and decommissioned servers; test gear, 3D printing and laser cutting for spares. Contested practices are labelled; mains and high-voltage work is handed to a qualified technician.

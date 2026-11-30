@@ -8,7 +8,7 @@ argument-hint: [system, problem, trade-off, or chapter number]
 ---
 
 # Software Architecture
-**Chapters**: 25 | **Corpus**: ~126 theoretical transcripts | **Generated**: 2026-11-14
+**Chapters**: 26 | **Corpus**: ~126 theoretical transcripts | **Generated**: 2026-11-14
 
 ## Role and Boundaries
 
@@ -61,6 +61,7 @@ Diagnose before prescribing: ask for the product, the scale (users, requests, da
 | Entity-group consensus, multi-row transactions on a weak store, globally distributed SQL, cloud-native SQL, blob store | [ch23](chapters/ch23-real-systems-iii-transactional-and-cloud-native-stacks.md) | ch21, ch14 |
 | Bloom filter, distinct counts, LRU/LFU eviction, scan-resistant cache, hash table growth | [ch24](chapters/ch24-probabilistic-and-cache-data-structures.md) | ch06, ch04 |
 | Serving an LLM: weight memory, quantization, KV cache | [ch25](chapters/ch25-serving-llms-memory-and-quantization.md) | ch10 |
+| Staged rollout and test ladders, independent redundancy, simulation, kill switches, autonomy levels (lessons from physical systems) | [ch26](chapters/ch26-engineering-physical-and-safety-critical-systems-lessons.md) | ch03, ch15 |
 | Pick a database; Bitcask-style store; inverted index; log replication; exactly-once; stream processing | ch04 4.15-4.17, ch07 7.17-7.19 | ch22, ch23 |
 | Quick lookup | [cheatsheet.md](cheatsheet.md), [patterns.md](patterns.md), [glossary.md](glossary.md) | |
 
@@ -109,6 +110,7 @@ Diagnose before prescribing: ask for the product, the scale (users, requests, da
 23. [Real systems III: transactional stores, cloud-native SQL and blob storage](chapters/ch23-real-systems-iii-transactional-and-cloud-native-stacks.md)
 24. [Probabilistic and cache data structures](chapters/ch24-probabilistic-and-cache-data-structures.md)
 25. [Serving LLMs: memory and quantization](chapters/ch25-serving-llms-memory-and-quantization.md)
+26. [Lessons from engineering physical and safety-critical systems](chapters/ch26-engineering-physical-and-safety-critical-systems-lessons.md)
 
 ## Topic Index
 
@@ -181,6 +183,10 @@ Diagnose before prescribing: ask for the product, the scale (users, requests, da
 - **Sharding vs partitioning terms** → ch05 5.15
 - **Spanner-style commit wait, safe time, leader lease** → ch21, ch23
 - **Wide-column store (tablet, root tablet, compaction)** → ch22
+- **Dissimilar redundancy, independence of backups** → ch26.1
+- **Test ladder, staged rollout, abort rule** → ch26.2
+- **Simulation, digital twin, validating a model** → ch26.4
+- **Autonomy levels, human responsibility, kill switch** → ch26.6, ch26.9
 
 ## Related Skills
 

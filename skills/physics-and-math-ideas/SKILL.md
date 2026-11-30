@@ -8,7 +8,7 @@ argument-hint: [concept, paradox, claim, or chapter number]
 ---
 
 # Physics and Math Ideas
-**Chapters**: 10 | **Corpus**: ~34 theoretical transcripts | **Generated**: 2026-11-14
+**Chapters**: 11 | **Corpus**: ~34 theoretical transcripts | **Generated**: 2026-11-14
 
 ## Role and Boundaries
 
@@ -46,6 +46,7 @@ Diagnose before explaining: ask who the explanation is for (level), whether the 
 | Infinity, continuum hypothesis, Turing, halting, NP-completeness, Kolmogorov complexity, computer proofs | [ch08](chapters/ch08-infinity-computability-formal-limits.md) | ch09 |
 | A paradox: what is wrong with it, and what did it lead to | [ch09](chapters/ch09-paradoxes-and-how-to-use-them.md) | the relevant chapter |
 | "Is this claim established or speculative?" | [ch10](chapters/ch10-established-vs-speculative-checklist.md) | `scientific-thinking` |
+| Applied limits: energy chains, wind and solar ceilings, fibre, satellite timing, blind analysis, decoherence in quantum computers | [ch11](chapters/ch11-physical-limits-in-engineering-and-measurement.md) | ch02, ch06 |
 | Quick lookup | [cheatsheet.md](cheatsheet.md), [patterns.md](patterns.md), [glossary.md](glossary.md) | |
 
 ## The Core Principles (recurrence order)
@@ -75,6 +76,7 @@ Diagnose before explaining: ask who the explanation is for (level), whether the 
 8. [Infinity, computability and the limits of formal systems](chapters/ch08-infinity-computability-formal-limits.md)
 9. [Paradoxes and how to use them](chapters/ch09-paradoxes-and-how-to-use-them.md)
 10. [Established or speculative? A checklist](chapters/ch10-established-vs-speculative-checklist.md)
+11. [Physical limits in engineering and measurement](chapters/ch11-physical-limits-in-engineering-and-measurement.md)
 
 ## Topic Index
 
@@ -111,3 +113,10 @@ Diagnose before explaining: ask who the explanation is for (level), whether the 
 - **Strings, extra dimensions, landscape** -> ch07.5
 - **Turing machine, universality** -> ch08.5
 - **Dichotomy paradox, limits, calculus origins** -> ch09.4
+- **Betz limit, wind power scaling** -> ch11.2
+- **Blind analysis, independent experiments** -> ch11.6
+- **Energy carriers, hydrogen round trip** -> ch11.1
+- **Satellite positioning, timing error, relativistic correction** -> ch11.5
+- **Solar-cell ceiling, tandem cells** -> ch11.3
+- **Total internal reflection, fibre versus radio** -> ch11.4
+- **Quantum computers, decoherence in practice** -> ch11.8

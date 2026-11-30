@@ -171,3 +171,7 @@
 **Write amplification** - physical writes caused by one logical write (ch04)
 **Write-ahead log** - journal forced to disk before data pages, used for commit and recovery (ch14)
 **Zombie** - a node or producer revived after being replaced, still acting on old beliefs (ch21, ch07)
+**Abort rule** - predefined condition that stops a staged rollout or test (ch26)
+**Digital twin** - validated model of a real system used to test changes at no cost (ch26)
+**Dissimilar redundancy** - backup that uses a different method or source, so one flaw cannot take out both (ch26)
+**Test ladder** - sequence of increasing-risk test stages, each with a pass criterion (ch26)

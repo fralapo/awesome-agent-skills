@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://github.com/fralapo/awesome-agent-skills/stargazers"><img src="https://img.shields.io/github/stars/fralapo/awesome-agent-skills?style=for-the-badge" alt="Stars"></a>
   <a href="https://github.com/fralapo/awesome-agent-skills/commits/main"><img src="https://img.shields.io/github/last-commit/fralapo/awesome-agent-skills?style=for-the-badge" alt="Last commit"></a>
-  <img src="https://img.shields.io/badge/skills-50-2ea44f?style=for-the-badge" alt="Skills count">
+  <img src="https://img.shields.io/badge/skills-57-2ea44f?style=for-the-badge" alt="Skills count">
   <img src="https://img.shields.io/badge/agent%20skills-SKILL.md-5A67D8?style=for-the-badge" alt="Agent skills format">
   <a href="https://github.com/fralapo/awesome-agent-skills/actions/workflows/validate.yml"><img src="https://img.shields.io/github/actions/workflow/status/fralapo/awesome-agent-skills/validate.yml?style=for-the-badge&label=checks" alt="Checks"></a>
   <a href="LICENSE"><img src="https://img.shields.io/github/license/fralapo/awesome-agent-skills?style=for-the-badge" alt="License"></a>
@@ -44,7 +44,7 @@
 
 ## What's in here
 
-50 skills. Each is one folder with a `SKILL.md` (frontmatter plus workflow) and deeper material next to it (`references/`, or `chapters/` with a cheatsheet, patterns and glossary). The agent matches the `description` field against what you ask and loads a skill only when it is relevant, then opens only the chapters the task needs.
+57 skills. Each is one folder with a `SKILL.md` (frontmatter plus workflow) and deeper material next to it (`references/`, or `chapters/` with a cheatsheet, patterns and glossary). The agent matches the `description` field against what you ask and loads a skill only when it is relevant, then opens only the chapters the task needs.
 
 ### Design roles
 
@@ -76,6 +76,13 @@ Four roles that hand work to each other instead of overlapping: idea, direction,
 | [`geo-ai-visibility`](./skills/geo-ai-visibility/) | Getting cited by ChatGPT Search, Perplexity, Google AI Overviews, Copilot and Gemini: the founding GEO research, how generative engines retrieve and rank, optimisation techniques, measurement tools, an audit checklist, entity GEO for local service businesses. | `geo`, `ai visibility`, `llms.txt`, `audit <url>` |
 | [`pricing-and-sales-negotiation`](./skills/pricing-and-sales-negotiation/) | Pricing and selling for freelancers and small studios: value-based pricing, cost bids, option ladders, discovery calls, objections and discounts, retainers, raising rates, when to walk away. | `quote`, `proposal`, `too expensive`, `raise rates` |
 | [`freelance-designer-ops`](./skills/freelance-designer-ops/) | Running a freelance design practice: scoping and timing, a buildable Notion workspace with hour-tracker formulas, time blocking, winning and onboarding clients, presenting work, portfolio and content. | `freelance`, `notion workspace`, `hour tracker`, `find clients` |
+| [`seo-practice`](./skills/seo-practice/) | Classic SEO method: search intent and keyword research, prioritising keywords, content and on-page, site structure and internal links, technical SEO and indexation, link building with safer alternatives, measurement, audits and client reporting, and the myths and risky tactics to avoid. | `seo`, `keyword research`, `on-page`, `indexing`, `link building`, `seo audit` |
+| [`local-seo-and-service-sites`](./skills/local-seo-and-service-sites/) | Getting a local service business found: business listing and data consistency, reviews, one page per service and area pages without duplicates, citations and local links, site structure, grid rank maps and measurement, and the risky practices to refuse. | `local seo`, `map pack`, `google business profile`, `service area pages` |
+| [`conversion-and-paid-growth`](./skills/conversion-and-paid-growth/) | Turning visits into enquiries and sales and buying traffic profitably: diagnosing a site that does not convert, offer clarity and landing pages, calls to action, forms and trust, persuasive copy, funnels and email, paid advertising and return, e-commerce checkout, and the mistakes to avoid. | `conversion`, `landing page`, `funnel`, `paid ads`, `checkout` |
+| [`ai-assisted-content-and-automation`](./skills/ai-assisted-content-and-automation/) | Producing and distributing content with AI safely: prompts and context, brand voice and reusable instructions, research and source verification, pipelines with human approval, no-code automations and agents for publishing, synthetic media with consent, security of keys and data, and the main risks. | `ai writing`, `content pipeline`, `automation`, `brand voice`, `approval gate` |
+| [`client-acquisition-and-service-offers`](./skills/client-acquisition-and-service-offers/) | Finding, winning and keeping clients for a digital or creative service business: niche and one clear offer, packages and recurring revenue, outreach, referrals and marketplaces, audits and proposals, sales calls and objections, onboarding and client communication, international clients, and the shortcuts to refuse. | `find clients`, `service offer`, `proposal`, `retainer`, `sales call` |
+| [`small-agency-operations`](./skills/small-agency-operations/) | Running and growing a small agency with a team: hiring and evaluating, delegation and documented processes, culture and accountability, community and events as a channel, founder-led content with cautions, margins, retention and acquisitions, and common mistakes. | `agency`, `hiring`, `delegation`, `agency growth` |
+| [`youtube-channel-growth`](./skills/youtube-channel-growth/) | Starting and growing a long-form video channel for a creator or a client: niche and channel promise, ideas and keyword research, titles and thumbnails, hooks and retention, production routine, metadata, chapters, playlists and reuse, email list and monetisation, and dated facts to re-check. | `youtube`, `channel growth`, `thumbnail`, `retention`, `video seo` |
 
 ### Image, video and motion
 

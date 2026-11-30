@@ -63,3 +63,29 @@
 **WebMCP** — an emerging 2026 standard for exposing a site's functionality as MCP-style tools so AI agents can interact with it actively, part of the broader "agent-readable web" landscape alongside llms.txt (Ch3).
 
 **Zero-click search** — a search result where the user gets their answer without clicking through to any website; the dominant outcome in 2026 (64.82% overall on Google, up to 93% with AI Mode), making citation/mention the new success metric instead of click-through (Ch2, Ch5).
+
+## Added terms (chapters 9-14)
+
+**Cited but not recommended** — a visibility state in which an engine uses a page of the site as a source but does not propose the brand as an answer; usually a positioning or comparison-content gap (Ch11).
+
+**Cost-of-gap business case** — an explicitly labelled estimate of revenue lost because a brand is absent from purchase-intent answers: demand x share answered by AI x share without the brand x request and close rates x order value x winnable share (Ch11).
+
+**Dark traffic (AI)** — visits and demand influenced by an AI answer that analytics cannot attribute (no referrer, later branded search or direct visit); partly recovered with self-reported attribution (Ch11, Ch12).
+
+**Decision page** — a page that states what an offer is, for whom and not for whom, cost, alternatives, honest limits and the next step; the page type that continues an AI recommendation (Ch9, Ch12).
+
+**Found but not cited** — a page that an engine retrieved but did not use in the answer; points to extractability or relevance problems (Ch11).
+
+**Hyperlocal vs efficient structure** — two page plans for service businesses: one page per service in each area, or broader service pages with a local section (Ch14).
+
+**Own-the-concept positioning** — choosing two or three concepts a brand wants to be associated with and repeating them across site, profiles and third-party sources, because models link brands to concepts that appear together (Ch10).
+
+**Parasite placement** — hidden or poorly disclosed commercial content on a high-authority third-party site; a policy and reputation risk (Ch10, Ch13).
+
+**Recommended with wrong data** — a visibility state in which an engine names the brand but states outdated or false facts; fixed by correcting the own site, adding specific counter-content, then asking the source to correct (Ch10, Ch11).
+
+**Self-reported attribution** — asking customers "how did you hear about us?" with an AI option in forms, checkout and CRM, to recover traffic that referrers miss (Ch11).
+
+**Sub-query map** — using the synthetic sub-queries of a fan-out as a map of themes to cover, rather than as a keyword list (Ch9).
+
+**Training bot vs citation bot** — in server logs, crawlers that collect material for model training versus fetchers that retrieve pages to answer a live query; repeated visits by the second kind suggest a page is used (Ch11).

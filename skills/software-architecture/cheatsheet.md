@@ -245,3 +245,15 @@ Smallest change that removes the health signal? Does recovery depend on the fail
 | Quantize the cache on the fly | Its vectors are produced while serving |
 | Apply the scale once per dot product | Keeps the inner loop integer |
 | Verify on your task | Rounding errors mostly cancel, but not always |
+
+## Lessons from Physical and Safety-Critical Systems [ch26]
+| Rule | Note |
+|---|---|
+| Redundancy needs independence | Unlike sources cross-check; same-fault copies fail together |
+| Test in rising steps | Written pass criterion and abort rule at each rung |
+| Define stress tests before building | Results return to the design |
+| Validate the simulation | Compare with a measurement; re-validate after changes |
+| Change one thing at a time | Otherwise a difference has no cause |
+| Isolate the critical core | Kill switch must not depend on the thing it stops |
+| Re-verify after a change | Calibrations, thresholds, evaluation sets |
+| State the autonomy level | Who acts, who monitors, who is responsible |

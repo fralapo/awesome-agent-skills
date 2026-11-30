@@ -12,7 +12,10 @@ visibility — a local file, pasted text, or a URL.
    Citability, Authority signals, Entity and local business,
    Technical / llms.txt, Per-platform notes). Score "Entity and local
    business" only when the subject is a business site (agency, studio,
-   local services). For each category, go item by item and mark:
+   local services). When the subject is a full site rather than a single
+   page, also score the later cheatsheet categories (Query fan-out and
+   citable content, Third-party mentions, Measurement, Conversion, Risks
+   to avoid, Architecture and indexing) the same way. For each category, go item by item and mark:
    ✅ pass / ⚠️ partial / ❌ fail, with a one-line reason citing what is
    present or missing in the content.
 3. **Prioritize fixes by measured impact.** When multiple ❌/⚠️ items

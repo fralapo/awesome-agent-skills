@@ -75,3 +75,15 @@ Regularisation: finite part of a divergent sum; Casimir force measured; 3D elect
 
 ## Evidence Ladder [ch10]
 Measured > proved > well-tested theory > interpretation > hypothesis > speculation; "believed, not proved" is its own box. Use the matching phrase.
+
+## Applied Limits [ch11]
+| Topic | One-line rule |
+|---|---|
+| Energy carriers | Compare the whole chain; hydrogen is a store, not a source |
+| Wind | Betz bound 16/27 (about 59%); power grows with area and the cube of wind speed |
+| Solar cell | Single-junction ceiling about a third; tandem stacks pass it; lab record is not field output |
+| Fibre vs radio | Total internal reflection guides light; radio shares limited spectrum |
+| Satellite positioning | Distance = c x time; 1 microsecond is about 300 m; four signals; relativistic corrections |
+| Discovery | Two independent experiments plus blind analysis; check shared assumptions |
+| Quantum computer | Specific problems only; decoherence and error correction are the limit |
+| Explaining | Name the limit, give estimates with a source, put safety first |

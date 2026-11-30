@@ -1,6 +1,6 @@
 ---
 name: geo-ai-visibility
-description: "GEO (Generative Engine Optimization) / AI-visibility knowledge base: how to get content cited by ChatGPT Search, Perplexity, Google AI Overviews/AI Mode, Copilot and Gemini. Covers the founding GEO research and technique impact data, how answer engines retrieve, rank and cite (RAG), optimization techniques (quotations, statistics, structured data, entity content, llms.txt), AI-visibility tools (Profound, Peec AI, Otterly, AthenaHQ), GEO vs. SEO, and audit checklists. Use when planning content for AI answer engines, auditing a page for AI citability, explaining GEO/AEO/LLMO, choosing a tracking tool, or diagnosing why an AI recommends a competitor over a local business or agency (entity disambiguation, 'service + city' coverage, LocalBusiness schema with sameAs, NAP consistency, third-party corroboration)."
+description: "GEO (Generative Engine Optimization) / AI-visibility knowledge base: how to get content cited by ChatGPT Search, Perplexity, Google AI Overviews/AI Mode, Copilot and Gemini. Covers the founding GEO research and technique impact data, how answer engines retrieve, rank and cite (RAG), optimization techniques (quotations, statistics, structured data, entity content, llms.txt), AI-visibility tools (Profound, Peec AI, Otterly, AthenaHQ), GEO vs. SEO, and audit checklists. Use when planning content for AI answer engines, auditing a page for AI citability, explaining GEO/AEO/LLMO, choosing a tracking tool, or diagnosing why an AI recommends a competitor over a local business or agency (entity disambiguation, 'service + city' coverage, LocalBusiness schema with sameAs, NAP consistency, third-party corroboration). Also: query fan-out, third-party mentions, measuring AI visibility, conversion of AI traffic, risks to avoid."
 allowed-tools:
   - Read
   - Grep
@@ -36,6 +36,12 @@ relevant chapter file before answering.
 | 6 | [Checklist and best practices](chapters/ch06-checklist-and-best-practices.md) | Consolidated checklist and anti-patterns |
 | 7 | [Cross-source consensus](chapters/ch07-cross-source-consensus.md) | Where practitioners agree and disagree, and which repeated figures share one origin |
 | 8 | [Entity GEO for local service businesses](chapters/ch08-entity-geo-for-local-service-businesses.md) | Anonymised Agency A vs Agency B case: why an LLM recommends one agency and not another, gap analysis against the competitor |
+| 9 | [Query fan-out and citable content](chapters/ch09-query-fan-out-and-citable-content.md) | Reading sub-queries as an editorial brief, extractable passages, first-hand experience, what is and is not settled on freshness, length and markup |
+| 10 | [Third-party mentions and earned media](chapters/ch10-third-party-mentions-and-earned-media.md) | Choosing concepts to own, tiers of external authority, target lists from competitor sources, reviews and community, correcting wrong AI statements |
+| 11 | [Measuring AI visibility](chapters/ch11-measuring-ai-visibility.md) | Four visibility states, separate metrics, prompt selection, baseline and gap analysis, traffic and attribution, business case as an estimate |
+| 12 | [From AI visibility to conversion](chapters/ch12-from-ai-visibility-to-conversion.md) | Compressed journeys, landing pages for recommended visitors, agent-readable actions, paid as a stable base |
+| 13 | [Risks and safe workflows](chapters/ch13-risks-and-safe-workflows.md) | Practices to avoid with safe alternatives, misleading efficacy claims, rules for AI-assisted SEO work, credentials and client data |
+| 14 | [Site architecture, indexing and local surfaces](chapters/ch14-site-architecture-indexing-and-local-surfaces.md) | Service and place page planning, indexing diagnosis, crawler access, local profile and citations |
 
 See also [cheatsheet.md](cheatsheet.md) (audit checklist), [glossary.md](glossary.md) (terminology), [patterns.md](patterns.md) (audit procedure).
 
@@ -61,6 +67,16 @@ See also [cheatsheet.md](cheatsheet.md) (audit checklist), [glossary.md](glossar
 
 **Retrieval before persuasion (local services)**: an LLM recommends the business its retrieval returns with enough corroboration, not the "best" one. In an anonymised case of two communication agencies, Agency A, with the stronger portfolio, never appeared in "agency + service + city" answers, while Agency B appeared even when the city changed, because Agency B had a literal page or section for every "service + city" phrasing, the same entity definition in every footer, textual case studies, author pages, and fresh informational content. Agency A had an ambiguous name, a brand-first hero with no who/where/what sentence, a gallery-style portfolio, and almost no third-party sources. Fix order: disambiguate the entity and align NAP and description everywhere, add third-party corroboration, add schema with a shared `@id`, then rework the service pages, and lead with a vertical niche where you have real credentials. Avoid doorway pages and self-ranking listicles ([chapter 8](chapters/ch08-entity-geo-for-local-service-businesses.md)).
 
+**Fan-out as an editorial brief**: a prompt becomes many sub-queries, mostly with no measured volume. Read them as a map of themes, give each concept a page or a headed self-contained section, open every answer with the answer, and tie every figure to a checkable source. First-hand experience and original data are what a model cannot generate ([chapter 9](chapters/ch09-query-fan-out-and-citable-content.md)). Freshness is practitioner consensus; the effect of length, schema and llms.txt is contested, so test locally.
+
+**Mentions are off-site work**: choose two or three concepts to own, build the target list from the sources that cite competitors, earn placements with data and expertise, and correct wrong AI statements in order: own site, specific counter-content, source correction, re-test ([chapter 10](chapters/ch10-third-party-mentions-and-earned-media.md)).
+
+**Measure by state and by metric**: recommended, recommended with wrong data, cited but not recommended, invisible; keep mentions, citations, recommendations, share of voice and sentiment separate; use a small valuable prompt set repeated over days and platforms; combine referral groups, bot logs and self-reported attribution; present business impact as a labelled estimate and never promise a visibility number ([chapter 11](chapters/ch11-measuring-ai-visibility.md)).
+
+**Conversion and risk**: AI-referred visits are reported to be fewer and better qualified, so the landing page must continue the recommendation (what, why trust, next step), and paid and owned channels stay as the stable base ([chapter 12](chapters/ch12-from-ai-visibility-to-conversion.md)). Bought links and reviews, hidden text, mass generic content and doorway pages are risks, each with a safe alternative; AI-assisted workflows need real data, human approval of external actions, secret hygiene and client separation ([chapter 13](chapters/ch13-risks-and-safe-workflows.md)). Page architecture, indexing diagnosis and local profiles are in [chapter 14](chapters/ch14-site-architecture-indexing-and-local-surfaces.md).
+
+**Evidence labels used in chapters 9-14**: consensus (repeated across practitioner notes), position (one coherent school), contested (practitioners or measurements disagree), unverified (plausible, no solid evidence). Figures quoted from practitioners are orders of magnitude to verify, not facts.
+
 ---
 
 ## Supporting Files
@@ -72,3 +88,12 @@ See also [cheatsheet.md](cheatsheet.md) (audit checklist), [glossary.md](glossar
 ## Scope & Limits
 
 This skill covers GEO/AI-visibility strategy and research: how generative answer engines retrieve and cite sources, concrete content/technical optimization techniques, AI-visibility measurement tooling, and cross-source consensus on best practice. It does not cover hands-on implementation of schema markup, CMS-specific publishing workflows, or general SEO practice beyond what's needed to understand GEO as a layer on top of it — check a dedicated SEO skill or tool documentation for that. Chapter 8 does list the schema properties and NAP fields that matter for local entity disambiguation, as a checklist rather than an implementation guide.
+
+| This skill decides | Hand off to |
+|---|---|
+| How passages are built to be retrieved and cited, how to read sub-queries, which mentions to seek, how to measure visibility and diagnose its state | `brand-strategy-storytelling`, `marketing-mba` for positioning and message |
+| Which practices are risky and what to do instead | `software-engineering-practice`, `coding-with-agents` for secrets, access and automation hygiene |
+| What to expect from AI-referred visitors and how a landing page should continue a recommendation | `ux-ui-expert` for layout and interaction; `pricing-and-sales-negotiation` for what happens after the lead |
+| Which claims are consensus, contested or unverified | `scientific-thinking` for testing a claim on your own data |
+
+Chapters 9-14 give no legal, tax, medical or financial advice and treat practitioner figures as orders of magnitude to verify. Corpus: practitioner notes.

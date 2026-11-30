@@ -43,6 +43,56 @@
 - [ ] A niche vertical owned where the business has real credentials
 - [ ] No "best X" ranking that puts its own author in first place
 
+## Query fan-out and citable content (see [chapter 9](chapters/ch09-query-fan-out-and-citable-content.md))
+- [ ] A list of real customer prompts (long, descriptive) with purchase stage
+- [ ] Sub-questions per prompt mapped to a page or a headed, self-contained section
+- [ ] Answer in the first lines under every question heading; paragraph still makes sense out of context
+- [ ] Every figure tied to a checkable source; no generated reference left unverified
+- [ ] First-hand cases, own data or expert input on the pages that matter
+- [ ] Decision pages: for whom and not for whom, cost, alternatives, honest limits, next step
+- [ ] Real updates (new data, corrected facts), not just a changed date
+- [ ] Named author with credentials on regulated topics (health, law, finance)
+
+## Third-party mentions (see [chapter 10](chapters/ch10-third-party-mentions-and-earned-media.md))
+- [ ] Two or three concepts to own, repeated consistently on site, profiles and placements
+- [ ] Target list built from sources that cite competitors, filtered by relevance
+- [ ] A repeatable, rules-compliant review request process; replies to all reviews
+- [ ] Participation in forums under a transparent identity
+- [ ] Wrong AI statements logged and corrected: own site, counter-content, source correction, re-test
+- [ ] Client approval for every outreach or public participation on their behalf
+
+## Measurement (see [chapter 11](chapters/ch11-measuring-ai-visibility.md))
+- [ ] Prompts classified into four states: recommended, wrong data, cited-not-recommended, invisible
+- [ ] Mentions, citations, recommendations, share of voice and sentiment reported separately
+- [ ] Small, valuable prompt set, repeated over several days and platforms, clean sessions
+- [ ] Baseline after at least a week; gap analysis filtered by business relevance
+- [ ] Analytics channel group for answer-engine referrals, plus bot log review
+- [ ] "How did you hear about us?" with an AI option, recorded in the CRM
+- [ ] Business impact stated as a labelled estimate; no promised visibility number
+
+## Conversion (see [chapter 12](chapters/ch12-from-ai-visibility-to-conversion.md))
+- [ ] Top pages for recommended visitors pass the three-second test (what, why trust, next step)
+- [ ] Page repeats the claim the engine made; prices and terms are current
+- [ ] One main call to action, a lower-commitment secondary, stated next step
+- [ ] Main action completable by an automated agent; human fallback
+- [ ] Brand and generic traffic reported separately; lead quality reviewed with sales
+
+## Risks to avoid (see [chapter 13](chapters/ch13-risks-and-safe-workflows.md))
+- [ ] No bought links or mentions, no fake or incentivised reviews, no hidden text
+- [ ] No mass-published generic content; staggered release of reviewed pages
+- [ ] No near-duplicate place pages
+- [ ] AI assistants fed with real data; every external action approved by a person
+- [ ] Secrets outside chats, prompts and repositories; one credential set and project per client
+
+## Architecture and indexing (see [chapter 14](chapters/ch14-site-architecture-indexing-and-local-surfaces.md))
+- [ ] Page plan: hub, service, service-and-place, cluster; one intent per page; no orphan pages
+- [ ] Local pages differ by real local content; staged release on young sites
+- [ ] Non-indexed pages diagnosed by eligibility, quality, links and time before re-requesting
+- [ ] Text visible with scripts disabled; no crawler blocks from staging rules or CDN defaults
+- [ ] Verified in the second major search index's webmaster tools; sitemap uploaded
+- [ ] Structured data validated and of the right type per page
+- [ ] Business profile complete; NAP identical in citations
+
 ## Technical / llms.txt
 - [ ] robots.txt does not block AI crawlers (GPTBot, PerplexityBot, ClaudeBot, Google-Extended)
 - [ ] Critical content does not depend on client-side rendering
