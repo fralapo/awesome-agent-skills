@@ -2,6 +2,10 @@
 
 Versions follow the plugin version in `.claude-plugin/plugin.json`.
 
+## 1.39.0 (2026-12-01)
+
+- New skill `workshop-fabrication-practice` (7 chapters): measuring, templates, reference points and test pieces; woodworking, sheet goods and joinery; 3D printing, CNC and laser; moulds, casting and forming; finishes, glues and restoration; light renovation and fit-out; workshop layout, machines, dust and safety.
+
 ## 1.38.0 (2026-11-30)
 
 - New skill `seo-practice` (8 chapters): search intent and keyword research, choosing and prioritising keywords, content and on-page, site structure and internal links, technical SEO and indexation, link building and outreach, measurement and audits, errors and risky practices.
