@@ -61,6 +61,14 @@ How to set a CRM up small, move data in without importing disorder, connect it t
 - **Trade-off**: An audit removes tools people quietly rely on; check before cutting.
 - **Does not hold when**: The stack is one tool.
 
+## 9.8 From a sheet to a CRM: when, and how little
+- **Principle**: With few active clients and deals, an ordered list of contacts with a next action and a date can be enough; a dedicated CRM earns its cost only past a point that is a judgement, not a measured figure. This sharpens the "does not hold when" notes of 6.1 and 11.1.
+- **How it works**: Three signals suggest moving: concurrent deals exceed what one person can reliably remember and follow up, two people touch the same deals, or a forecast is needed. Before that, keep a sheet with name, company, source, status (request, quote sent, won, lost), next step with a due date, and amount; add a reminder for any quote still unanswered after about a week (a suggestion). Add anything else only when it is actually needed.
+- **Moves**: At the switch, introduce one process, one owner and a dashboard of about five numbers, and review the fields quarterly (see 9.5). When several people change the process, agree one written version of the rules for ownership, follow-up, stages and reports. Carry the sheet across with the order and rollback plan of 9.4.
+- **Evidence**: Practitioner, from single testimonies in online discussions; the thresholds and the one-week reminder are suggestions, not standards.
+- **Trade-off**: A sheet costs nothing to start and breaks silently as volume grows; a CRM adds upkeep that a few clients do not repay.
+- **Does not hold when**: A regulated sector must keep fuller records from the start (see 6.4), or several people already share the pipeline.
+
 ## Checklist
 1. Accounts, contacts, deals as separate records; decision role per contact.
 2. Required fields limited; dropdowns for anything filtered.
@@ -68,6 +76,7 @@ How to set a CRM up small, move data in without importing disorder, connect it t
 4. Data owner per field; import order companies, people, deals; rollback plan; pilot.
 5. Every integration and customisation has an owner and a review date.
 6. Stack audited on use, data quality, integration, cost and decision enabled.
+7. Sheet kept while deals fit in one person's memory; switch signals written down.
 
 ## Common mistakes
 - Free-text fields used for reporting.

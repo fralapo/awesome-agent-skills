@@ -18,6 +18,8 @@
 **Fallback owner** — the person who receives leads that match no assignment rule (ch03)
 **Incrementality** — the extra sales caused by a campaign, measured against a held-back group (ch10)
 **Qualified meeting** — a confirmed meeting with a decision-maker at a fitting company, with an agenda (ch09)
+**Sheet-to-CRM signals** — concurrent deals beyond one person's memory, shared deals, or a need for a forecast (ch09)
+**Channel role** — the single job a channel has in a multichannel funnel, such as capturing existing need or retargeting (ch12)
 **Source of truth (per field)** — the system that owns a field; others read it (ch09)
 **Stalled deal** — a deal with no recent activity, no next step or too long in a stage (ch09)
 **Firmographic / technographic** — company attributes (size, sector) / technologies a company uses (ch01)

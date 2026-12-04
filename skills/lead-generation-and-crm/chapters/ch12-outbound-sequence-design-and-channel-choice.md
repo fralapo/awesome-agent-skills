@@ -49,6 +49,15 @@ How to choose outbound channels per segment, design a multi-step sequence with e
 - **Does not hold when**: There is a single message to a single contact.
 - Verify the current text.
 
+## 12.6 One role per channel in a multichannel B2B approach
+- **Principle**: Channels play different roles: search captures people who already have a need, a professional network reaches specific roles and companies, retargeting brings back visitors, and useful content with a short form turns attention into leads.
+- **How it works**: Assign each channel one role in the funnel, use a short form plus a few targeted qualification questions (see 2.1, 3.2), and report both volume and quality (see 3.1). Credit given to each channel is a modelling choice: attribution models and marketing-mix modelling give different answers, so compare more than one view (see 3.9).
+- **Moves**: Extend the per-segment table of 12.1 with a column for the channel's role.
+- **Evidence**: General. Seller claims about lead results and about the share of buyers ready to purchase at any moment are not verified; treat them as seller statements.
+- **Trade-off**: Clear roles make each channel judgeable and can hide interplay between channels.
+- **Does not hold when**: Only one channel is in use, or volume is too small for any split to be readable.
+- Verify the current text where consent or platform rules apply.
+
 ## Checklist
 1. Channel, owner and governing rule per segment.
 2. Goal of one meeting; contacts numbered with content and delays.

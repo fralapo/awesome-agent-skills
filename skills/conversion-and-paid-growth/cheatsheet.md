@@ -141,6 +141,13 @@ Diagnose traffic/offer/friction first; heavy elements first (proposition, offer,
 | Ad comments | Read them for objections; one simple idea repeated beats many |
 Regulated points (price display, promotional offers, renewals, consent): dated Italy/EU theory; verify the current text.
 
+## Ad Cues, Image Angles, Retargeting Windows (ch23)
+| Item | Rule |
+|---|---|
+| Ad blindness | Position, heavy graphics and nearness to other ads mark "advertisement" and get skipped; do not imitate native interface parts, make the commercial nature clear |
+| Image angles | Use, detail, context, proof, scale reference, short video; one image per variant; alt text; compress; ten shots on one background is one angle |
+| Retargeting window | From your own purchase cycle: short for cheap impulse items, longer for costly ones; exclude later stages from earlier audiences; small test budget first; judge with a control group |
+
 ## Do Not (ch08)
 Bought links · fake reviews · false scarcity · default-on upsells · purchased or scraped lists · mass automation · identifying visitors without legal check · recording or remarketing without consent · unreviewed automated output.
 

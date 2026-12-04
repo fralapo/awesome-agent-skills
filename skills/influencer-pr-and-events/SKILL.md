@@ -76,7 +76,7 @@ This skill **structures how earned attention is planned**: which story, which ou
 - **News values, angles**: ch01 (1.2, 1.3). **Media list, press kit**: ch02. **Pitch, follow-up**: ch03 (3.4, 3.6). **Embargo, exclusive**: ch03 (3.8).
 - **Tiers, deal types, budget**: ch04. **Vetting, fake followers**: ch05 (5.4). **Brief**: ch06 (6.1). **Usage rights**: ch06 (6.3).
 - **Disclosure**: ch07 (7.1). **Tracking codes**: ch07 (7.2). **Risk register**: ch08 (8.6). **Run-of-show**: ch09 (9.2). **Report**: ch09 (9.7).
-- **Creator concept, hypothesis**: ch10 (10.1-10.3). **Content set-up, real-use proof**: ch10 (10.4, 10.5). **Challenge, safety review**: ch04 (4.6), ch10 (10.6, 10.7). **Contest, draw**: ch10 (10.8). **Ambassadors, B2B cycles**: ch10 (10.10). **One-page brief**: ch06 (6.6). **Publisher media data**: ch05 (5.7). **Event promotion, live schedule**: ch09 (9.8).
+- **Creator concept, hypothesis**: ch10 (10.1-10.3). **Content set-up, real-use proof**: ch10 (10.4, 10.5). **Challenge, safety review**: ch04 (4.6), ch10 (10.6, 10.7). **Contest, draw**: ch10 (10.8). **Ambassadors, B2B cycles**: ch10 (10.10). **One-page brief**: ch06 (6.6). **Publisher media data**: ch05 (5.7). **Event promotion, live schedule**: ch09 (9.8). **Affiliate terms to read first**: ch07 (7.5). **Creator video traits, openings**: ch10 (10.12).
 
 ## Related Skills
 - `social-algorithm`: how platforms rank and distribute content.

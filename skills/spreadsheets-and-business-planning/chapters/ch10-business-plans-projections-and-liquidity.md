@@ -110,6 +110,14 @@ How to write a business plan with numbers that can be checked, project it over s
 - **Does not hold when**: The balance sheet is stale or classified differently from the lender's definitions.
 - **Verify the current text**: how current assets and liabilities are classified under the reporting rules that apply, and any covenant definition (Italy/EU, snapshot 2026-12-04); this skill gives no financial advice.
 
+## 10.14 Balance sheet identity as an output control
+- **Principle**: A balance sheet satisfies a basic identity, assets equal liabilities plus equity, so a failed check signals a data error before the report is issued.
+- **Moves**: Add the check as an output control in the workbook or the script that builds it: a cell computing assets minus (liabilities plus equity) that must be zero, with the report stopped or flagged when it is not. Run it after every import or merge (chapter 9) and before a cash or ratio read in 10.13.
+- **Evidence**: general.
+- **Trade-off**: A passing check does not prove the figures are right, only that they are consistent.
+- **Does not hold when**: The statement format follows another basis; the layout and rules depend on the accounting standard and the jurisdiction.
+- **Verify the current text**: reporting rules (Italy/EU, snapshot 2026-12-04). Funding-side modelling continues in chapter 11.
+
 ## Practical checklist
 1. Core questions answered before the numbers; summary written last.
 2. Drivers in input cells; cost list with one-time versus recurring.

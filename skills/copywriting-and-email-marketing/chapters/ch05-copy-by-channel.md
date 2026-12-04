@@ -91,6 +91,18 @@ How the foundations change in ads, social posts, product pages, interface text a
 **Trade-off.** Waiting for copy delays layout and prevents rework.
 **Does not hold when.** A system template fixes the text slots in advance.
 
+## 5.9 Video ad and audio ad scripts
+**Principle.** An online video ad can be planned in four stages, each with one job: attention, branding, connection, direction. An audio ad is only heard, so it is written for the ear: brand named early and repeated, one specific action. (Short organic video and captions: 5.7.)
+**How it works.** Video: the first image and the first sentence earn attention; the brand appears early and is reinforced; emotion or surprise with real people and a simple message builds connection; a single call to action, backed by the voice-over, gives direction. Audio: a listener cannot re-read, so structure and repetition carry the message.
+**Moves.**
+- Video: write two columns, picture and sound, and read the script aloud against a timer; check that each stage has one job and that the brand is not left for the last second.
+- Audio, about 30 seconds: open within the first five seconds with a greeting or a question that ends on the brand name; state the offer in one sentence; give three points in increasing order of importance; close with one specific action. Sources disagree: the word count for 30 seconds is given as roughly 55 to 80 words; time the read-out instead.
+- Keep only promises and figures that can be explained in a few seconds of audio; drop the rest.
+**Evidence.** platform-statement for both structures (results attributed to a platform's own research are the publisher's claims; the four stages are an adaptation, not a norm); verify current platform specifications.
+**Trade-off.** One action and one message per spot give up secondary goals and detail.
+**Does not hold when.** The format is long-form or a podcast read where a host's own style leads (brief angles and must-say points, as for creator content in 5.1).
+**Risk.** An unprovable promise or statistic that cannot be said clearly in a few seconds should not be in the script.
+
 ## Checklist
 1. Ad promise repeated on the page.
 2. One idea, one proof, one call to action per post.

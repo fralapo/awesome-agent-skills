@@ -43,6 +43,7 @@ Annual target ÷ number of clients served at once (8-15, example 10) = minimum n
 
 ## Concession Rules
 Decide final number first. Concede once, explicitly, conditionally ("this time only"). Never twice. Never silently cut scope. Give bonuses, not discounts.
+In a team: set discount limits and non-standard terms before the quote; approve automatically inside limits, send only exceptions to finance; show standard terms to legal and finance before the client agrees; one quote template; one owner of the rules, periodic review (ch08).
 
 ## Scope Control
 Objective "done"; fixed quantities; capped rounds (typically 3); changes get a separate estimate; approvals documented; early warning on overrun; timeline clause.

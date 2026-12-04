@@ -82,7 +82,7 @@ Diagnose first: who is the reader, what action should they take, in which channe
 | 11 | [Messaging, Proposals and Relationship Email](chapters/ch11-messaging-proposals-and-relationship-email.md) | Value-based messages, message-market fit, re-contact, proposals, follow-up, project email, reusable replies |
 | 12 | [Press Releases, Media Relations and Personal-Brand Pages](chapters/ch12-press-releases-media-relations-and-personal-brand-pages.md) | Release structure, journalist relationships, one-action personal page |
 
-Extended sections: ch06 (6.11 send timing, 6.12 brand recognisability, 6.13 launch subject), ch07 (7.10b clean date field), ch09 (9.5 AI subject lines), ch03 (3.7 leave a part to complete), ch05 (5.7 short video and captions, 5.8 final copy before layout), ch06 (6.8 launch and open cart, 6.9 clarity rules, 6.10 study other newsletters), ch07 (7.7 to 7.12 automation system, trial, cart, dates and scores, tags, total load and win-back by reason), ch08 (8.6 inactivity windows, 8.7 pre-send check and warm-up), ch09 (9.4 constrained briefs).
+Extended sections: ch06 (6.11 send timing, 6.12 brand recognisability, 6.13 launch subject), ch07 (7.10b clean date field), ch09 (9.5 AI subject lines), ch03 (3.7 leave a part to complete), ch05 (5.7 short video and captions, 5.8 final copy before layout, 5.9 video and audio ad scripts), ch06 (6.8 launch and open cart, 6.9 clarity rules, 6.10 study other newsletters), ch07 (7.7 to 7.12 automation system, trial, cart, dates and scores, tags, total load and win-back by reason), ch08 (8.6 inactivity windows, 8.7 pre-send check and warm-up), ch09 (9.4 constrained briefs).
 
 ## Topic Index
 - **Headline, hook**: ch02 (2.1, 2.4). **CTA**: ch02 (2.7). **Scanning**: ch01 (1.2). **Reading level**: ch01 (1.4).
@@ -97,7 +97,7 @@ Extended sections: ch06 (6.11 send timing, 6.12 brand recognisability, 6.13 laun
 - **Abandoned cart details**: ch07 (7.9). **Automation routing**: ch07 (7.7). **Total frequency**: ch07 (7.12).
 - **Launch sequence, open cart**: ch06 (6.8). **Inactivity windows**: ch08 (8.6). **Warm-up, pre-send check**: ch08 (8.7).
 - **Proposal, re-contact, follow-up**: ch11 (11.3 to 11.5). **Key message testing**: ch04 (4.5), ch11 (11.2).
-- **Short video captions**: ch05 (5.7).
+- **Short video captions**: ch05 (5.7). **Video ad, audio ad, spot script**: ch05 (5.9).
 - **Press release, media relations, personal-brand page**: ch12. **Send time**: ch06 (6.11). **Date field for automations**: ch07 (7.10b).
 
 ## Related Skills

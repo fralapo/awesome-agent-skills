@@ -76,5 +76,11 @@ Small spaced steps; duplicate the winner; watch frequency, click-through, cost p
 - Product listing campaigns: the feed is the ad; check price, image and availability before cutting a product; negatives exact or phrase.
 - Marketplace launch: judge the listing on the first 40-50 clicks against break-even before restocking (rule of thumb).
 
+## Added in the second reroute
+- Search launch: broad match and a broad set per group first, search-term report on a rhythm, proven terms to phrase or exact, negatives before budget rises.
+- Retargeting windows: longest for engagement and visits, shortest for carts; longer for costly products, shorter for impulse buys.
+- Video: hook before anything else; compare variants on retention (view rate at 2 and 6 seconds, completion), not total views; in-feed for sustained reach, premium full-screen for a launch day; supply video in each orientation.
+- Video check: early hook, brand early and visible, people or humour or curiosity, one clear instruction.
+
 ## Never
 Judge by clicks alone; trust ad-strength scores as performance; pin all assets; share customer lists without a consent basis; evade a rejection; let automation change spend unreviewed.

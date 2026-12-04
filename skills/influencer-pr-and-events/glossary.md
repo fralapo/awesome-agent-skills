@@ -1,6 +1,7 @@
 # Glossary
 
 **Affiliate commission** — payment tied to verified sales attributed to a creator's code or link (ch07)
+**Attribution window** — period after a click in which a sale still earns the affiliate commission (ch07.5)
 **Angle** — one reading of a true fact that fits a given outlet's interests (ch01)
 **Ambassador plan** — creator relationship running over months, started from seeding and extended only if first results hold (ch10)
 **Boilerplate** — standard company description closing a release (ch03)

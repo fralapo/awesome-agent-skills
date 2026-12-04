@@ -10,6 +10,7 @@ Figures are orientation from single reports; platform specifics change (re-check
 | Steps cannot be known, several sources | Agent with iteration limit and stop conditions |
 | Splits into independent parts, high value | A few subagents, structured returns |
 | Tightly interdependent work | One agent |
+| New to terminals vs need control and portability | Desktop interface first; terminal later; same architecture, not a one-time choice (ch01, 1.8) |
 
 ## Delegation grid
 | Frequency | Error cost | Do |

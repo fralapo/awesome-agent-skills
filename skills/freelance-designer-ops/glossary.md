@@ -101,6 +101,8 @@
 **Time audit** — recording real time use for about four weeks before reorganising (Ch10)
 **Trust but verify** — remote-team rule: autonomy plus checks on results (Ch10)
 
+**Impact and fit grid** — scoring each portfolio project on impact and on fit with the target audience to decide what to feature (Ch08)
+**Master PDF** — a portfolio file with every project, from which tailored versions are made by hiding pieces (Ch08)
 **Availability window** — stated hours (and reply speed outside them) that set the boundary with clients in other time zones (Ch11)
 **Focus block** — fixed-length single-task work period with a protected rule and a short break (Ch11)
 **De-escalation** — easing an angry client by listening and acknowledging before proposing a fix (Ch11)

@@ -50,13 +50,13 @@ Diagnose first: what channel, what stage (pre-launch, running, peak), what is fa
 ## Chapter Index
 | # | Chapter | Covers |
 |---|---|---|
-| 01 | Operating model and platform choice | Marketplace vs store, total cost, payment methods, integrations and ERP, set-up, handover, owners, live selling |
+| 01 | Operating model and platform choice | Marketplace vs store, total cost, payment methods, integrations and ERP, set-up, handover, owners, live selling, plan upgrade test |
 | 02 | Catalogue and product data | Roles, typed fields and reusable content, variants, collections, imports, retired products, search |
 | 03 | Product feeds and marketplace listings | Feed, identifiers, titles, labels, managers, verification, listing text and upkeep, keyword lists and placement, feed image fidelity |
 | 04 | Inventory, sourcing and cash | ABC, lean models, dropshipping checks, reorder point, staged validation, pre-orders |
 | 05 | Fulfilment, logistics and returns | Order path, stock accuracy, KPIs, abandonment reasons, couriers, outsourcing, omnichannel, countries, returns, digital goods |
-| 06 | Margins and unit economics | Contribution margin, order value, median thresholds, bumps, lifetime value, hidden costs |
-| 07 | Launch readiness and peak season | Review, test order, freeze, spikes, creator traffic, campaign phases, drops, reference price, off-peak timing, owned channels |
+| 06 | Margins and unit economics | Contribution margin, order value, median thresholds, bumps, lifetime value, hidden costs, channel comparison |
+| 07 | Launch readiness and peak season | Review, test order, freeze, spikes, creator traffic, campaign phases, drops, reference price, off-peak timing, owned channels, marketplace dependence |
 | 08 | Retention and automation | RFM, repeat rate, automation rules, recovery flows, consent, reading a funnel, product clustering |
 
 ## Scope and Limits

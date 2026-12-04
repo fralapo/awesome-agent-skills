@@ -341,6 +341,7 @@ ROI = €_generated_from_the_channel / hours_invested
 | Search | Keywords in caption, bio and name; hashtags are a weak lever: few, specific, in the caption itself, count disputed so test it |
 | Format claims | Vendor correlations: test one format at a time on your own account |
 | Platform statements | Categories, never weights; re-check wording; third-party multipliers unverified |
+| Marketplace feed | Interactions, history and follows reorder the feed; saved favourites and filters are the investment; fresh listings add signal; check the platform's help text |
 
 Platform statements added (Ch 20 section 10): skip is a negative signal; long videos not penalised; metric per platform; ignore "update" blogs.
 
@@ -398,6 +399,7 @@ Platform statements added (Ch 20 section 10): skip is a negative signal; long vi
 - First hours: be present, reply specifically, review after about a week; no official window is documented
 - Criticism: answer once on the merits; trolls get no reply; backlash gets a short holding reply, severity rating and paused scheduled posts
 - Editing and news-section placement are unproven levers: fix errors, add updates in a comment
+- Articles and newsletters (section 12): for audience building, only with steady output; check available objectives and metrics before proposing
 
 ## Short-Video Feed Checks (Ch 29)
 | Situation | Rule |

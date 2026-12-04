@@ -81,6 +81,13 @@ Launch and peak failures are operational more often than marketing. This chapter
 - **Trade-off**: Slower to build than buying traffic, and only as large as the list you grew beforehand.
 - **Does not hold when**: There is no list yet and the peak is days away.
 
+## 7.13 Marketplace dependence in the peak
+- **Principle**: A marketplace brings volume but reduces control over price and customer; practitioners name restocking for the peak and dependence on the marketplace's logistics as the main fourth-quarter risks. This adds to the contingency plans for stock and carriers in 7.5.
+- **Moves**: Plan restocking for the peak well in advance, keep a fallback plan for logistics dependence, and cap marketplace spend when the channel's margin falls below target (see 6.9).
+- **Evidence**: practitioner. Views from one forum thread about one marketplace; not verified.
+- **Trade-off**: Early stock ties up cash (see ch04); late stock risks stock-outs on the busiest days.
+- **Does not hold when**: Fulfilment is held in your own warehouse and the marketplace only passes orders.
+
 ## Common mistakes
 - Announcing before the path is tested.
 - Announcing a reduction against a price never charged.

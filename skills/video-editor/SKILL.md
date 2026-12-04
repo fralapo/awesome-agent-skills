@@ -211,7 +211,7 @@ Work top-down; don't polish low items while high ones are broken:
 | Exposure and shutter angle, camera choice, three-point and mixed light, small sets, microphone distance, slate and recording ritual, coverage and cutaways | [ch09](chapters/ch09-on-set-practice-light-exposure-slate-and-small-setups.md) |
 | Seamless transitions: covers, match cut, whip pan, black-to-black, camera moves, selection, cutting on the peak, review passes | [ch10](chapters/ch10-seamless-transitions-planned-in-camera.md) |
 | Backup and checksums, relinking, post order, editing approaches, mix order and room tone, documentary, derived versions, export checks | [ch11](chapters/ch11-footage-safety-post-order-documentary-and-export-checks.md) |
-| Short vertical practice: formats and series, reasons to keep watching, text jobs, captions, sound choice, overlays, tool choice, readiness check | [ch12](chapters/ch12-short-vertical-practice-formats-text-sound-and-tools.md) |
+| Short vertical practice: formats and series, reasons to keep watching, text jobs, captions, sound choice, overlays, tool choice, readiness check, drop-off after the opening, creator angles (12.12) | [ch12](chapters/ch12-short-vertical-practice-formats-text-sound-and-tools.md) |
 | Opening sound that survives repetition, show vocabulary and register, craft-product video structure; also subtitle line length (4.9) and upload starting values (4.10) | [ch13](chapters/ch13-series-identity-opening-sound-and-craft-product-video.md), [ch04](chapters/ch04-delivery-formats-safe-areas-captions-and-loudness.md) |
 | Quick rules and checks | [cheatsheet.md](cheatsheet.md), [glossary.md](glossary.md) |
 

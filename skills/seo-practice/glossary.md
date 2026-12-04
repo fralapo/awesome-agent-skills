@@ -48,6 +48,8 @@
 **Content gap (domain / page)** — a topic you lack versus a shared topic a competitor covers more deeply (ch02)
 **Core update** — a broad change to the engine's ranking systems; wait for completion before reacting (ch07)
 **Facet** — a filter attribute (colour, size, price) that can multiply URLs (ch10)
+**Target page (of an article)** — the commercial page an informational article is written to send readers to (ch03)
+**Display size** — the pixel size at which an image is shown on the page; images are resized to it before upload (ch03)
 **Information gain** — new information a page adds beyond what other results already give (ch03)
 **Interstitial** — a screen or popup covering content, penalised when it blocks arrival from search (ch05)
 **Link velocity** — how fast a site gains new links; an anomaly indicator, not a rule (ch06)

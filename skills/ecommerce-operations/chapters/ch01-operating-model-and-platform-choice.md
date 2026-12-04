@@ -87,6 +87,15 @@ An online store is an operating business with stock, support, returns, accountin
 - **Trade-off**: Closeness and real-time answers against production cost and audience volatility.
 - **Does not hold when**: There is no existing audience to watch.
 
+## 1.11 Upgrading to a higher-cost plan
+- **Principle**: A higher-cost plan pays off only when measurable savings plus the added revenue it truly generates clearly exceed the subscription difference; prestige is not a reason to upgrade. This applies the total-cost view of 1.2 and the app discipline of 1.5 to an existing store.
+- **How it works**: Add up the savings on payment fees and on apps the plan would make unnecessary, add the revenue the extra features actually produce, and compare the total with the subscription difference at your own sales volume.
+- **Moves**: First try the plans and apps you already have. Re-run the calculation when volume, payment mix or app list changes.
+- **Evidence**: general. Subscription prices and terms are dated list prices (snapshot 2026-12-04) and differ by currency; verify the current rates.
+- **Trade-off**: A fuller plan can lower fees at volume and adds a fixed cost that hurts at low volume.
+- **Does not hold when**: A needed feature exists only on the higher plan, so the choice is about capability, not cost.
+- Sources disagree: practitioner threads put the break-even point at different sales levels, so no figure is given here; compute it from your own statements.
+
 ## Common mistakes
 - Picking the platform on the monthly fee alone.
 - Connecting systems before cleaning the data they would spread.

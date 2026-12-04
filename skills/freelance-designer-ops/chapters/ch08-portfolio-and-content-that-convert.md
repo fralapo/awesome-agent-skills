@@ -78,6 +78,13 @@ When to use: planning a month. Roughly weekly proof, the rest reach and value.
 ### Attribution
 - Log where every enquiry came from. "How did you find me?" belongs on the contact form and in the first call. At low volume, views do not predict leads and the source cannot be inferred later.
 
+## Addendum: One Reader, Piece Selection and Format
+**One reader, one action**: before design, name the target reader, the single next step you want (a call, a quote request) and a one-sentence promise: whom you help, which result, with which skill. Mixing goals (an interview, a quote and a newsletter) usually achieves none of them. Evidence: general; the one-sentence promise is a common heuristic, and much public portfolio advice comes from product and UX design for job seekers, so it is only a reasonable extension for freelancers. This sharpens the user path and value proposition formula above.
+
+**Choose pieces by impact and fit**: list all projects and score each on impact (measurable result, client visibility, difficulty) and on fit with the audience and work you want to receive. Feature high-impact, high-fit pieces first; include high-impact, low-fit pieces only if they prove a transferable skill; leave out pieces that score low on both. A few well-documented pieces beat many thin ones. Evidence: general; the grid is a working heuristic. Sources disagree: public advice on how many detailed case studies to show ranges from two or three to up to five (another view: up to four short or two long pieces for freelancers); treat the number as a test, not a rule, and keep the weakest-piece rule above.
+
+**Minimal parts and format**: a minimal web set is a short introduction (two or three sentences on who you are and what you do), an about page, a case-study index with one page per project, and contact details. Add social proof only with the client's permission and repeat one call to action. Keep a master PDF with all projects and make tailored versions by hiding the irrelevant ones; the expected format depends on the field and on what the reader will ask for. Evidence: general. Tools and plan terms change often, so re-check them before choosing.
+
 ## Procedures
 **Audit a portfolio (45 minutes)**
 1. Write the audience and the value proposition in one sentence each.

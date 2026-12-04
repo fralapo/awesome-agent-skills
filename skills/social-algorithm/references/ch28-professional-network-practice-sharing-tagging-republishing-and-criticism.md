@@ -91,6 +91,13 @@ Ch 27 explains how a text post is built and how feed statements read. This chapt
 - **Evidence**: platform-statement; engagement and view figures cited in platform guidance are the platform's own claims and are not guaranteed, so none is used here.
 - **Does not hold when**: the audience is not on a professional network.
 
+## 12. Sponsored Articles and Newsletters
+- **Principle**: articles and newsletters bring long-form content into the platform and build an audience that returns; a subscriber has chosen to receive your content, so this suits consideration and audience building rather than a quick sale.
+- **Moves**: use them only with steady editorial output (a newsletter published once and then abandoned loses credibility); before proposing the format to a client, check in the platform which objectives and metrics are available for it.
+- **Evidence**: general; the objectives and metrics for this format were not verified in an open source.
+- **Trade-off**: a regular long-form format costs production time that short posts do not.
+- **Does not hold when**: nobody can commit to a publishing rhythm; then use short posts (sections 1 to 6). For newsletters as a complementary channel see Ch 2 and the channel decision in the cheatsheet.
+
 ## Common Mistakes
 - A headline that promises a result the body does not deliver.
 - Resharing with no position, or tagging strangers for reach.

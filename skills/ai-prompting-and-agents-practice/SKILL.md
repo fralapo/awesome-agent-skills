@@ -84,7 +84,7 @@ Diagnose first: what is the task, who decides each step, what is the worst reali
 | 12 | [Tool Design, Schemas, Routing and Model-in-Product Practice](chapters/ch12-tool-design-schemas-routing-and-model-in-product-practice.md) | Tool descriptions, agent brief, schemas with "unknown", code routing, deterministic retrieval, modules, state |
 | 13 | [Failure Handling and Silent Failure](chapters/ch13-failure-handling-and-silent-failure.md) | Failure paths, failing loudly, wrong values that pass, green runs that do nothing, canary, heartbeat |
 
-Chapters 1-10 were extended with sections 1.7, 2.7-2.9, 3.6-3.7, 4.7-4.8, 5.8, 6.7, 7.7, 8.6, 9.7, 10.7-10.8.
+Chapters 1-10 were extended with sections 1.7, 1.8 (desktop or terminal), 2.7-2.9, 3.6-3.7, 4.7-4.8, 5.8, 6.7, 7.7, 8.6, 9.7, 10.7-10.8.
 
 ## Topic Index
 
@@ -97,7 +97,7 @@ Chapters 1-10 were extended with sections 1.7, 2.7-2.9, 3.6-3.7, 4.7-4.8, 5.8, 6
 - **Permissions, keys, connected status**: ch07 (7.2, 7.4, 7.5).
 - **Injection, three-capability test, approval placement**: ch08 (8.1, 8.2, 8.4).
 - **Verification, calculations**: ch09 (9.2, 9.4). **Scheduled runs**: ch10 (10.2, 10.3).
-- **Prompt order, examples, caching, test cases, prompt library**: ch02 (2.7, 2.8). **Loop cost estimate**: ch01 (1.7).
+- **Prompt order, examples, caching, test cases, prompt library**: ch02 (2.7, 2.8). **Loop cost estimate**: ch01 (1.7). **Desktop vs terminal agent**: ch01 (1.8).
 - **Context document, projects**: ch03 (3.6). **Levels of instructions, skill triggers, manual start**: ch04 (4.7, 4.8).
 - **Competitor read, calendar, positioning, risk list, pre-mortem, formulas, data**: ch11 (11.2-11.6). **Pasting data**: ch11 (11.8).
 - **Tool descriptions, schemas, routing**: ch12 (12.1-12.4). **Silent failure, canary, heartbeat**: ch13 (13.3-13.5).

@@ -8,7 +8,7 @@ argument-hint: [situation, topic, or chapter number]
 ---
 
 # Conversion and Paid Growth
-**Chapters**: 22 | **Corpus**: practitioner notes on conversion audits, landing pages, copy, funnels, email, paid media and e-commerce | **Generated**: 2026-11-30
+**Chapters**: 23 | **Corpus**: practitioner notes on conversion audits, landing pages, copy, funnels, email, paid media and e-commerce | **Generated**: 2026-11-30
 
 ## Role and Boundaries
 
@@ -68,6 +68,7 @@ Diagnose first: what counts as a result, how many visits and how many results pe
 | Measure whether ads add sales: lift test, geo test, holdout, mix model, reading platform numbers | ch20 | ch13, ch06 (6.12), ch10 |
 | Pages for a consultant, a service, one digital product or a high-ticket item; chat and pop-ups | ch21 | ch14, ch15 |
 | Audit a product page by buyer question, judge a listing page, write checkout requirements, decide on 3D or AR | ch22 | ch15, ch07 |
+| Check whether a layout reads as an ad, choose image angles, set retargeting windows | ch23 | ch15, ch06 (6.12), `paid-media-management` |
 | Test a free-shipping threshold against a discount; gifts with purchase | ch07 (7.13) | ch16, ch15 (15.12) |
 | Plan a webinar offer, reminders and replay | ch05 (5.10) | ch14, ch18 |
 | Retry failed payments by cause | ch11 (11.12) | ch11 (11.7) |
@@ -113,6 +114,7 @@ Diagnose first: what counts as a result, how many visits and how many results pe
 | [ch20](chapters/ch20-measuring-incrementality-lift-geo-tests-and-mix-models.md) | Measuring Incrementality | decide first, noise floor, randomised lift, switch-off test, geo and synthetic control, mix-model limits, method choice, calibration |
 | [ch21](chapters/ch21-service-product-and-high-ticket-pages-and-help-tools.md) | Service, Digital-Product and High-Ticket Pages, and Help Tools | site purpose sentence, hub page, service template, one-product page, three-move funnel, tool versus offer, live chat |
 | [ch22](chapters/ch22-product-listing-and-checkout-extra-checks.md) | Product Pages, Listings and Checkout: Extra Checks | four buyer questions, highlight blocks, scroller's read and ranked hypotheses, listing click and filter metrics, position effect, checkout requirements as stories, cheap checkout fixes, 3D and AR, content-led catalogue |
+| [ch23](chapters/ch23-ad-blindness-image-angles-and-retargeting-windows.md) | Ad Blindness, Image Angles and Retargeting Windows | ad-like cues skipped, image angles, one image per variant, window from purchase cycle, pointers to covered offer and threshold checks |
 
 Sections added to earlier chapters (ch01 1.7-1.8, ch02 2.8-2.10, ch03 3.7-3.9, ch05 5.9, ch06 6.11 and 6.13, ch07 7.10-7.12; reroute pass adds ch04 4.9 ad comments as objection source, ch05 5.10 webinar timing and replay, ch07 7.13 shipping threshold versus discount and gifts, ch11 11.12 payment retries by cause; part 4 adds ch03 3.10, ch06 6.12 pointer, ch09 9.13, ch10 10.13-10.14, ch12 12.14, ch15 15.13, ch16 16.12, ch18 18.10, ch19 19.10): ch09 9.9-9.12 (planning backwards, quality beside volume, weekly growth, lifecycle model), ch10 10.12, ch11 11.8-11.11 (trial design, net churn, cancellation and win-back, gamification), ch12 12.13, ch14 14.11-14.13 (squeeze page, wording and proof, persuasion sequence), ch15 15.12 (options, payments, shipping threshold, mobile bar), ch16 16.10-16.11 (customer value, payback, bumps and upsells).
 
@@ -170,6 +172,7 @@ Sections added to earlier chapters (ch01 1.7-1.8, ch02 2.8-2.10, ch03 3.7-3.9, c
 - **Webinar offer timing, reminders, replay, open versus gated recording** -> ch05 (5.10)
 - **Payment retries by decline cause, update-card link, end-of-sequence rule** -> ch11 (11.12)
 - **Ad comments as an objection source, few ads, one idea repeated** -> ch04 (4.9)
+- **Ad blindness, image angles, retargeting window by purchase cycle** -> ch23
 
 ## Related Skills
 

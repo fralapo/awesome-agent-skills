@@ -50,6 +50,14 @@ Answer with a question, then confirm the agreement in words. Do not over-explain
 Discount rules that recur: do not discount to match budget; do not discount repeat clients to win approval; do not concede twice. If you must give something, give a low-cost **bonus** (a half-day strategy session) or a one-time concession tied to something specific.
 Concession script: state your range; surface the hidden cost of the cheap option (missed deadlines, management time); position reliability and follow-through; ask for their maximum; concede once to a number between their maximum and your range, explicitly: "this time only; future work is at my normal rate." Decide your final number first; do not negotiate down to it.
 
+## Discount Limits Set Before the Quote Exists (Quote-to-Cash Breakpoints)
+- **Principle**: The path from quote to cash commonly breaks at predictable points: legal and finance see the terms only after the client has agreed; non-standard discounts are not pre-approved; quotes are rebuilt by hand in another tool. Changing quoting software does not fix unclear rules.
+- **How it works / sequence**: Decide in advance how far a discount may go and who may give it. Approve automatically inside those limits and route only exceptions to finance (or to whoever owns margin). Show legal and finance the standard terms before the quote goes out, and have a named owner for the rules who reviews them periodically.
+- **Moves**: Write the discount limits and the non-standard terms that need review on one page; keep one quote template instead of rebuilding quotes by hand. Pair with the one-concession rule above: the limit is the room you may spend, not a target.
+- **Evidence**: practitioner (one forum thread; some commenters work for software vendors). No benchmark data.
+- **Trade-off**: Pre-approved limits speed deals but, if set too wide, make concessions routine.
+- **Does not hold when**: You are a solo seller who owns price, terms and cash; a personal walk-away number ([ch09](ch09-negotiation-conduct-and-scope-control.md)) does the same job.
+
 ## Who Cannot Pay (Non-Profit, Early-Stage, "Exposure")
 - Triage: **clients** versus **charity**. Charity has a clear cause and limited means; a commercial business that wants free work is not charity.
 - Value-equivalence exercise: name your normal price first, list the non-cash items offered (merchandise, tickets, referrals, lessons, posts), assign each a value, and accept only at a fair equivalent, never at zero.

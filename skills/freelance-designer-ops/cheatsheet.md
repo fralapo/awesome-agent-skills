@@ -208,6 +208,9 @@ Cold water on the face → glass of water → 5 min breathing → stretching + 1
 | Engagement | ~1 h/day of thoughtful comments |
 | Email | Lead magnet → ~12 emails over 2-3 weeks → offer; segment by engagement |
 | Judge by | Replies, saves, shares, DMs, enquiries; log the source |
+| One reader, one action | Name the reader, one next step and a one-sentence promise; do not mix interview, quote and newsletter goals |
+| Choose pieces | Score each project on impact and fit; high-high first, high-impact low-fit only if it proves a transferable skill; few well-documented beat many thin (counts disagree: test) |
+| Minimal parts | Short intro, about, case-study index with one page each, contact; one call to action; master PDF with tailored versions |
 
 ## Career and Side Products (Ch09)
 | Item | Value |

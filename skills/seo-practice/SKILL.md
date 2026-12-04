@@ -96,7 +96,7 @@ Diagnose first: what the business sells, who searches for it and where, what exi
 | [ch15](chapters/ch15-page-elements-quality-and-content-lifecycle.md) | Page Elements, Quality and the Content Lifecycle | starter elements, answer-first copy, quality questions, scaled content, lifecycle stages, topic-to-page flow |
 | [ch16](chapters/ch16-strategy-funnel-roadmap-and-return.md) | Strategy, Funnel Stages, Roadmap and Return | return on organic traffic, funnel stage per cluster, three-speed roadmap, impact against effort, report structure, four skill areas |
 
-Chapters 1-8 also gained later sections: ch01 1.8-1.13 (result-page steps, autocomplete, trend tools, seed groups, brand vs non-brand, question boxes); ch02 2.8-2.11 (SEO competitors, platforms, expansion order, check what exists); ch03 3.9-3.13 (experience and information gain, freshness, titles and snippets, brief, on-page list); ch04 4.8-4.9; ch05 5.10-5.16; ch06 6.8-6.12 (6.12: link experiments, authority scores, register of paid links); ch07 7.10-7.13; ch08 8.5. Also extended: ch03 3.14 (editorial audit sheet, one pillar per quarter), ch10 10.12 (flat product addresses, category pages, product markup), ch12 12.10 (native tools before an app).
+Chapters 1-8 also gained later sections: ch01 1.8-1.13 (result-page steps, autocomplete, trend tools, seed groups, brand vs non-brand, question boxes); ch02 2.8-2.11 (SEO competitors, platforms, expansion order, check what exists); ch03 3.9-3.13 (experience and information gain, freshness, titles and snippets, brief, on-page list); ch04 4.8-4.9; ch05 5.10-5.16; ch06 6.8-6.12 (6.12: link experiments, authority scores, register of paid links); ch07 7.10-7.13; ch08 8.5. Also extended: ch03 3.14 (editorial audit sheet, one pillar per quarter), ch03 3.15-3.16 (article tied to a commercial page, images prepared at display size), ch10 10.12 (flat product addresses, category pages, product markup), ch12 12.10 (native tools before an app).
 
 ## Topic Index
 
@@ -119,6 +119,7 @@ Chapters 1-8 also gained later sections: ch01 1.8-1.13 (result-page steps, autoc
 - **Autocomplete, trend tools, seasonality, question boxes, brand vs non-brand** -> ch01 (1.8-1.13)
 - **SEO competitors, content gap, topical authority, vertical/horizontal expansion** -> ch02 (2.8-2.11)
 - **Information gain, experience and trust, freshness, content brief** -> ch03 (3.9-3.13)
+- **Article plan with a commercial target page; image size, format and compression before upload** -> ch03 (3.15-3.16)
 - **Facets, pagination, templates, product addresses, product markup** -> ch10
 - **Core Web Vitals figures, sitemap as hint, interstitials, test variants** -> ch05 (5.10-5.16)
 - **Spam policy on links, link velocity, link audit order, disavow** -> ch06 (6.8-6.11)

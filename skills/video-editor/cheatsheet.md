@@ -77,4 +77,5 @@ Audio, then light, then image. Phone, microphone, soft light, tripod. Buy only t
 - Upload starting values from one platform page: MP4, H.264 High, 4:2:0, AAC 48 kHz, frame rate as footage; bitrate figures vary by guide and date, so compare with the current guide [ch04.10].
 - Series identity: opening sound short (five to fifteen seconds) and tested on repetition; check the music licence; keep a glossary of show name, audience name, part names, pronunciation, and one register [ch13].
 - Craft product video: opening, process detail with B-roll, finished product and brand; note the wide-to-detail shot ratio of references [ch13].
+- Drop right after the opening: product earlier, trim slow shots, add captions, keep the hook's promise; one different angle per creator [ch12.12].
 - Short vertical: format over three to five videos before a series; hook types: promise, question, result, image, conflict; text guides, explains without sound, carries keywords; proofread auto captions; tool by repetition and shelf life; run the readiness check with sound off.

@@ -71,7 +71,7 @@ argument-hint: [topic or chapter number]
 | [ch05](chapters/ch05-winning-clients.md) | Winning Clients: Routes, Outreach and the Prospect Pipeline | five routes, prospect list, free-audit play, platform tactics, rejection audit, intensive-light-intensive model |
 | [ch06](chapters/ch06-onboarding-contracts-and-project-hygiene.md) | Onboarding, Contracts and Project Hygiene | four-phase process, pre-kickoff questions, contract minimum, deposit and files, file structure, QA report |
 | [ch07](chapters/ch07-presenting-design-and-handling-rejection.md) | Presenting Design and Handling Rejection | 8-beat presentation, long mockup document, reject-and-recover loop, stubborn/too-simple three-step, ten skills |
-| [ch08](chapters/ch08-portfolio-and-content-that-convert.md) | Portfolio and Content That Convert | user path, value proposition formula, checkpoints, content pipeline, trust ladder, content mix, email, attribution |
+| [ch08](chapters/ch08-portfolio-and-content-that-convert.md) | Portfolio and Content That Convert | user path, value proposition formula, checkpoints, one reader and one action, impact-and-fit piece selection, minimal parts and master PDF, content pipeline, trust ladder, content mix, email, attribution |
 | [ch09](chapters/ch09-career-habits-and-designer-founder-projects.md) | Career Habits and Designer-Founder Side Projects | six habits, time-boxed experiment, lifecycle email, growth loop, realistic expectations |
 | [ch10](chapters/ch10-decisions-delegation-and-career-moves.md) | Decisions, Delegation and Career Moves | reversibility test, decision memo, time audit, few priorities, 7-step delegation, costly signals, job-loss sequence, cushion |
 | [ch11](chapters/ch11-starting-out-routine-and-client-care.md) | Starting Out, Routine and Client Care | reason test, employer-covered list, buffer, regime comparison, availability windows, focus blocks, monthly sales goal, standard packages, post-sale reporting, angry-client de-escalation, subscription choice |
@@ -99,7 +99,7 @@ argument-hint: [topic or chapter number]
 - **Freelance platforms (Upwork-style)** → ch05
 - **Getting clients, referrals, prospect list** → ch05
 - **Onboarding a new client, kickoff questions** → ch06
-- **Portfolio, case studies, CTA** → ch08, `brand-strategy-storytelling` ch08
+- **Portfolio, case studies, CTA, which pieces to show, one reader and one action** → ch08, `brand-strategy-storytelling` ch08
 - **Presenting a logo or design, mockups** → ch07
 - **Rejection, stubborn or "too simple" feedback** → ch07
 - **Side product, launch, validation** → ch09, `ux-ui-expert` ch38, ch41

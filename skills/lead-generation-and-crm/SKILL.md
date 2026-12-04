@@ -76,10 +76,10 @@ Diagnose first: B2B or consumer, deal size, sales cycle length, who owns follow-
 | 06 | [Pipeline and CRM Design](chapters/ch06-pipeline-and-crm-design.md) | Roles, process first, stages, data entry, records, selection, handover |
 | 07 | [Follow-up Automation, Nurturing, Segments, Deliverability](chapters/ch07-follow-up-automation-nurturing-and-deliverability.md) | Triggers, nurture, RFM, retention, list health, messaging, AI guardrails |
 | 08 | [Data Protection and Consent Basics](chapters/ch08-data-protection-and-consent-basics.md) | Minimisation, consent proof, opt-out, messaging and calls, scraping, tracking, pointers along the lead path |
-| 09 | [CRM Implementation, Migration and Stack Governance](chapters/ch09-crm-implementation-migration-and-stack-governance.md) | Account/contact structure, minimal start, stages and closing, data migration, integrations, customisation owners, tool audit |
+| 09 | [CRM Implementation, Migration and Stack Governance](chapters/ch09-crm-implementation-migration-and-stack-governance.md) | Account/contact structure, minimal start, stages and closing, data migration, integrations, customisation owners, tool audit, when to move from a sheet to a CRM |
 | 10 | [Automation Patterns, Segments and First-Party Data](chapters/ch10-automation-patterns-segments-and-first-party-data.md) | Flow layout and shadow runs, frequency caps, sending setup, segment lines, RFM, preferences as data, incrementality, messaging tiers, callbacks |
 | 11 | [CRM Strategy, Sales Playbook and Revenue Operations](chapters/ch11-crm-strategy-playbook-and-revenue-operations.md) | Four-line CRM strategy, integrate-segment-automate order, playbook, lost-deal material, RevOps axes, handoff service levels, shared credit for product-qualified leads |
-| 12 | [Outbound Sequence Design and Channel Choice](chapters/ch12-outbound-sequence-design-and-channel-choice.md) | Channel per segment, sequence exits, channel and trigger classes, warm call, five-point review |
+| 12 | [Outbound Sequence Design and Channel Choice](chapters/ch12-outbound-sequence-design-and-channel-choice.md) | Channel per segment, sequence exits, channel and trigger classes, warm call, five-point review, one role per channel |
 
 ## Topic Index
 
@@ -93,7 +93,7 @@ Diagnose first: B2B or consumer, deal size, sales cycle length, who owns follow-
 - **Decision roles, discard reasons**: ch01 (1.8), ch09 (9.1, 9.3). **Calls-funnel qualification**: ch02 (2.9). **Raw lead check, offline sales, stage values**: ch03 (3.8, 3.9).
 - **Outbound numbers and stage diagnosis**: ch04 (4.10, 4.11). **Referral guardrails**: ch05 (5.7).
 - **CRM migration, integrations, tool audit**: ch09 (9.4, 9.5, 9.7). **Flow testing, frequency, RFM, incrementality, callbacks**: ch10.
-- **CRM strategy lines, data-then-segments-then-automation order, playbook, RevOps, handoff service levels**: ch11. **Sequence exits, channel and trigger, warm call, sequence review**: ch12. **Measuring the CRM-to-ads link**: ch03 (3.11).
+- **CRM strategy lines, data-then-segments-then-automation order, playbook, RevOps, handoff service levels**: ch11. **Sequence exits, channel and trigger, warm call, sequence review**: ch12. **Measuring the CRM-to-ads link**: ch03 (3.11). **Sheet or CRM, minimal freelancer CRM**: ch09 (9.8). **Role of each channel**: ch12 (12.6).
 
 ## Related Skills
 

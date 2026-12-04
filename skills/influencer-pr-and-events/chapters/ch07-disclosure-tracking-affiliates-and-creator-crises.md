@@ -33,3 +33,10 @@ Disclosure is regulated; tracking decides whether pay-for-results deals are fair
 **Evidence**: general.
 **Trade-off**: Suspending promotion mid-flight wastes spend but limits damage.
 **Does not hold when**: The issue is a single minor episode; a vetting rule (ch05) does not call for exclusion either.
+
+## 7.5 Affiliate terms to read before promoting
+**Principle**: In affiliate marketing the promoter earns a commission on sales made through a tracked link, and the merchant sets the terms: eligible products, commission, attribution window and payment terms. 7.2 and 7.3 cover tracking and verified payment; this adds what to read first.
+**How it works**: A sale outside the attribution window earns nothing, and tracking can be lost when cookies are blocked, the buyer changes device or the purchase happens after the window closes.
+**Moves**: Before promoting, read the commission, the window and the payment terms, and keep your own record of clicks and orders.
+**Evidence**: platform-statement (rates and windows depend on each programme; re-check them).
+**Does not hold when**: The deal is a flat fee with no tracked sales.

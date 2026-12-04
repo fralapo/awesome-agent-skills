@@ -85,5 +85,9 @@ Minimum fields; purpose written; source and date per record; consent proof per c
 - Review a sequence on target, relevance, request, timing and channels, exit. Channel legality: dated, verify the current text.
 - CRM-to-ads gain: measure before and after against a control period on your own data.
 
+## Additions (part 4)
+- Sheet before CRM: name, company, source, status, next step with date, amount; reminder on unanswered quotes. Switch when deals exceed one person's memory, two people share deals, or a forecast is needed; then one process, one owner, about five dashboard numbers, quarterly field review.
+- Multichannel B2B: one role per channel (search = existing need, network = roles and companies, retargeting = return, content plus short form = lead); report volume and quality; channel credit is a modelling choice.
+
 ## Red Flags
 Counting leads as success - bought lists - bots on prohibited networks - unqualified outcomes sent to the ad platform - two automations writing one field - no owner for unclassified leads.

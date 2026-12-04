@@ -79,3 +79,6 @@
 **Scroller's read** — judging a page by its first two paragraphs and headings only (ch22)
 **Tiered discount** — a small discount above one spend level and a larger one above a higher level, the first just above the typical order (ch07)
 **User story (checkout)** — a short requirement with a tickable criterion, for example total cost shown before payment (ch22)
+**Ad blindness** — viewers skipping anything that looks like an advertisement, judged by position, heavy graphics and nearness to other ads (ch23)
+**Image angle** — the reason a picture gives to believe a promise: use, detail, context, proof or scale; many shots of one angle count as one (ch23)
+**Retargeting window** — the number of days an engaged visitor stays in a retargeting audience, set from the purchase cycle (ch23)

@@ -35,7 +35,7 @@ primary-source | platform-statement | vendor-benchmark | practitioner | general.
 | Choosing or critiquing a revenue model, e-commerce economics | [ch04](chapters/ch04-business-and-revenue-models.md) | ch05 |
 | CAC, LTV, payback, churn, retention | [ch05](chapters/ch05-unit-economics-and-retention.md) | ch04 |
 | Product-market fit, PLG versus sales, trials, launches | [ch06](chapters/ch06-product-market-fit-and-growth-engines.md) | ch05 |
-| Runway, fundraising preparation, investor package | [ch07](chapters/ch07-cash-runway-and-fundraising-readiness.md) | ch05 |
+| Runway, fundraising preparation, investor package, running the raise | [ch07](chapters/ch07-cash-runway-and-fundraising-readiness.md) | ch05; `spreadsheets-and-business-planning` ch11 |
 | AI product margins and moats | [ch08](chapters/ch08-ai-products-margins-and-defensibility.md) | ch05, ch03 |
 | Quick rules and formulas | [cheatsheet](cheatsheet.md) | glossary |
 
@@ -62,7 +62,7 @@ primary-source | platform-statement | vendor-benchmark | practitioner | general.
 | 04 | [Business and Revenue Models](chapters/ch04-business-and-revenue-models.md) | Business versus revenue model, options, hybrids, tiers, ladders, creators, sourcing, e-commerce economics |
 | 05 | [Unit Economics and Retention](chapters/ch05-unit-economics-and-retention.md) | CAC, LTV, ratio, payback, churn, NRR, margin, KPIs |
 | 06 | [Product-Market Fit and Growth Engines](chapters/ch06-product-market-fit-and-growth-engines.md) | Fit signals, PLG versus sales-led, trials, repeatability, launches |
-| 07 | [Cash, Runway and Fundraising Readiness](chapters/ch07-cash-runway-and-fundraising-readiness.md) | Burn, runway, raise timing, stages, investor package |
+| 07 | [Cash, Runway and Fundraising Readiness](chapters/ch07-cash-runway-and-fundraising-readiness.md) | Burn, runway, raise timing, stages, investor package, raise planning, fundraising as a sales process, deck purpose, investor handling (7.6 to 7.9) |
 | 08 | [AI Products, Margins and Defensibility](chapters/ch08-ai-products-margins-and-defensibility.md) | Concierge validation, variable cost, data moats, practical defensibility |
 
 ## Topic Index
@@ -72,7 +72,7 @@ primary-source | platform-statement | vendor-benchmark | practitioner | general.
 - **TAM/SAM/SOM**: ch03 (3.1, 3.2). **Differentiation**: ch03 (3.6). **Value creation**: ch03 (3.7).
 - **Revenue models**: ch04 (4.2 to 4.5). **E-commerce viability**: ch04 (4.11).
 - **CAC, LTV, payback**: ch05 (5.1 to 5.4). **Churn, NRR**: ch05 (5.6, 5.7).
-- **Product-market fit**: ch06 (6.1). **Trials**: ch06 (6.4). **Runway**: ch07 (7.1). **AI moats**: ch08 (8.4).
+- **Product-market fit**: ch06 (6.1). **Trials**: ch06 (6.4). **Runway**: ch07 (7.1). **Running a raise, deck purpose, investor handling**: ch07 (7.6 to 7.9). **AI moats**: ch08 (8.4).
 
 ## Related Skills
 

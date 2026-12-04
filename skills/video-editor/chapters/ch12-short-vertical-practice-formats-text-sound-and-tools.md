@@ -81,3 +81,10 @@ SKILL.md and chapter 2 give the hook system and short-form structure; chapter 4 
 - **Evidence**: practitioner; platform-statement for recall. Market performance figures come mostly from vendors and agencies and are unverified.
 - **Trade-off**: A checklist adds a step to fast posting.
 - **Does not hold when**: community posts with no goal.
+
+## 12.12 Viewers leave after the opening, and one angle per creator
+- **Principle**: If viewers drop right after the opening, the fix is structural, not cosmetic: reach the product sooner, cut slow scenes, add captions for silent viewing, and keep the promise made in the hook. (practitioner)
+- **Moves**: Check the hold curve just after the opening; then in order move the product earlier, trim slow shots, add captions, and re-check that the body delivers what the hook promised. When several creators make the same ad, give each a different angle, for example a sceptic who changed their mind, a daily routine, or a comparison with what they used before, and show the product in use early in each (the three-part shape is in 12.11).
+- **Evidence**: practitioner; general for the three-part shape (industry convention, not a universal rule). Vendor advice, not tested independently.
+- **Trade-off**: Moving the product early can weaken the build-up of the hook; test it against the retention curve.
+- **Does not hold when**: the drop happens inside the opening itself (then the hook is the problem: see 2.4) or the piece is a slow, personal format.

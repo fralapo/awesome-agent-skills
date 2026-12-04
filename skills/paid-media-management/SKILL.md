@@ -49,6 +49,7 @@ Diagnose first: business goal, margin, measurement state, data volume, platform,
 | Affiliate, comparison shopping, display, video, audio, local, seasonal peaks | [ch12](chapters/ch12-other-paid-media-affiliate-comparison-display-video-audio-and-peaks.md) | ch03 |
 | Test budgets, native experiments, winners and scaling terms | [ch13](chapters/ch13-experiments-and-optimisation-loops.md) | ch09 |
 | Sponsoring organic posts, creative vs objective, customer content, competitor logs | [ch14](chapters/ch14-sponsoring-organic-content-and-creative-fit.md) | ch09 |
+| Search launch order, video hook and retention, retargeting windows | [ch07.11](chapters/ch07-search-keywords-and-marketplace-ads.md), [ch09.10](chapters/ch09-creative-testing-and-ad-libraries.md), [ch06.9](chapters/ch06-audiences-lookalikes-and-retargeting.md) | ch09 |
 | Marketplace phases, product listing campaigns, final-URL expansion | [ch07.9-7.10](chapters/ch07-search-keywords-and-marketplace-ads.md), [ch08.10](chapters/ch08-bidding-strategies-and-automated-campaigns.md) | ch01 |
 | Quick rules | [cheatsheet](cheatsheet.md) | glossary |
 
@@ -84,7 +85,7 @@ Diagnose first: business goal, margin, measurement state, data volume, platform,
 | 13 | [Experiments, Optimisation Loops and Native Tests](chapters/ch13-experiments-and-optimisation-loops.md) | Loop and plan, test budget, test order, native experiments, hit rate, scaling terms |
 | 14 | [Sponsoring Organic Content and Creative Fit](chapters/ch14-sponsoring-organic-content-and-creative-fit.md) | Sponsor signals, organic effect, creative vs objective, customer proof, competitor logs |
 
-Also extended: ch07.9-7.10 (marketplace phases, product listing campaigns) and ch08.10 (final-URL expansion).
+Also extended: ch06.9 (window by purchase cycle), ch07.9-7.11 (marketplace phases, product listing campaigns, launch settings), ch08.10 (final-URL expansion) and ch09.10 (video ads: hook window, retention, placement, orientation).
 
 ## Topic Index
 
@@ -99,6 +100,7 @@ Also extended: ch07.9-7.10 (marketplace phases, product listing campaigns) and c
 - **Stage messages, retargeting windows**: ch06.7. **Audience size, signal loss**: ch06.8. **Landing variants**: ch07.8. **Goal-based campaigns**: ch08.9.
 - **Ad look, seven-point check**: ch09.7. **Staged tests, fatigue**: ch09.8. **Short vertical video**: ch09.9. **Restrictions, rules, AI exports**: ch11.6. **Out-of-home, programmatic, audio**: ch12.10-12.12.
 
+- **Window by purchase cycle**: ch06.9. **Launch broad then narrow, group-level keywords**: ch07.11. **Video hook window, retention metrics, placements, orientation**: ch09.10.
 - **Optimisation loop, plan**: ch13.1. **Test budget, inconclusive results**: ch13.2. **Test order, control**: ch13.3. **Native experiments**: ch13.4. **Cost per winner, rotation**: ch13.5. **Vertical vs horizontal scaling**: ch13.6. **Small-budget routine, holdout**: ch13.7.
 - **Sponsor organic posts**: ch14.1. **Paid vs organic effect**: ch14.2. **Creative vs objective, call to action**: ch14.4. **Customer content**: ch14.5. **Competitor concept log**: ch14.6. **Marketplace phases**: ch07.9. **Product listing campaigns, feed review**: ch07.10. **Final-URL expansion**: ch08.10.
 

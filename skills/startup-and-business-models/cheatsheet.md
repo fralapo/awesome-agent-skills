@@ -56,5 +56,6 @@ What do you use today? Have you paid to solve it? What did you do last time? Wha
 - Before buying traffic: contribution margin, full CAC, payback, repeat purchase.
 - Before scaling sales: fit questions (felt, found you, pays easily, recommends).
 - Before a raise: stage named, KPIs weekly, market assumptions, deck, summary, plan, due-diligence archive.
+- Running a raise (dated theory, verify the current text): plan amount, use and order first; one founder runs it; a short focused period; several investors in parallel; the deck earns the next meeting; end meetings with a next-step question; "no" until an unconditional written offer; no real-time term negotiation; stay courteous after a no.
 - Hybrid model: one metric and one CAC per revenue stream.
 - Assets: name the lever each one moves (willingness to pay or to sell).

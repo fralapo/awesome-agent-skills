@@ -73,6 +73,12 @@ How to choose and build audiences: broad, custom from own data, lookalike, retar
 - **Sources disagree:** One commentator says a broad audience with the right objective usually beats stacked interests; another reports broad targeting bringing many non-decision-makers. Results differ by sector and region.
 - **Does not hold when:** Sensitive categories restrict targeting; check policy. Consent and data protection are regulated: dated theory for Italy/EU, snapshot 2026-12-04; verify the current text.
 
+## 6.9 Window length follows the purchase cycle
+- **Principle:** Tiers, exclusions and stage windows are in 6.4 and 6.7. One addition: the window of each tier follows how long the product takes to decide, so that each segment's results stay separately readable.
+- **Moves:** Build the longest windows from social engagement and site visits, medium windows from content views and the shortest from cart or checkout starts. Lengthen the windows for expensive products and shorten them for impulse purchases. Exclude people who moved further down the funnel from every higher segment.
+- **Evidence:** vendor-benchmark (a commercial guide; the lengths are orders of magnitude, not platform limits).
+- **Does not hold when:** Traffic is too low to fill tiers (6.4).
+
 ## Checklist
 1. Broad audience tested before narrow structures.
 2. Seed coherent, value-ranked, refreshed; consent basis confirmed.

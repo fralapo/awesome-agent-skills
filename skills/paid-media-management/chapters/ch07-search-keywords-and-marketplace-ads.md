@@ -82,6 +82,15 @@ How keyword-driven campaigns are planned and tended: intent grouping, match type
 - **Does not hold when:** The feed is poor or the catalogue changes daily without an owner.
 - **Risk:** Excluding or cutting a product for spending without sales when the cause is its price, image or stock. Check those first.
 
+## 7.11 Launch settings: broad first, then narrow
+- **Principle:** At launch a search campaign needs room to deliver. Start with the broadest match type and a substantial keyword set per ad group, then move the terms that prove themselves into narrower match types after a learning period. Matching that is too narrow at launch can cut volume before you know which queries convert.
+- **How it works:** Keywords are set at ad group level, so each group carries its own set and its own negatives. A platform recommends a broad starting set per group (around twenty keywords; platform-statement, re-check the current limit) and a large negative list that grows as irrelevant queries appear. Themed groups keep one coherent creative per group; whether brand and non-brand terms share a campaign is a choice made against the goal (protect the brand name or acquire new customers), and 7.7 and 7.2 already advise separate campaigns for brand, non-brand and competitor terms.
+- **Moves:** Launch broad, review the search-term report (7.3) on a fixed rhythm, add irrelevant queries as negatives and pause keywords that bring the wrong traffic before raising budgets. Move proven terms to phrase or exact match after the learning period. Edit keywords inside the existing group instead of rebuilding it.
+- **Evidence:** platform-statement (launch order, set size, group-level keywords; match-type names and limits are platform-specific and change); practitioner (themed groups, brand mix).
+- **Trade-off:** Broad launch buys information at the price of some wasted clicks.
+- **Does not hold when:** Tracking is weak (7.2: do not broaden) or the budget is too small to learn from broad queries.
+- **Sources disagree:** Launching broad here is the platform's order; 7.7 records a practitioner view that doubts how far to rely on broad match. Test on your own account with negatives reviewed early.
+
 ## Checklist
 1. Keywords grouped by intent; one landing page per intent.
 2. Negatives reviewed against search terms; effect on reach checked.

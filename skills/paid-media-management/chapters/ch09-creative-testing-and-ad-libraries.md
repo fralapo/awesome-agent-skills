@@ -78,6 +78,15 @@ How to produce and test paid creative so results are readable, how creator conte
 - **Sources disagree:** User testimonies conflict on whether paid promotion lowers organic reach; no public evidence confirms it.
 - **Does not hold when:** The product is not suited to short video or no one can produce native content.
 
+## 9.10 Video ads: hook window, retention, placement and orientation
+- **Principle:** A paid short-video ad is judged like organic content: if the opening does not hold the viewer, it is skipped. Compare video creatives on retention, not on total views, and check a video against a few simple questions before spending. 9.9 covers the native vertical style; this section adds the window, the metrics and the format fit.
+- **How it works:** Open with the product in use, a question, a strong claim or a visible transformation; skip long intros and logo animations; speak in a natural first-person voice with specific, true claims. Retention metrics for comparing variants of one campaign are view rate at about 2 and 6 seconds, completion rate, and average watch time with the share who pass a set point (practitioner; thresholds are not standard, compare only within a campaign). Total views only size reach. Native in-feed placements look like content and suit sustained reach; full-screen or top-of-feed placements buy attention at a fixed moment, usually cost more and fit a launch day (platform-statement; their prices and availability are not public, ask the platform). A four-question check: does it hook early, show the brand early and keep it visible, create a feeling or thought through people, humour or curiosity, and say what to do (platform-statement, from a guide built around longer video; its effectiveness percentages are not used here).
+- **Moves:** Write the hook for the first seconds before anything else. For a fifteen-second product video: the gesture or problem first, the brand in the first third, a person reacting to the product, then one clear instruction. Match the format to the job: peak attention, sustained reach or sales. For automatic video generation inside automated campaigns, supply your own video in each orientation (landscape, square, vertical) and set product filters so the products shown match the landing page; otherwise the algorithm chooses.
+- **Evidence:** platform-statement (hook window, placements, orientation), practitioner (retention metrics).
+- **Trade-off:** A tight hook window favours clarity over brand storytelling.
+- **Does not hold when:** The medium is audio or out-of-home (12.10, 12.12).
+- **Sources disagree:** Hook window: platform guidance gives about 3 seconds for the offer and 6 for the hook, an industry consultant cites 2 seconds; test more than one window. Video requirements by campaign type: one page lists videos as optional (at least 10 seconds each, about 15 seconds in total), another says at least one video of 10 to 60 seconds is needed and generates one if none is supplied; both are dated, verify the current text.
+
 ## Checklist
 1. Hypothesis, metric, budget and duration written before launch.
 2. One variable per test; same event and window across variants.

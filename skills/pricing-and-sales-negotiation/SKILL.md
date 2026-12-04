@@ -85,7 +85,7 @@ Pick the row that matches the situation, read the chapter, then adapt. Always **
 | [ch05](chapters/ch05-discovery-and-qualifying.md) | Discovery and Qualifying | three-variable test, MLE, client types, discovery frame, post-sale "what almost stopped you", paid diagnosis |
 | [ch06](chapters/ch06-sales-conversation-and-closing.md) | The Sales Conversation and Closing | meeting anatomy, serve-ask-listen-empathise-summarise, retreat and follow, risk reversal |
 | [ch07](chapters/ch07-proposals-bids-and-pitches.md) | Proposals, Bids, RFPs and Pitches | bid vs proposal vs pitch, one-page proposal, prioritisation grid, RFP, outreach, success criteria and proof inside the proposal |
-| [ch08](chapters/ch08-objections-discounts-and-budget.md) | Objections, Discounts and Budget Gaps | embrace and pivot, raise it first, effort-vs-result, concession script, charity triage |
+| [ch08](chapters/ch08-objections-discounts-and-budget.md) | Objections, Discounts and Budget Gaps | embrace and pivot, raise it first, effort-vs-result, concession script, charity triage, pre-approved discount limits and quote-to-cash breakpoints |
 | [ch09](chapters/ch09-negotiation-conduct-and-scope-control.md) | Negotiation Conduct and Scope Control | feeling-thought-reaction, three barriers, concession rules, change orders, ambiguity and the cost of asking, buyer emotions |
 | [ch10](chapters/ch10-positioning-niche-and-getting-found.md) | Positioning, Niche and Getting Found | room and distance tests, escaping commodity, ERRC, funnel, referrals |
 | [ch11](chapters/ch11-packaging-offers-and-retainers.md) | Packaging, Productised Offers and Retainers | offer design sequence, tension map, tiers, guarantees, sprint package, four service formats, offer sentence |
@@ -112,6 +112,7 @@ Pick the row that matches the situation, read the chapter, then adapt. Always **
 - **Charity, exposure, trade for services** → ch08
 - **Closing, next step, risk reversal** → ch06
 - **Discount requests** → ch08
+- **Pre-approved discount limits, quote-to-cash breakpoints, one quote template** → ch08
 - **Discovery questions, five whys** → ch05
 - **Fixed fee vs hourly vs day rate** → ch02
 - **Guarantees, bonuses** → ch11, ch08

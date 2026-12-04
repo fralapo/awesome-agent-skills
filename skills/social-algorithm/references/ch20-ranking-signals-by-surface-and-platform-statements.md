@@ -81,6 +81,13 @@ Platforms describe their recommendation systems in general terms: the categories
 - **Trade-off**: designing for several signal families at once dilutes each piece; pick one primary action per piece (Ch 26).
 - **Does not hold when**: the platform publishes nothing on its recommendations; then use only your own measures.
 
+## 11. Marketplace Feeds: Saved Preferences as the Investment
+- **Principle**: a marketplace platform describes its feed as ranked by the user's interactions (views, favourites, clicks), browsing and purchase history, and the accounts the user follows. Saved preferences such as favourites and size filters are therefore the investment that makes the next visit more relevant.
+- **Moves**: check that the feed reorders as you interact; treat favourites and saved filters as the setup that improves each return visit; newly listed items can carry extra weight, which gives a fresh signal to the variable reward (Ch 10). For a seller, list or refresh items with the shoppers' saved filters in mind (sizes, categories); verify any assumption against the platform's own help text.
+- **Evidence**: platform-statement (the platform's own description of its ranking; it changes over time). The link to a habit loop is an interpretation: no independent study of habit formation in such marketplaces was found.
+- **Trade-off**: a feed tuned to past behaviour narrows what the shopper sees; fresh listings are the counterweight.
+- **Does not hold when**: the platform is not a marketplace, or its help text no longer describes these signals.
+
 ## Common Mistakes
 - Treating a named signal as a formula, or quoting a point score as a rule.
 - Re-uploading watermarked files and wondering why a feed ignores them.

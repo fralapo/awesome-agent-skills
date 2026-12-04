@@ -87,6 +87,10 @@ Figures are orientation from vendor, practitioner or platform guidance (snapshot
 - Launch subject: the problem and the change, in the audience's words.
 - Date-triggered flow: one date format at entry, count empty fields, test with a contact whose date is tomorrow.
 
+## Video and Audio Ads (ch05, 5.9)
+- Video: attention, branding, connection, direction; hook in first image and sentence, brand early, one call to action; script in two columns, read aloud with a timer.
+- Audio (about 30 s): greeting or question ending on the brand name in 5 s, offer in one sentence, three points rising in importance, one specific action; word counts differ by source (about 55 to 80), so time it.
+
 ## Testing and AI
 1. Metric and threshold decided first; one element changed; decide on clicks.
 2. Brief an assistant with audience, purpose, format, length, facts, proof, house-style examples.

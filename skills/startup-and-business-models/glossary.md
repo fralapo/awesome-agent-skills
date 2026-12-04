@@ -26,6 +26,7 @@
 **SAM / SOM / TAM** — serviceable, obtainable and total addressable market (ch03)
 **Sales-assist** — a salesperson contacting users already relying heavily on a self-serve product (ch06)
 **Stakeholder map** — power and interest of people affected by or influencing the project (ch02)
+**Lead investor** — the investor who commits first and effectively sets the price and pace of a round (ch07)
 **Value ladder** — offers arranged by rising value and price (ch04)
 **Value proposition canvas** — fit check between one segment's profile and one offer (ch02)
 **Willingness to pay / to sell** — the levers of value creation: customers' and suppliers' or employees' (ch03)

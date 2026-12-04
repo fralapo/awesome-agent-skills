@@ -47,3 +47,6 @@
 **Native experiment** — platform-run test with a control and a treatment arm splitting traffic (ch13.4)
 **Product listing campaign** — feed-matched, per-click campaign with product-level bids (ch07.10)
 **Test budget** — variants x days x minimum spend per variant (ch13.2)
+**Retention metrics (video)** — view rate at 2 and 6 seconds, completion rate, average watch time; used instead of total views (ch09.10)
+**Native in-feed placement** — ad that looks like content; sustained reach, versus premium full-screen placement for a fixed moment (ch09.10)
+**Launch broad, narrow later** — start with broad match and a wide keyword set, move proven terms to phrase or exact (ch07.11)

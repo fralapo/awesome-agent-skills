@@ -51,6 +51,8 @@
 
 **Acceptable price range** — interval between the lower and upper limits found with the four-question method (ch14)
 **Champion** — internal person who sells for you when you are absent, proven by access and action, not sympathy (ch16)
+**Pre-approved discount limit** — a discount ceiling fixed in advance and approved automatically; only exceptions go to finance (ch08)
+**Quote-to-cash breakpoint** — a step where the path from quote to payment commonly breaks, such as terms seen late or hand-rebuilt quotes (ch08)
 **Contribution** — price minus variable cost per unit; the base for judging discounts (ch13)
 **Decoy effect** — a clearly worse option beside a similar one shifting choice to the neighbour; mixed replication (ch14)
 **Door-in-the-face** — large request first so the smaller feels like a concession; results mixed (ch17)

@@ -41,6 +41,9 @@ Goal -> audience -> key messages -> outlets the audience reads -> calendar -> me
 - Ambassadors: seed first, extend only if first results hold; B2B: measure over the sales cycle.
 - Event promotion: one call to action and one link per post; align posts with the live schedule.
 
+- Creator video traits: phone, vertical, natural light, clean audio, first person to camera, product in use early; two or three openings offered, short forbidden-phrase list.
+- Affiliate: read commission, attribution window and payment terms before promoting; keep your own click and order record.
+
 ## Customer content
 Ask first; credit; organic repost = simple message; ads or email = written consent and defined right.
 

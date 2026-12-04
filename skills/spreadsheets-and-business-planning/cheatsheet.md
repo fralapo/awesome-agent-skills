@@ -78,7 +78,19 @@ LTV-to-CAC above 3 with gross margin at least 80 percent; payback under 12 month
 | Current ratio | Current assets / current liabilities |
 | Quick ratio | Same without stock and prepaid items |
 | Earned value | CV = EV - AC; CPI = EV / AC; SPI = EV / PV; EAC = BAC / CPI if trend continues |
+| Balance identity | Assets - (liabilities + equity) must be zero; stop the report if not |
 Ratios below or above 1 are not verdicts: read them with cash timing and sector.
+
+## Runway, Raise and Valuation Range (ch11; dated theory, verify the current text)
+| Item | Rule |
+|---|---|
+| Runway | Cash / net burn; assumptions on one input sheet; keep a no-new-money version |
+| Raise size | People x monthly cost x months, plus other costs; several amounts; gate on unit metrics |
+| Share ceded | Investment / post-money; check, not target (instruments: business-law-basics-italy ch13) |
+| No revenue | Scorecard or factor method, capped factors; at least two methods, show a range |
+| With revenue | Discounted cash flow, multiples, cost to duplicate, book value, weighted scenarios; each has a blind spot |
+| Fund fit | Stage, sector, size, value added, references from funded founders |
+| Revenue-based financing | Effective cost with all fees versus a loan; test in weak-sales case; not to cover losses |
 
 ## Hand-over Checklist
 1. Opens on a summary: title, three key numbers, ordered table.

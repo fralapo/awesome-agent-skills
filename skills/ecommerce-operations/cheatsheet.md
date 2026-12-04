@@ -41,6 +41,9 @@ Figures are orientation from platform guides or vendors; use your own data. Veri
 | Payment fees | Apply to the full total including shipping; add handling and stock insurance to costs |
 | Crowded peak | Consider a different date with a credible reason; goal and cost per customer set first |
 | Dearer paid traffic | Grow an opt-in list, offer early access and gifts, segment by intent (consent first) |
+| Compare channels | One budget, a column per channel plus total; decide on contribution margin, not revenue |
+| Marketplace in Q4 | Restock early, fallback for its logistics, cap spend when channel margin is below target |
+| Plan upgrade | Savings on fees and apps plus real added revenue must clearly exceed the subscription difference; compute from your own statements |
 
 ## Reorder point
 daily sales x lead time (days) + safety stock; order before stock reaches it. Monthly granularity.

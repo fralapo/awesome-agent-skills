@@ -41,6 +41,7 @@
 **Segment** — a saved dynamic group built from conditions that updates as data changes (ch07)
 **Tag** — a label recording an action or interest on a contact; needs a written rule (ch07)
 **Two-way SMS** — text conversation where a person with history answers replies (ch10)
+**Four-stage video ad** — attention, branding, connection, direction; one job per stage (ch05)
 **Value matrix** — a grid linking each role's problem, product value and message (ch11)
 **Warm-up** — gradual volume growth starting with the most engaged contacts (ch08)
 **Win-back** — a sequence aimed at reactivating lapsed customers (ch07)

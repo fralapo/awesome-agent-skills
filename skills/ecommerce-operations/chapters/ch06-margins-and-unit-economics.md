@@ -56,6 +56,14 @@ Judge a shop by what each order leaves after all variable costs, not by revenue 
 - **Trade-off**: A fuller cost base lowers the apparent margin, which is the honest figure.
 - **Does not hold when**: The provider's fee rules differ; fee bases depend on the provider and the country. Read them from your own statements.
 
+## 6.9 Compare sales channels by contribution margin
+- **Principle**: Compare channels by contribution margin (price minus variable channel costs), not by revenue: a channel with higher fees can still pay if its orders need no advertising, and a cheap-fee channel can lose money once advertising is added.
+- **How it works**: Build one budget with a column for each channel and one for the total, each with the variable costs of 6.1 plus that channel's fees, advertising share and return rate. The channel decision comes from each column's contribution margin, with the platform and payment comparison of 1.2 and 6.8 feeding the fee lines.
+- **Moves**: Cap marketplace advertising spend when the channel's margin falls below the target set in the budget. Re-read fees from statements each period.
+- **Evidence**: general. Fee structures differ by channel and country; verify current rates.
+- **Trade-off**: A separate column per channel takes more upkeep and shows which channel carries the business.
+- **Does not hold when**: One channel only, or channels share costs that cannot be split sensibly (then allocate by a stated rule and say so).
+
 ## Common mistakes
 - Ignoring returns and payment fees in margin.
 - Raising AOV while conversion falls.

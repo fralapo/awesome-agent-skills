@@ -95,6 +95,20 @@ Content that earns references is useful, specific, numeric or emotional, and dis
 - **Trade-off**: the sheet takes time to build; it pays off on sites with many articles.
 - **Does not hold when**: the site has few pages; judge them one by one.
 
+## 3.15 An article earns its place by supporting a commercial page
+- **Principle**: A blog article is worth writing when it sends readers to a commercial page; without a page to link to, an informational article adds little to a shop. Already described as a bridge in [4.1](ch04-site-structure-and-internal-links.md); this section adds the planning step.
+- **How it works / sequence**: Plan each article in three columns: topic, search intent, and the commercial page it leads to. Build topics from queries that already show impressions without clicks and from questions customers ask before buying. Assign one article per topic cluster ([4.2](ch04-site-structure-and-internal-links.md)).
+- **Moves**: If a topic has no commercial page to point to, either create the page first or drop the topic. After publishing, check that the article links to that page with a relevant anchor.
+- **Evidence**: practitioner.
+- **Trade-off**: Choosing topics only by search volume can miss real demand, because some high-volume informational queries show an answer box at the top and attract few clicks ([1.4](ch01-search-intent-and-keyword-research.md), [7.2](ch07-measurement-audit-and-reporting.md)).
+- **Does not hold when**: The site is a publication whose product is the content itself.
+
+## 3.16 Prepare images at display size before upload
+- **Principle**: Images are often the heaviest part of a page, and the largest saving comes from preparing each image at the size it is shown, before it is uploaded. Complements 3.5 and the speed work in [5.5](ch05-technical-seo-and-indexation.md).
+- **How it works / sequence**: Resize each image to the space it fills; choose a format and compression suited to the content (consider WebP); only then let a compression tool handle what is left.
+- **Evidence**: platform-statement. Free and paid limits of compression tools are product-specific: check them before relying on one.
+- **Does not hold when**: The image is meant to be zoomed or printed; keep a larger version for that use.
+
 ## Common Mistakes
 - Repeating the keyword, copying competitor headings, publishing without a read-through.
 - Chasing a plugin's green score or a social-share count as ranking.

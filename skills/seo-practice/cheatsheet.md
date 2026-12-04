@@ -104,6 +104,10 @@ Helps the searcher? Showable to the engine and the client? Any bought or automat
 - Title matches main heading; alt text describes; link text names the target. Quality questions: original? goal reached? worth saving? named author? Page by lifecycle stage: new, growing, plateaued, declining.
 - Links (6.12): hypothesis with control pages; authority scores only as a first filter; keep a register of paid links and mark them.
 
+### Article plan and images (ch03 3.15-3.16)
+- Plan each article in three columns: topic, intent, commercial page it leads to; topics from impressions without clicks and pre-purchase questions; one article per cluster; no target page, no article.
+- Images: resize to display size, pick format (consider WebP), then compress; keep a larger copy for zoom or print.
+
 ### Strategy, return and roadmap (ch16; ch03 3.14; ch10 10.12; ch12 12.10)
 - Return = (value of organic conversions minus SEO costs) divided by SEO costs; all costs counted, organic-only conversion tracking, cautious and expected scenario over 12-24 months, assumptions written down.
 - Each cluster gets a funnel stage; content must exist at all three (discover, compare, decide); compare conversions by stage.

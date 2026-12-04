@@ -60,6 +60,13 @@ Most disappointment with AI assistants comes from using the wrong shape of syste
 - **Trade-off**: Planning time against a runaway loop and an unexplained bill.
 - **Does not hold when**: The task is truly open-ended and the cost of a wrong path is low; an agent with limits then justifies itself.
 
+## 1.8 Desktop interface or terminal: one architecture, two doors
+- **Principle**: A desktop agent interface and a terminal coding agent share the same underlying architecture; they differ in how you reach it and how much you can configure.
+- **Moves**: If you have never used a terminal, start with the desktop interface. If you need more control and portability, move to the configurable one; the choice is not final, and you can use both. When switching, re-add skills and settings and test one real task (1.4).
+- **Evidence**: platform-statement; product lines and what each plan includes change, so check the current product page.
+- **Trade-off**: The desktop route lowers the entry cost; the terminal route gives more control at the price of a learning step.
+- **Does not hold when**: The two interfaces expose different features in your product version; check before assuming they match.
+
 ## Practical checklist
 1. Write what decides the next step: you, code or the model.
 2. Try one request with good context before building a chain; try a chain before an agent.

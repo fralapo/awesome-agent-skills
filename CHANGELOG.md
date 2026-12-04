@@ -2,6 +2,10 @@
 
 Versions follow the plugin version in `.claude-plugin/plugin.json`.
 
+## 1.42.0 (2026-12-04)
+
+- Second pass on rerouted material, theory only and source-free: new chapters `conversion-and-paid-growth` ch23 (ad blindness, image angles, retargeting windows) and `spreadsheets-and-business-planning` ch11 (runway, raise sizing, valuation ranges), plus new sections in `ai-prompting-and-agents-practice`, `copywriting-and-email-marketing`, `ecommerce-operations`, `freelance-designer-ops`, `influencer-pr-and-events`, `lead-generation-and-crm`, `paid-media-management`, `pricing-and-sales-negotiation`, `seo-practice`, `social-algorithm`, `startup-and-business-models` and `video-editor`. Fundraising content is a dated snapshot ending with "verify the current text"; disagreements between sources are marked "Sources disagree:".
+
 ## 1.41.0 (2026-12-04)
 
 - 25 new chapters and about 100 new sections added to 30 existing skills, theory only and source-free, with SKILL.md maps, cheatsheets and glossaries updated: `ai-assisted-content-and-automation`, `art-director`, `brand-strategy-storytelling`, `business-law-basics-italy`, `client-acquisition-and-service-offers`, `coding-with-agents`, `conversion-and-paid-growth`, `copywriting-and-email-marketing`, `creative-director`, `crypto-and-digital-assets`, `digital-analytics-and-tracking`, `ecommerce-operations`, `economics-finance`, `freelance-designer-ops`, `graphic-designer`, `influencer-pr-and-events`, `lead-generation-and-crm`, `local-seo-and-service-sites`, `marketing-mba`, `paid-media-management`, `personal-finance-italy`, `presentation-design`, `pricing-and-sales-negotiation`, `product-management-practice`, `seo-practice`, `small-agency-operations`, `ux-ui-expert`, `video-editor`, `workshop-facilitation`, `youtube-channel-growth`.

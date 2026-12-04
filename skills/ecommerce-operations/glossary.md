@@ -5,7 +5,7 @@
 **Buy-now-pay-later** — payment method where the merchant is paid at once and the customer pays later or in instalments (ch01)
 **Cash on delivery** — payment collected by the courier at delivery; slows collection (ch01)
 **Centroid** — mean of the points of one cluster in k-means (ch08)
-**Contribution margin** — unit price minus unit variable cost (ch06)
+**Contribution margin** — unit price minus unit variable cost (ch06); compared per channel in one budget (6.9)
 **Custom label** — a feed field used to segment products for bids and budgets (ch03)
 **Disapproval** — a feed item rejected by an ad platform, so it cannot be shown (ch03)
 **Drop** — limited release that sells through real scarcity, not discounts (ch07)

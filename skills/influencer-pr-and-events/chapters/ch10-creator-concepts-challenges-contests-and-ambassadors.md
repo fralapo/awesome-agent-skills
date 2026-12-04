@@ -95,3 +95,12 @@ Italy/EU, snapshot 2026-12-04 (rights and contract terms): verify the current te
 **Trade-off**: Repetition across formats needs consistent messages and a longer horizon.
 **Does not hold when**: The author declines, or the brand has no people willing to speak publicly.
 Italy/EU, snapshot 2026-12-04 (disclosure of promoted posts): verify the current text.
+
+## 10.12 The traits of creator video that reads as ordinary content
+**Principle**: Creator videos that read as ordinary content usually share a few concrete traits: filmed on a phone, vertical, natural light, clean audio, a person speaking to camera in the first person and the product in use early. 10.4 and 10.5 give the principle; this lists the format.
+**How it works**: A simple shape is phone capture, a person talking to camera and a use moment such as unboxing, demo, before and after or first reaction.
+**Moves**: Give creators two or three possible openings and let them adapt; keep the list of forbidden phrases short.
+**Evidence**: practitioner (agency practice guidance).
+**Trade-off**: A loose, phone-made look gives up polish for credibility.
+**Does not hold when**: The ideal format varies by product and audience; test it.
+Hand-off: paid use of such videos is in `paid-media-management` (ch09.10).
