@@ -39,6 +39,7 @@
 **Sequence** — a planned set of contacts over time and channels with exit conditions (ch12)
 **Service window** — the period after a user's last message in which free-form business replies are allowed (ch07)
 **Shadow mode** — running an automation that only logs what it would do (ch07)
+**Sales enablement** — training, materials and coaching for sellers, judged on one measured result such as ramp-up time or win rate (ch11)
 **Single source of truth** — the one system that owns a data item; others read it (ch06)
 **Suppression** — removing never-engaged or opted-out contacts from sends (ch07, ch08)
 **Trigger (sequence)** — the event that starts a sequence, such as a signal, sign-up or referral (ch12)

@@ -42,7 +42,7 @@ Conversion optimisation is a **series of small decisions, not a taste contest**:
 ## 17.6 From insight to action
 - **Principle**: An insight is worth something only if it changes a decision. The chain is: data, interpretation, action, verification metric.
 - **How it works**: Example pattern: most revenue comes from a few products (data); the others have low margin (interpretation); concentrate budget on the strong products and use the others in bundles (action); check contribution per session after two weeks (verification).
-- **Moves**: Close every analysis with three lines: what I will do, when I will recheck it, and which number would show I was wrong. Typical links: if the break-even ratio is above the current ratio, revise price, order value or product before touching the campaign; if cohort value falls, look at audience and offer; if payback is longer than available cash, cut budget or move the offer toward a second purchase ([ch13](ch13-budget-break-even-and-scaling-paid-spend.md)). End each weekly review with one decision for the next week.
+- **Moves**: Close every analysis with three lines: what I will do, when I will recheck it, and which number would show I was wrong. Typical links: break-even above current ratio: 13.2; if cohort value falls, look at audience and offer; if payback is longer than available cash, cut budget or move the offer toward a second purchase ([ch13](ch13-budget-break-even-and-scaling-paid-spend.md)). (weekly decision: 16.9)
 - **Evidence**: general. Rules of thumb; the right action depends on the business.
 
 ## 17.7 When a result is not a result

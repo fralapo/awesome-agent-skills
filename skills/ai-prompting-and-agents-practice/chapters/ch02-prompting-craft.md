@@ -72,6 +72,14 @@ A prompt is a brief, not a spell. This chapter covers how a model uses what you 
 - **Trade-off**: Extra turns against a prompt that fits your cases.
 - **Does not hold when**: The prompt is trivial.
 
+## 2.10 Goal and metric before the first draft
+- **Principle**: Decide what success means, and how you will test it, before asking a model to draft anything.
+- **How it works**: A draft judged only by whether it sounds good cannot be compared with the next one. A goal stated as an outcome (more quote requests rather than more visibility) gives the test its direction. Vendor prompt guides recommend success criteria and a way to test them; the five-step order below is a practitioner synthesis, not a standard.
+- **Moves**: (1) write the goal and its metric; (2) gather context and data (ch03, 3.6); (3) pick the tool; (4) write a structured prompt and iterate (2.3, 2.5); (5) check by a person and measure. Keep two or three test cases with a known good answer and run them again whenever the prompt or the model changes (2.8). Business context that every conversation needs belongs in the one-page document of ch03, 3.6.
+- **Evidence**: platform-statement (criteria and testing); practitioner (the five-step order).
+- **Trade-off**: A few minutes of setup against drafts that cannot be compared.
+- **Does not hold when**: A one-off request with no repeat use.
+
 ## Practical checklist
 1. Context first: facts, files, audience, format, length.
 2. Purpose and reason for each constraint.

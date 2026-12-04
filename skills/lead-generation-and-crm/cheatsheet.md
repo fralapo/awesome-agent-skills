@@ -80,6 +80,7 @@ Minimum fields; purpose written; source and date per record; consent proof per c
 - Playbook: a few pages; ideal and excluded customer, stages with exit criterion, questions per stage, standard messages; keep a "why we lose" page.
 - RevOps axes: processes, systems, people; every handoff has deliverer, receiver, required fields, time limit.
 - Product-qualified leads: agree sales credit in advance.
+- Sales enablement: one target result (ramp-up, win rate, deal size, cycle length); compare trained and untrained sellers; course completion is not a result.
 - Channel per segment with owner and rule; sequence = goal of one meeting, ordered contacts, exits per step (person or company level).
 - Start from a real event, not the list load date; warm call = identity, reason from the signal, one question, one small next step.
 - Review a sequence on target, relevance, request, timing and channels, exit. Channel legality: dated, verify the current text.

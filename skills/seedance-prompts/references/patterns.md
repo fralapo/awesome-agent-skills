@@ -228,6 +228,31 @@ Quick-look labels recurring across the corpus:
 | Stop motion | `animated on twos, 12fps, snap not glide, no smooth interpolation` |
 | Game UI / livestream | `fixed full-screen HUD, FOV breathing, HUD text ≠ dialogue language` |
 
+## Multi-clip projects: stills first, identity block across clips
+Snapshot 2026-12-04. Practitioner and general guidance, not a measured comparison; no tool guarantees
+consistency, so test the method on a small sample of clips before committing to a whole project.
+
+**Fix the look in stills before motion.** Practitioners report more control from this order than from
+generating video from scratch: (1) produce the storyboard frames as still images, using shared character and
+location references (see the `image-gen-prompts` skill); (2) choose the first frame of each clip from those
+stills and feed it as the image reference; (3) run low-resolution motion tests of each clip; (4) only then
+spend the high-quality renders.
+
+**The model does not remember a character from one clip to the next.** Consistency across clips comes from
+repeating the same ingredients in every prompt:
+- Keep one **identity block** (fixed subject and outfit description) and paste it **unchanged** into the prompt
+  of every clip. Do not paraphrase it between clips.
+- Reuse the **same reference images** throughout the project. Prefer a **character sheet** (several angles on a
+  clean background) to a single image.
+- Describe **one action per clip** and keep camera terms constant across clips of the same scene.
+- Scope note: this is about separate clips. *Within* one clip the rule above still holds (lock identity once in
+  a fixed block, repeat only a short named anchor per shot), so the two pieces of advice do not conflict.
+
+**Exclusions as concrete items.** One vendor prompting guide advises listing the elements to exclude directly
+(for example visible text, invented logos) rather than writing sentences that begin with "no" or "not". This is
+consistent with the `排除:` list used above; check the current guide for the model version in use. Add titles
+and logos in post-production.
+
 ## Timing & Negative-List Discipline
 
 Two structural rules that separate the strongest prompts from the rest of the corpus, independent of category:

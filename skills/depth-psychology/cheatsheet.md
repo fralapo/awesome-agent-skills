@@ -150,6 +150,8 @@ Readings are interpretive. Historical claims attached to them (primordial matria
 | Free will, brain hemispheres (Ch2) | Philosophical question; lateralisation is a pop simplification | No free will; a right-brain to left-brain history of humanity |
 | Workplace assertiveness (Ch7) | — | Personal opinion and experience; assumes the worker has options |
 
+| Self-compassion and thought labelling (Ch9) | Three-part concept (kindness, shared failure, balanced awareness); labelling a thought as a thought; both from experimental and self-help psychology | Link to motivation not referenced; persistent harsh self-criticism that blocks daily life belongs to a qualified professional |
+
 Excluded on purpose: esoteric material in the source (reincarnation, "astral", magic, entities, chakras) and the self-help tips flagged as not to relay.
 
 ## Quick Counts

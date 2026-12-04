@@ -139,6 +139,19 @@ How to decide what to do first, how to estimate, and how to choose candidates fo
 ## 10.10 A simple annual-to-weekly system
 Choose a few annual goals, split each into quarterly measurable results, turn each result into an if-then action, use leading indicators where possible, check weekly and quarterly and estimate time from what similar work cost in the past (a general method, not a validated system). The team-level equivalent is in ch02.
 
+## 10.11 OKR principles for one person
+**Principle.** Public OKR guidance is written for teams, but the principles transfer to a single person: few objectives, numeric key results instead of activities, frequent review and a quarterly cycle.
+**Moves.**
+- Keep one or two objectives for the quarter.
+- Write each key result as a number with a baseline and a target.
+- Put activities in a separate plan, and put a weekly review in the calendar (10.9).
+- Calibrate the numbers on your own data.
+**Risk.** Individual OKRs turning into a task list. Safe alternative: keep key results as outcomes and move tasks into the separate plan.
+**Evidence.** general (an adaptation of team principles; no dedicated source).
+Sources disagree: ch02 (2.9) notes that some sources treat individual OKRs as normal while others observe that they turn into task lists and blur with evaluation. Both are kept; the one-person case above has no pay or ranking attached, which removes the evaluation risk but not the task-list risk.
+**Trade-off.** Light structure for a solo plan against the overhead of a weekly review.
+**Does not hold when.** The work is interdependent with others: start from team objectives (ch02, 2.9).
+
 ## Checklist
 1. Sort the week into four groups; date the scheduled ones.
 2. Estimate from similar completed work; log actuals.

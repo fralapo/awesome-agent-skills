@@ -2,6 +2,11 @@
 
 Versions follow the plugin version in `.claude-plugin/plugin.json`.
 
+## 1.43.0 (2026-12-04)
+
+- Last small additions, theory only and source-free: new sections in `ai-prompting-and-agents-practice`, `customer-research-and-journey`, `startup-and-business-models`, `management-and-leadership`, `behavior-and-decision-science`, `ai-ml-concepts`, `ai-adoption-in-organizations`, `depth-psychology`, `computer-science-fundamentals`, `software-engineering-practice`, `software-architecture`, `geo-ai-visibility`, `trading-methods-and-technical-analysis` (dated snapshot, "verify the current text"), `lead-generation-and-crm` and `video-editor`; app-agnostic technique added to `photocraft-expert`, `image-gen-prompts` and `seedance-prompts`.
+- Duplicate and contradiction pass on `ux-ui-expert`, `marketing-mba`, `presentation-design`, `brand-strategy-storytelling`, `graphic-designer`, `digital-analytics-and-tracking`, `freelance-designer-ops` and `conversion-and-paid-growth`: repeats turned into pointers, contradictions reconciled or marked "Sources disagree:", cheatsheets, glossaries and indexes completed.
+
 ## 1.42.0 (2026-12-04)
 
 - Second pass on rerouted material, theory only and source-free: new chapters `conversion-and-paid-growth` ch23 (ad blindness, image angles, retargeting windows) and `spreadsheets-and-business-planning` ch11 (runway, raise sizing, valuation ranges), plus new sections in `ai-prompting-and-agents-practice`, `copywriting-and-email-marketing`, `ecommerce-operations`, `freelance-designer-ops`, `influencer-pr-and-events`, `lead-generation-and-crm`, `paid-media-management`, `pricing-and-sales-negotiation`, `seo-practice`, `social-algorithm`, `startup-and-business-models` and `video-editor`. Fundraising content is a dated snapshot ending with "verify the current text"; disagreements between sources are marked "Sources disagree:".

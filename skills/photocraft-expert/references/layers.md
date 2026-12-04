@@ -54,3 +54,21 @@ Source: synthesis of *Photoshop Classroom in a Book 2026*, Lesson 4, mapped to P
 - In crowded files always pass explicit layer ids (Auto-Select picks the wrong layer).
 - Merging is irreversible; to stay editable group instead.
 - Use global light so all shadows share one angle.
+
+## Blend-mode traps: check before concluding the editor is broken
+Practitioner-level checklist (dated 2026-12-04; confirm each point on the live app with `command_list` and a
+quick test, ids and names change).
+1. **The painting tool has its own blend mode**, separate from the layer's (`paint.stroke {mode}` vs
+   `layer.setProps {blend}`). A brush left in a non-normal mode makes strokes look wrong or invisible.
+2. **A group's blend mode decides whether adjustments inside it reach the layers below.** In a pass-through
+   group, an adjustment layer inside affects everything under the group. Switching the group to Normal
+   confines the effect to the group's own contents. Name the group's mode in your plan before adding
+   adjustments inside it.
+3. **The layer's own blend mode** may be the cause of an unexpected look (Multiply darkens, Screen lightens,
+   Color keeps luminance below). Reset to Normal and compare.
+4. **Empty adjustment/fill layers in a darkening or lightening mode** can act through a mask without
+   duplicating any pixels (a common non-destructive dodge/burn or shadow-deepening trick): the mask decides
+   where, the mode decides how.
+5. **Fill and opacity are not always equivalent.** For some blend modes (and with layer styles) lowering Fill
+   gives a different result from lowering Opacity. A single tutorial reports this for a set of modes; test both
+   sliders on your version before relying on it.

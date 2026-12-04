@@ -53,6 +53,24 @@ In this model, **an indicator is a formula applied to price; it measures, it doe
 - **Rival view (general knowledge)**: academic tests of simple moving-average and oscillator rules on long index histories have found apparent profits that shrink or vanish after accounting for data snooping (many rules tried), transaction costs and out-of-sample periods; the weak-form efficiency argument says past prices should not forecast future returns once costs are counted (`investing-and-financial-history` ch02). The strongest counter-evidence in favour of trend rules comes from diversified, long-horizon trend-following across many asset classes, where returns have been documented but are lumpy and regime-dependent (5.1).
 - **Reading**: treat any indicator claim as a hypothesis to test with the checklist in ch08, and in `investing-and-financial-history` ch13.
 
+## 2.10 Average and RSI arithmetic (descriptive)
+- **Thesis**: knowing the arithmetic prevents two common misreadings: expecting a trailing average to be current, and reading an empty warm-up stretch as a signal.
+- **Mechanism**: a simple average is the unweighted mean of the last k prices (sum divided by k). Because it trails, it lags the latest price by roughly half its window: a 50-period average describes price about 25 periods ago. An exponential average weights recent data more heavily; the weights fall with age but never reach zero, so every past price still contributes a little. In dataframe-style tools a default rolling mean returns empty values for the first window-minus-one rows, because the minimum-periods default equals the window; exclude those rows before reading anything from the series. The RSI is `100 - 100 / (1 + RS)`, with RS the average gain divided by the average loss over n periods; n is 14 by convention and the averages are smoothed, not plain, so values depend on the smoothing variant and on where the data starts. It is drawn in its own panel with fixed lines at 30 and 70, separate from price, so the two scales do not distort each other.
+- **Evidence**: general (descriptive arithmetic).
+- **Trade-off**: a longer window smooths more and lags more; a smoothed RSI is steadier and depends on the start of the data.
+- **Does not hold when**: the question is a forecast; none of this is a rule or a prediction.
+- Dated theory, snapshot 2026-12-04; not investment advice. Verify the current text of any rule or setting you adopt.
+
+## 2.11 Premises, and one indicator per question
+- **Thesis**: technical analysis rests on three premises (prices reflect known information, prices move in trends, patterns repeat), and its effectiveness is debated; each indicator answers a different question.
+- **Mechanism**: moving averages show trend; the MACD compares two averages for momentum and trend changes; Bollinger bands show volatility around price; the RSI is a bounded momentum oscillator. By convention, values above 70 are labelled overbought, below 30 oversold, and around 50 show no clear trend. These are labels, not reliable signals of a turn: in strong trends the RSI can stay above 70 for long periods (2.4), and variants give different values, with divergence reading subjective. A signal is a hypothesis to test out of sample, accounting for data snooping and transaction costs, which can make results look better than they are (2.9, 8.3).
+- **Moves**: use one indicator to answer one precise question (for example, is the market trending or ranging?), confirm the answer with a tool of a different kind (correlated indicators count once, see the principle on confirmations), and check the risk plan before acting (ch06).
+- **Evidence**: general; studies are mixed, and the efficient-market view holds that past prices cannot predict future ones.
+- **Sources disagree:** the labelling convention of 70 and 30 and the existing advice in 2.4 to drop "overbought means sell" are compatible only if the labels are read as descriptions of a strong move, not as turn signals; both are kept.
+- **Trade-off**: more tools add apparent confirmation but mostly repeat the same price information.
+- **Does not hold when**: a range-bound market makes extremes the premise of a mean-reversion method (5.4).
+- Dated theory, snapshot 2026-12-04; not investment advice. Verify the current text.
+
 ## Common mistakes
 - Treating overbought as a sell signal.
 - Stacking several oscillators that measure the same thing.

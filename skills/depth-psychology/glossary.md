@@ -155,6 +155,7 @@
 **Schemas** — mental frameworks that change with era and place; this model's example is medieval witch-hunting (Ch2)
 **Screens as symptom** — this model's view that video games and smartphones are a defence against unhappiness, not its cause; research finds mixed effects (Ch7)
 **Secondary identity** — an approved or opposite identity built in answer to a parental verdict and propped up by roles, looks and possessions (Ch1)
+**Self-compassion** — outside the psychoanalytic model: three parts (kindness toward oneself after a mistake, recognising that everyone fails, balanced awareness of painful feelings); distinct from self-esteem; concept only, not therapy (Ch9)
 **Separation from the mother** — in this model, the fundamental, rarely completed separation: not ceasing to love her but no longer laying childhood images over her and others (Ch3)
 **Sessuofobia** (sex-phobic society) — this model's thesis that family, Church and school treat sex as taboo because people who find pleasure do not sacrifice for authority (Ch3)
 **Shyness vs. introversion** — in this model, introversion is innate and fearless while shyness is fear passed on by the parents; temperament research is more nuanced (Ch1, Ch4, Ch5)

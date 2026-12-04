@@ -68,7 +68,7 @@ primary-source | platform-statement | vendor-benchmark | practitioner | general.
 ## Topic Index
 
 - **Demand signal strength**: ch01 (1.3). **Threshold before test**: ch01 (1.4). **Pre-sale and pilot**: ch01 (1.5).
-- **Canvases**: ch02 (2.3 to 2.6). **Pivot**: ch02 (2.2).
+- **Canvases**: ch02 (2.3 to 2.6). **Pivot**: ch02 (2.2). **Channels and customer relationships**: ch02 (2.9). **Audience-led revenue streams**: ch04 (4.12).
 - **TAM/SAM/SOM**: ch03 (3.1, 3.2). **Differentiation**: ch03 (3.6). **Value creation**: ch03 (3.7).
 - **Revenue models**: ch04 (4.2 to 4.5). **E-commerce viability**: ch04 (4.11).
 - **CAC, LTV, payback**: ch05 (5.1 to 5.4). **Churn, NRR**: ch05 (5.6, 5.7).

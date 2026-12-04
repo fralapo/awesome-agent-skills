@@ -141,9 +141,7 @@ Verify the current text (data protection and e-privacy rules, national guidance,
 
 ## 5.9 Order of loading and the accept-all and reject-all preview test
 
-**Principle.** A consent management platform must run after the default consent state is set and before the advertising tags, because out-of-order calls break the defaults.
-
-**How it works.** The order is: default consent state, then the consent solution, then the tags it governs (5.8). When the order is wrong the default is overwritten or the tags read an empty state and fire as if consent were given.
+**Principle.** A consent management platform (the tool that shows the banner and records the choice) is checked in the tag manager preview with an accept-all and a reject-all run. The load order, the risk of trusting a visible banner and the network test are in 5.8; the clean-browser test is in 5.1.
 
 **Moves.**
 - Test accept-all and reject-all in the tag manager preview; with reject, no marketing tag should fire.
@@ -151,10 +149,6 @@ Verify the current text (data protection and e-privacy rules, national guidance,
 - Record which request fired first on each path.
 
 **Evidence.** platform-statement (dated snapshot 2026-12-04; tool behaviour changes).
-
-**Risk and safe alternative.** Assuming the banner works because it displays: test the requests, not the banner.
-
-**Does not hold when.** The audience is outside the EU/EEA; other rules apply.
 
 Regulated topic (data protection and e-privacy, Italy/EU, snapshot 2026-12-04). Dated theory, not legal advice: verify the current text.
 

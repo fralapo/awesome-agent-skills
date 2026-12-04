@@ -58,7 +58,7 @@
 | Brief before tool | audience, two-second takeaway, action; then type, colour, image (ch21) |
 | Idea to file | thumbnails, grey blocks, prototype with real copy, review |
 | Units and resolution | screen in pixels, print in physical units; about 300 dpi print and 96 dpi screen as orientation; the printer's spec wins |
-| Print zones | trim, bleed (about 2-5 mm, printer decides), safe area a few mm inside the trim |
+| Print zones | trim, bleed (about 2-5 mm, printer decides), print safe margin a few mm inside the trim (not the app safe zone, see Feed row) |
 | Formats | vector (logos, icons) vs raster (photos); PNG/SVG for graphics, JPG for photos, PDF for print |
 | Template | lock fixed parts; max-length placeholder; about 5 variants; stranger test counts rule breaks |
 | Resize | duplicate first; recheck hierarchy, crops, margins per format; print also changes bleed |
@@ -91,7 +91,7 @@
 | Pre-export | contrast, resolution, bleed, margins, 2-3 text sizes, few colours, format and weight |
 | Illustrated look | less detail, stronger outlines, fewer colours; smart filters, mask off faces, vary strength front to back; settings are starting points |
 | Watercolour look | painterly colour, outline in multiply, paper texture in multiply under it, textured-brush mask with irregular edge after the filters |
-| Safe area | test a draft upload on more than one phone; keep a generous bottom margin; do not memorise figures |
+| App safe zone (interface overlays, not print) | test a draft upload on more than one phone; keep a generous bottom margin; do not memorise figures |
 | Brand kit | logo in colour, white and black (PNG and SVG); palette with roles; two fonts with styles; two or three templates; a generated image is not a brand system |
 | Design thinking (poster) | empathise (where, how long), define in one sentence, three sketched directions, rough drafts, test with a few viewers |
 

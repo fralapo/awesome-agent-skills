@@ -49,6 +49,7 @@ Audio, then light, then image. Phone, microphone, soft light, tripod. Buy only t
 - Backups on from day one; project file plus media on separate storage; test a restore before deleting originals.
 - Duplicate the timeline before irreversible operations. Test bulk attribute paste on one clip.
 - Template project, standard names, final checklist: audio levelled, subtitles, format, thumbnail, title.
+- Editor with two modes: fast assembly for the rough cut, precise multi-track for trimming, effects, multicam; same timeline and media, test the switch on a copy first.
 
 ## Pre-production and shoot day (chapters 8-9)
 - Idea in one sentence ("shows X through Y"); message plus one action in one sentence. Two-column script approved in writing.

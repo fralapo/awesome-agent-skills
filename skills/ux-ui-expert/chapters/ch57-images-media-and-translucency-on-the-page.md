@@ -4,7 +4,7 @@
 Earlier chapters cover contrast on translucent surfaces (ch35, ch43), real content over placeholders (ch42) and informative images in markup (ch43.6). This chapter adds the visual-asset decisions that remain on a page: which images deserve space, how an image fills its box, how to make a surface translucent without fading its text, and how to present video. Rules about CSS behaviour are primary-source; the rules about attention are orientation only.
 
 ## 57.1 Images that carry information
-**Principle.** Visitors tend to look at images that carry information and to skip decorative ones. Real photos of people, the product in use or the real interface tend to build more trust than generic stock pictures, which are often ignored.
+**Principle.** Visitors tend to look at images that carry information and to skip decorative ones. Real photos over stock imagery: see ch49.1; here the focus is the product in use and the real interface, which tend to be looked at more than generic stock pictures.
 **How it works.** An image answers a question the visitor already has (what does it look like, how does it work, who is behind it). A picture that answers none is filler, and filler also competes with the content around it.
 **Moves.**
 - Show the product in use, the real interface for software, and real faces for personal services.
@@ -14,7 +14,7 @@ Earlier chapters cover contrast on translucent surfaces (ch35, ch43), real conte
 **Evidence.** vendor-benchmark (a few usability studies; treat the figures as orientation, not a rule).
 **Trade-off.** Real photography costs more to produce than stock and must be kept current.
 **Risk.** A real photo that is poorly lit or cropped can read worse than a clean illustration; judge the result, not the category.
-**Does not hold when.** The image is purely decorative and carries an empty alternative; then it must not carry meaning at all.
+**Does not hold when.** The image is purely decorative: see ch43.6 (empty alternative, no meaning).
 
 ## 57.2 Cover and contain: how an image fills its box
 **Principle.** An image placed in a box of a different shape has to be either cropped or letterboxed. Cover fills the box and keeps the image ratio, possibly cropping edges; contain shows the whole image, possibly leaving empty areas.

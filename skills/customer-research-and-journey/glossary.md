@@ -26,6 +26,7 @@
 **Jobs to be done** — people hire a product to make progress in a situation (ch05)
 **Journey map** — a working hypothesis of the path over time for one actor and goal (ch07)
 **Latent demand** — a need people feel but do not search for in your words (ch03)
+**Mystery shopping** — observing a sales or service process by acting as an ordinary customer and recording what happens (ch10)
 **Negative persona** — the profile of people who are not good customers (ch06)
 **Netnography** — observing public online communities as a qualitative method (ch03)
 **Primary and secondary research** — new data for your question versus reused data from others (ch01)

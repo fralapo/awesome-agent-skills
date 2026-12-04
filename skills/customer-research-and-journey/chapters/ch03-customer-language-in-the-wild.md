@@ -150,6 +150,17 @@ How to mine comments, reviews, forums, support tickets, search questions and lis
 **Trade-off.** Timing and wording signal, no motive.
 **Does not hold when.** The topic is too small for trend data.
 
+## 3.13 Sorting search questions by intent
+**Principle.** Questions people type into search tools can be grouped by intent, and each intent suits a different format. Section 3.12 covers the cautions; this adds the grouping.
+**Moves.**
+- Enter the product or the problem, export the questions and group them: "how" questions suit guides or videos, comparisons suit "A versus B" pages, price questions suit an FAQ.
+- "For" and "without" questions point to segments; "how" questions point to obstacles.
+- Keep the roughly twenty questions most relevant to the client and most likely to lead to a purchase, not a long unselected list.
+- The data behind such tools is not explained: read outputs as ideas, not confirmed demand. One practitioner view is that free related-question results give much of the same data, so try them first.
+**Evidence.** general; practitioner (free alternative).
+**Trade-off.** Cheap ideas against unknown data provenance.
+**Does not hold when.** The topic is too small to return questions.
+
 ## Checklist
 1. Does each quote exist in its original source with a date?
 2. Did you separate what was said from your reading?

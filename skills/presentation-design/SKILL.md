@@ -105,7 +105,7 @@ When generating files programmatically (python-pptx, DeckCraft, etc.), encode th
 | [ch14](chapters/ch14-generated-decks-with-agents.md) | Generated Decks with an Agent | brand rules as files, staged generation, source sentence per claim, figures from a data file, rebuild from source, per-type "verified", machine vs human checks, dated versions |
 | [ch15](chapters/ch15-accessible-exportable-and-checked-decks.md) | Accessible, Exportable and Checked Decks | layouts and placeholders, minimum size and contrast, real lists and reading order, simple tables, status beyond colour, export checks, links and QR, sent-version record |
 
-Also extended: ch01 (message tests, slides only for what words render poorly, outline and storyboard pacing, time slot and slide count, room and online prep), ch02 (closing slide during questions), ch07 (one-point charts, table use, milestone slides), ch08 (animation test question and live-event risk), ch09 (sales deck, pitch checks, results report, investor deck sequence, problem in the customer's words, team slide), ch08 (static design first, then automatic animation), ch11 (dated notes on tool features).
+Also extended: ch01 (message tests, slides only for what words render poorly, outline and storyboard pacing, time slot and slide count, room and online prep), ch02 (closing slide during questions), ch07 (one-point charts, table use, milestone slides), ch08 (animation test question and live-event risk, static design first then automatic animation), ch09 (sales deck, pitch checks, results report, investor deck sequence, problem in the customer's words, team slide), ch11 (dated notes on tool features).
 
 ## Topic Index
 
@@ -140,9 +140,9 @@ Also extended: ch01 (message tests, slides only for what words render poorly, ou
 - **Inspiration (websites, moodboard)** → ch01, ch11
 - **Multimedia learning, explainers, narrated slides, e-learning** → ch13
 - **Number of slides** → ch01
-- **Pitch deck (investors, startup)** → ch09 (slide design), ch07 (numbers, tables), `public-speaking-persuasion` ch12 (content sequence)
+- **Pitch deck (investors, startup)** → ch09 (slide design), ch07 (numbers, tables), `public-speaking-persuasion` ch12 (content sequence: problem first; for a skimmed investor deck see the ch09 investor sequence and its 'Sources disagree' decision rule)
 - **Market size, traction, business model numbers** → ch07 (big numbers, charts, highlighting)
-- **Investor deck order, team slide** → ch09
+- **Investor deck order, team slide** → ch09 (read its 'Sources disagree' rule: investor deck vs sales pitch vs cold audience; the content argument is in `public-speaking-persuasion` ch12)
 - **Portfolio decks** → ch09
 - **Redesigning existing slides** → ch10
 - **School, thesis, internship (PCTO)** → ch09

@@ -222,7 +222,9 @@ neutrals with color samplers.
 `quick-fixes.md` (L5), `masks-and-patterns.md` (L6), `typography.md` (L7), `vector-drawing.md` (L8),
 `advanced-compositing.md` (L9), `mixer-brush.md` (L10), `video.md` (L11), `camera-raw.md` (L12),
 `web-export.md` (L13), `consistent-color.md` (L14), `generative-ai.md` (L15). Load only the file the task
-needs.
+needs. Added 2026-12-04 (app-agnostic technique): blend-mode traps checklist (`layers.md`), cut-out vs in-place
+move decision (`selections.md`), pen path for hard-edged objects (`vector-drawing.md`), disintegration effect
+(`advanced-compositing.md`). Recorded actions and batches: see `web-export.md` (test on one file first).
 
 ## 6. Keeping this skill current
 

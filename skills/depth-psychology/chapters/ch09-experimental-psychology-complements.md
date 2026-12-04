@@ -38,6 +38,14 @@ This chapter sits **outside the psychoanalytic model** of chapters 1 to 8. It co
 - **Personal reflection (not therapy)**: write out the two-by-two for a hard disclosure; note which perfectionist signs appear; say the thing you were going to leave unsaid, in a small dose, and observe the result.
 - **Research interviews**: ask for specific recent episodes rather than general recall (`ux-ui-expert` ch20).
 
+## Self-Compassion and Treating a Thought as a Thought (concepts only)
+- **Principle**: Two ideas from experimental and self-help psychology sit next to perfectionism as contingent worth (above). The first, **self-compassion**, has three parts: kindness toward oneself after a mistake instead of harsh judgment, recognising that failing is a shared human experience, and balanced awareness of painful feelings without suppressing them or being swept away by them. The second, the same move as **cognitive diffusion** in Key Concepts, is that naming a harsh thought as a thought keeps it from being lived as a fact.
+- **How it works**: the three parts answer the three features of the perfectionist's reaction to a setback (self-attack, isolation, over-identification with the feeling). Labelling the thought ("I am having the thought that I am a failure") puts a small distance between the person and the sentence. A common prompt is to ask what one would say to a colleague in the same situation and notice the difference.
+- **Use in writing and analysis**: a character who answers a failure with the three parts reads differently from one who answers with contempt, isolation and drowning; a team that normalises shared failure lowers the cost of admitting mistakes (see psychological safety above).
+- **Evidence**: general. Self-compassion and self-esteem measure different things, and a link between self-compassion and motivation mentioned in the material was not referenced, so treat it with caution. The labelling prompt is a common self-help practice, not taken here from an official source.
+- **Trade-off**: kindness toward oneself can be misread as lowering standards; the concept keeps the standard and drops the contempt.
+- **Does not hold when**: the inner critic is persistent and blocks daily life for weeks. This chapter gives concepts, not therapy or a diagnosis: that situation belongs to a qualified professional, not to self-help alone.
+
 ## Caveats
 - **Different status from chapters 1 to 8.** These are findings and working concepts from experimental and social psychology, partly reported in expert panel discussions; where a single study is cited it is flagged. They are not part of the psychoanalytic worldview and the two should not be blended into one explanation of a person.
 - **Associations are not causes.** Loneliness, perfectionism and regret are linked to other problems in the literature, but this chapter does not claim, and the source discussions do not settle, which way causation runs.

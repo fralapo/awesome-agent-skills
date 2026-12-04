@@ -99,6 +99,13 @@ What happens after the first yes: getting to first value, planned post-purchase 
 **Trade-off.** Referral asks depend on a good after-sale experience.
 **Does not hold when.** The product is bought once in a lifetime and not recommended.
 
+## 8.10 A packing photo as a complaint-reduction test
+**Principle.** One practitioner reports that photographing each order at packing and sending the photo to the customer reduced complaints. Treat it as a hypothesis to test, not a result.
+**Moves.** Try it on a subset of orders and measure complaints for that subset before and after (one change at a time, as in 8.3). The source's author promotes a service, so the claim is testimony from a party with an interest in the outcome.
+**Evidence.** practitioner (single testimony, no measured study).
+**Trade-off.** Extra handling per order against fewer disputes, if the effect is real.
+**Does not hold when.** Digital products, or orders with no physical packing step.
+
 ## Checklist
 1. Is the route from signup to first value as short as possible?
 2. Are confirmation, status, delivery and return each covered?

@@ -154,7 +154,7 @@ Cold water on the face → glass of water → 5 min breathing → stretching + 1
 |---|---|
 | **[Italy]** Testing phase | *Prestazione occasionale* / *ritenuta d'acconto* while studying (~3 years here) |
 | **[Italy]** Partita IVA | Open when work becomes regular |
-| **[Italy]** Regime forfettario | Start-up rate 5% for the first 5 years, then 15% |
+| **[Italy]** Regime forfettario | Start-up rate 5% for the first 5 years, then 15% (dated snapshot 2026-12-04, verify the current text) |
 | **[Italy]** Cash basis | Income counts on the cash-in date (*incasso*): a December invoice paid in January is next year's income → compute invoice Year from cash-in |
 | **[Italy]** Stamp duty | *Marca da bollo* added manually (manual amount field) |
 | **[Italy]** E-invoicing | Mandatory, usually in the accountant's portal |
@@ -209,7 +209,7 @@ Cold water on the face → glass of water → 5 min breathing → stretching + 1
 | Email | Lead magnet → ~12 emails over 2-3 weeks → offer; segment by engagement |
 | Judge by | Replies, saves, shares, DMs, enquiries; log the source |
 | One reader, one action | Name the reader, one next step and a one-sentence promise; do not mix interview, quote and newsletter goals |
-| Choose pieces | Score each project on impact and fit; high-high first, high-impact low-fit only if it proves a transferable skill; few well-documented beat many thin (counts disagree: test) |
+| Choose pieces | Score each project on impact and fit; high-high first, high-impact low-fit only if it proves a transferable skill the target client needs (rule in ch08; niche-only advice disagrees); few well-documented beat many thin (counts disagree: test) |
 | Minimal parts | Short intro, about, case-study index with one page each, contact; one call to action; master PDF with tailored versions |
 
 ## Career and Side Products (Ch09)
@@ -242,7 +242,7 @@ Cold water on the face → glass of water → 5 min breathing → stretching + 1
 |---|---|
 | Why freelance | One written sentence; test against the worst month (no new client, one late payment) |
 | Employer-covered items | List leave, sick pay, retirement, insurance, job-search time; decide who covers each (verify the current text) |
-| Buffer | Several months of expenses in a separate account; keep prospecting when busy |
+| Cushion | Several months of expenses in a separate account; keep prospecting when busy |
 | Tax regime | Compare flat-rate vs real costs with a professional; snapshot 2026-12-04, verify the current text |
 | Boundaries | Fixed hours, separate space, stated availability windows, sales time booked as a client |
 | Focus blocks | About 25 min + short break, longer break after about four; lengths vary across ch03/ch10/ch11 |

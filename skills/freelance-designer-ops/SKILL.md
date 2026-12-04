@@ -56,7 +56,7 @@ argument-hint: [topic or chapter number]
 
 **Decisions, delegation and career moves (ch10)**: sort decisions by reversibility (fast for reversible ones, slow for one-way ones); a decision memo with alternatives, scenarios and a pre-mortem; a four-week time audit before reorganising; few priorities and a "not now" list; delegation in seven steps with a paid test; attract work with costly signals instead of only applying; a cash cushion and a financial check before changing job. Cash collection and late-payer handling sit in ch06.
 
-**Starting out, routine and client care (ch11)**: write down why you freelance and test it against the worst month; know what an employer covered and keep a buffer; compare flat-rate and real-cost tax regimes with a professional (dated snapshot); state availability windows and fixed work hours; timed focus blocks (lengths disagree across chapters); a monthly checkable sales goal; standardise only low-variability services; set up reporting access at handover; with an angry client, listen and acknowledge before solving.
+**Starting out, routine and client care (ch11)**: write down why you freelance and test it against the worst month; know what an employer covered and keep a cushion (months of expenses); compare flat-rate and real-cost tax regimes with a professional (dated snapshot); state availability windows and fixed work hours; timed focus blocks (lengths disagree across chapters); a monthly checkable sales goal; standardise only low-variability services; set up reporting access at handover; with an angry client, listen and acknowledge before solving.
 
 ---
 
@@ -74,15 +74,15 @@ argument-hint: [topic or chapter number]
 | [ch08](chapters/ch08-portfolio-and-content-that-convert.md) | Portfolio and Content That Convert | user path, value proposition formula, checkpoints, one reader and one action, impact-and-fit piece selection, minimal parts and master PDF, content pipeline, trust ladder, content mix, email, attribution |
 | [ch09](chapters/ch09-career-habits-and-designer-founder-projects.md) | Career Habits and Designer-Founder Side Projects | six habits, time-boxed experiment, lifecycle email, growth loop, realistic expectations |
 | [ch10](chapters/ch10-decisions-delegation-and-career-moves.md) | Decisions, Delegation and Career Moves | reversibility test, decision memo, time audit, few priorities, 7-step delegation, costly signals, job-loss sequence, cushion |
-| [ch11](chapters/ch11-starting-out-routine-and-client-care.md) | Starting Out, Routine and Client Care | reason test, employer-covered list, buffer, regime comparison, availability windows, focus blocks, monthly sales goal, standard packages, post-sale reporting, angry-client de-escalation, subscription choice |
+| [ch11](chapters/ch11-starting-out-routine-and-client-care.md) | Starting Out, Routine and Client Care | reason test, employer-covered list, cushion, regime comparison, availability windows, focus blocks, monthly sales goal, standard packages, post-sale reporting, angry-client de-escalation, subscription choice |
 
 ## Topic Index
 
 - **Angry client, de-escalation** → ch11, ch07
-- **Why freelance, buffer, starting out** → ch11, ch10
+- **Why freelance, cushion (months of expenses), starting out** → ch11, ch10
 - **Flat-rate vs real-cost tax regime (dated)** → ch11, ch01
-- **Availability windows, time zones, routine** → ch11, ch03
-- **Timed focus blocks** → ch11, ch03
+- **Availability windows, time zones, routine** → ch11 (time-zone and availability rules), ch01 (working hours, channels, phone policy)
+- **Timed focus blocks** → ch11, ch03, ch10
 - **Monthly sales goal, standard packages, post-sale reporting** → ch11, ch05
 - **Choosing a design subscription** → ch11, ch04
 

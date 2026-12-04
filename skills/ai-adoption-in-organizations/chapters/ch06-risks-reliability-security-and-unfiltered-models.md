@@ -44,6 +44,15 @@ Organizations meet the same risks again and again: answers that sound right and 
 ## 6.8 Debate, forecasts and hype
 - Claims about existential risk, regulation proposals and market winners are **Positions or forecasts**. Keep them out of the business case; plan for vendor change instead.
 
+## 6.9 Agents that act: permissions, action log and rehearsal on fake data
+- **Principle**: An agent that acts (sends emails, updates a CRM, publishes content) amplifies errors, so its use is bounded by a permissions model, an action log and tests with fabricated data before any real data is involved. This is the operating side of 6.3 (deny by default) and 6.4 (cost loops).
+- **How it works**: a wrong answer in a chat is read and discarded; a wrong action is executed, repeated and sometimes cannot be undone. The log makes each action traceable to an input, so an error can be found and reversed.
+- **Moves**: keep permissions minimal and separate read from write (see ch09, 9.5); log every action together with the input that triggered it; run the whole workflow first on fabricated data, then on a small real sample; require human approval before any output leaves the company. If the agent touches hiring or worker monitoring, check whether the use falls in the high-risk categories of the EU AI Act annex before going live.
+- **Evidence**: general (risk management, not tested on a specific tool).
+- **Trade-off**: logs and rehearsal cost setup time and storage, and logged inputs may themselves contain personal data, so they need the same access rules as the source data.
+- **Does not hold when**: the agent only reads and drafts for a person who reviews every item; then the approval step already is the control.
+- Dated theory (Italy/EU, snapshot 2026-12-04): which uses count as high-risk is a legal question; verify the current text and ask a professional.
+
 ## Common Mistakes
 - Trusting a screening node as a complete defence.
 - Letting an agent hold keys, files and a send button at once.

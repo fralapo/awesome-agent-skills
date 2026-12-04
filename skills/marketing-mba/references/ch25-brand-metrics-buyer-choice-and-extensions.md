@@ -7,19 +7,19 @@ Additions to earlier chapters: how awareness and brand work is judged, what buye
 **How it works**: awareness optimises for reach; consideration for engagement and full video views. Branding campaigns are read on coverage, frequency, full views, engagement and follower growth. The sales effect shows later and indirectly, so it needs its own check: a lift study where available, plus brand searches and unsolicited enquiries, which platform reports do not show directly.
 **Moves**:
 - Write the success measures before launch (reach, attention, ad recall) and name the stage the campaign serves, so no one reads it as a conversion campaign.
-- Track brand searches and unprompted enquiries beside the campaign dates, and keep them apart from the sales of the capture channels (ch11.1).
+- Track brand searches and unprompted enquiries beside the campaign dates (measuring them is in ch11.4), keep them apart from the sales of the capture channels (ch11.1), and do not read views as sales (ch21.8).
 - Pair it with the recall questions of ch14.6 (spontaneous versus assisted) on your own sample.
 **Evidence**: general; broadly accepted practice. A practitioner view adds that awareness alone rarely brings ready buyers, which is why the next step in the funnel must exist (ch11.2).
 **Trade-off**: soft indicators are easy to flatter; a lift study costs budget.
-**Does not hold when**: the business sells only on immediate need (ch14.5); then capture dominates and brand indicators matter less.
+**Does not hold when**: see ch14.5 (a business that sells only on immediate need).
 
 ## 25.2 Experiential marketing: reach comes from what people share
 **Principle**: experiential marketing makes a brand felt in person, often through interactive events or campaigns, to build a concrete bond rather than only send a message. Its reach comes from the content people share afterwards, not from the number of people present.
 **How it works**: plan the experience and its shareable output together: what a visitor will photograph, say or pass on. Choose one metric per idea before the event (perception, conversion or listening to the conversation) and compare with a reference group that was not exposed.
-**Moves**: set the metric and the reference group in the brief (ch13.6); make the product's function the centre of the experience, not the spectacle.
+**Moves**: set the metric and the reference group in the brief; for the product's function at the centre of the experience and for format choice by where the audience is, see ch13.6.
 **Evidence**: platform-statement for the description; results that campaigns report about themselves are not independently verified and are not reproduced here (ch17.7).
 **Trade-off**: a strong experience is expensive per person reached.
-**Does not hold when**: the audience will not attend and nothing shareable can be produced.
+**Does not hold when**: nothing shareable can be produced; if the audience will not attend, see ch13.6 on format.
 
 ## 25.3 Buyers do not shop on price alone
 **Principle**: during evaluation people use simple decision shortcuts (category, social proof, scarcity, authority, a free extra), and they look for more than the lowest price. Clear information and reassurance can win preference even for a little-known challenger.
@@ -43,11 +43,10 @@ Additions to earlier chapters: how awareness and brand work is judged, what buye
 
 ## 25.5 A dip after a promotion is not proof of pulled-forward sales
 **Principle**: sales often dip after a promotion, but shops without discounts also dip, so the drop alone does not show that the promotion pulled sales forward.
-**How it works**: check whether returning buyers only brought an order forward by comparing the following weeks with the same period last year, and with a similar product that had no promotion.
-**Moves**: design the comparison before the promotion (ch21.6); keep calendar events beside the sales log (ch13.5).
+**How it works**: check whether returning buyers only brought an order forward by comparing the following weeks with a similar product that had no promotion. For the comparison design (before the promotion, same period last year, no baseline means unmeasured) see ch21.6.
+**Moves**: keep calendar events beside the sales log (ch13.5).
 **Evidence**: practitioner (a merchant's observation).
 **Trade-off**: a comparison needs history that a new shop lacks.
-**Does not hold when**: no earlier period exists to compare; say the effect is unmeasured.
 
 ## 25.6 Local business: find the ideal customer from the best customers
 **Principle**: for a local business the ideal customer is found first from the best existing customers: who they are, when they come and what they buy. An assistant can organise hypotheses about local habits from public data and your own notes, but it does not know your neighbourhood on its own.
@@ -59,12 +58,12 @@ Additions to earlier chapters: how awareness and brand work is judged, what buye
 
 ## 25.7 People-based marketing and first-party data
 **Principle**: people-based marketing addresses identified people rather than cookies or devices, and depends on first-party data (what you collect directly) and zero-party data (what people tell you on purpose). Third-party signals are being lost, so the move to owned data should be planned before it is forced.
-**How it works**: give people a reason to share information (a resource, an alert, tailored offers), record the source of each contact, and build offers from what they declared (ch11.5, ch15.8). A 2022 vendor survey reported that most marketers still used third-party data, most had a plan to switch, and over half expected personalised offers on every channel; treat as vendor-benchmark and re-check current figures.
+**How it works**: the reason to share information and the dependence risk are in ch11.5; here the specifics are to record the source of each contact and build offers from what people declared (ch15.8). A 2022 vendor survey reported that most marketers still used third-party data, most had a plan to switch, and over half expected personalised offers on every channel; treat as vendor-benchmark and re-check current figures.
 **Moves**: write down which third-party signals your plan depends on and what replaces each.
 **Evidence**: vendor-benchmark.
 **Trade-off**: owned data grows slowly and costs content effort.
-**Does not hold when**: the business is local and one-off, with no repeat contact.
-**Regulated (data protection and electronic marketing, Italy and EU, dated snapshot 2026-12-04)**: consent, purpose and retention rules govern collecting and using personal data; verify the current text before collecting.
+**Does not hold when**: see ch11.5 (local, one-off business with no repeat contact).
+**Regulated**: see the data-protection note in ch11.5 (dated snapshot 2026-12-04); verify the current text before collecting.
 
 ## 25.8 Line extensions start from existing demand
 **Principle**: a line extension works best when it starts from demand that already exists and inherits the values of the parent brand.

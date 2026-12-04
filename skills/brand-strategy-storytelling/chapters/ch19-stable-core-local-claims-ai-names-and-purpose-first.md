@@ -6,7 +6,7 @@ Chapters 03, 04, 10, 12 and 15 hold the main frameworks. This chapter adds five 
 ## 19.1 A stable core under changing messages
 - **Principle**: Positioning changes rarely, while messages change with each campaign, so messages are built from a stable core and not invented from zero each time.
 - **How it works**: The core is the answer to three questions: who we are for, how we are different, and what we do for customers. Sales material, web headlines and messaging documents are drafted from those answers, and a new campaign re-expresses the core instead of replacing it.
-- **Moves**: Write the three answers in plain sentences and keep them as the source file; when a campaign line cannot be traced back to them, it is either a new positioning decision (ch03) or drift (ch16).
+- **Moves**: Write the three answers in plain sentences and keep them as the source file; when a campaign line cannot be traced back to them, it is either a new positioning decision (ch03) or drift (ch16). The fuller treatment of repeating one promise is ch16.9; the three-phrase positioning technique is in ch04 (messaging layers).
 - **Evidence**: practitioner testimony on messaging work.
 - **Trade-off**: A fixed core can feel repetitive to the team long before the market notices (ch11, gradual change).
 - **Does not hold when**: The market or offer has really changed; then the core itself is re-decided, not the messages.
@@ -20,13 +20,13 @@ Chapters 03, 04, 10, 12 and 15 hold the main frameworks. This chapter adds five 
 
 ## 19.3 A local claim and the substitution test
 - **Principle**: A local USP is a promise tied to place and people: origin, relationship or specialisation. It differentiates only if a similar business in the same city cannot make the same claim. The real alternative is often the chain or the shop next door.
-- **Moves**: Run the substitution test from ch10.4 on the local promise: if it fits any similar business in the city, it is not a USP. Make it concrete (a specific origin, process or time). Then check that signage, colours, tone, email address and social pages all say the same thing, because a differentiation not shown at every touchpoint is contradicted.
+- **Moves**: Run the substitution test from ch10.4 on the local promise: if it fits any similar business in the city, it is not a USP. Make it concrete (a specific origin, process or time). Then check that signage, colours, tone, email address and social pages all say the same thing, because a differentiation not shown at every touchpoint is contradicted (the general case is in ch11.7 and ch18.2; the local example is the only new part here).
 - **Evidence**: practitioner. The substitution test is a heuristic; the consistency point rests on one practitioner testimony.
 - **Does not hold when**: The brand sells beyond its city; then the claim is judged against the whole category (ch03).
 
 ## 19.4 AI-generated names and slogans: generate wide, then screen
 - **Principle**: AI can produce many name and slogan options quickly, but every option has to pass checks for prior use and for truthfulness before adoption.
-- **Moves**: Generate many options; screen them for prior use, unwanted meanings in other languages and any factual claim they contain; take only the shortlist to a professional clearance check (ch15.6). Treat a slogan with a factual claim as a claim and give it an evidence file (ch15).
+- **Moves**: The general method (many options, discarding negative meanings in other languages, professional check before public use) is in ch15.6; follow it unchanged for generated options. The AI-specific points: a generated name has no provenance, so a casual search proves little; and a slogan with a factual claim is a claim to prove, so give it an evidence file (ch15).
 - **Evidence**: general.
 - **Risk**: Adopting a generated name because it sounds right and has no obvious match in a casual search. Safe alternative: the screening steps above and a professional search before public use.
 - **Regulated**: registrability and advertising claims. Dated theory, Italy/EU, snapshot 2026-12-04: verify the current text.
@@ -43,9 +43,9 @@ Chapters 03, 04, 10, 12 and 15 hold the main frameworks. This chapter adds five 
 - **Regulated**: employment advertising and candidate data handling. Dated theory, Italy/EU, snapshot 2026-12-04: verify the current text.
 
 ## 19.6 Purpose before method and result (contested)
-- **Principle**: A clear purpose comes before method and result, and a goal whose purpose does not matter to the person has weak commitment. In this order: ask why first, then how, then what, and use the purpose as the filter for the rest of the plan.
+- **Principle**: A clear purpose comes before method and result, and a goal whose purpose does not matter to the person has weak commitment. In this order: ask why first, then how, then what, and use the purpose as the filter for the rest of the plan. The why-how-what sequence and its contested basis are in ch10.10, and ch16.6 notes that start-from-why is one author's thesis; only the decision rule below is new.
 - **Evidence**: practitioner; a communication model that has been criticised.
-- **Sources disagree**: ch01 and ch02 start from the goal, audience and claim, and some sales practitioners argue for starting with the right people instead of the purpose. Both views are kept. A decision rule: use purpose-first when the work is an internal direction (mission, employer promise, personal brand, ch16); start from the audience when the task is a market-facing claim.
+- **Sources disagree**: ch01 ("Internal first": purpose sets the direction) agrees with purpose first; the start from goal and audience is in ch02 section 1 for client engagements and in ch04 for positioning and messaging, and some sales practitioners argue for starting with the right people instead of the purpose. Both views are kept. A decision rule: use purpose-first when the work is an internal direction (mission, employer promise, personal brand, ch16); start from the audience when the task is a market-facing claim.
 - **Does not hold when**: The purpose is not true today; it then fails the true-today rule of ch10.
 
 ## Common Mistakes

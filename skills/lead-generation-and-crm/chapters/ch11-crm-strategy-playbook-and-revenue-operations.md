@@ -59,12 +59,21 @@ How to decide what a CRM and its automation are for before choosing software, ho
 - **Trade-off**: Fewer leads reach sales, so volume targets must change with the rule.
 - **Does not hold when**: There is no free tier or trial, or one team owns both motions.
 
+## 11.8 Sales enablement judged on one result
+- **Principle**: Sales enablement (training, materials, coaching for sellers) should start from one measurable result, such as ramp-up time of new sellers, win rate, deal size or sales cycle length, and be judged by comparing trained and untrained sellers.
+- **How it works**: Choose a single result to improve, measure it before the programme, then compare people who took it with people who did not, over the same period and on the same kind of deals (see the formulas for win rate and cycle length in `pricing-and-sales-negotiation`). Completion rates of training courses say little about sales results. The materials themselves are built as in 11.4 and the stage criteria come from the playbook in 11.3.
+- **Moves**: Write the target result and the comparison group before the programme starts. Keep the other changes (new pricing, new territory, new tool) out of the same window, or note them next to the result.
+- **Evidence**: Practitioner; guidance on practice, not benchmark data.
+- **Trade-off**: A comparison needs enough sellers and deals to show a difference, and holding some people back from training has a cost.
+- **Does not hold when**: Only one or two sellers exist; compare each person with their own earlier results and read deals one by one (see 11.4).
+
 ## Checklist
 1. Four lines written: sources, segments, action per segment, one measure.
 2. Order respected: data joined, then segments, then flows.
 3. Playbook of a few pages with exit criteria and the questions per stage.
 4. "Why we lose" page updated after every lost deal.
 5. Each handoff has deliverer, receiver, required fields and a time limit.
+6. Enablement has one target result and a trained-versus-untrained comparison.
 
 ## Common mistakes
 - Choosing software before the four lines exist.

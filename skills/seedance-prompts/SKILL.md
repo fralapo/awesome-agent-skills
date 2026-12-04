@@ -73,7 +73,7 @@ Reference chaining in a single prompt is supported — e.g. identity from image,
 
 Detailed templates and examples for each category live in `references/`.
 
-- `references/patterns.md` — structural patterns + idioms mined from 1000+ prompts and verified cases
+- `references/patterns.md` — structural patterns + idioms mined from 1000+ prompts and verified cases (includes the multi-clip workflow: stills first, one identity block pasted unchanged across clips, exclusions as concrete items)
 - `references/templates.md` — fill-in templates per category (cinematic, anime, commercial, UGC, short-drama, VFX, sound, consistency, camera, extension, POV/bodycam, found-footage, pets, stop-motion, game-UI, fashion, food-ASMR, horror, process montage, storyboard-grid-to-video)
 - `references/camera-vocab.md` — camera moves, lens, lighting, grading, POV optics, retro-defect, stop-motion and HUD vocabulary
 - `references/examples.md` — curated working prompts with source attribution

@@ -129,6 +129,19 @@ Check: [what to inspect first]
 
 Label it a **visual reconstruction** (no source prompt available) or an **editorial adaptation** (source prompt available, rewritten). Never claim it reproduces the original.
 
+## Workflow 5 — Fixed brand template plus AI for the variable parts
+Split creative production into two levels (general guidance, snapshot 2026-12-04):
+1. **Fixed level**: fonts, colours and logo position decided once, in a template with data placeholders (the
+   headline, price or date are filled in outside the image model, so text stays exact).
+2. **Variable level**: use the image model only for the parts that change, such as backgrounds, cut-outs and
+   variants; prompt each with the Universal Prompt Anatomy and a Preserve line.
+3. Check every output before use (small-screen legibility, brand consistency, errors in any text inside the
+   image): see "Before using a generated image" in `editing-workflow.md`.
+4. A prompt is a **visual brief**: subject and use, composition and aspect ratio, materials, light, colours and
+   framing; exact text in quotes with position and typography; for edits, what changes and what stays identical.
+   This is the Universal Prompt Anatomy in `SKILL.md`; the extra step here is to state the *use* of the image
+   (where it will be shown) in the first line.
+
 ## When to Recommend Existing Prompts vs Compose New
 
 If the user wants **inspiration** or **proven prompts**, point them to `external-corpora.md` for searchable libraries (12,000+ curated prompts on YouMind, ~3,000 GPT Image 2 prompts on EvoLink, ~250 source-checked GPT Image 2.5 cases across three 2.5 libraries, ~600 Nano Banana cases on Awesome lists, etc.).

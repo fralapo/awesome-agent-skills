@@ -57,5 +57,7 @@ What do you use today? Have you paid to solve it? What did you do last time? Wha
 - Before scaling sales: fit questions (felt, found you, pays easily, recommends).
 - Before a raise: stage named, KPIs weekly, market assumptions, deck, summary, plan, due-diligence archive.
 - Running a raise (dated theory, verify the current text): plan amount, use and order first; one founder runs it; a short focused period; several investors in parallel; the deck earns the next meeting; end meetings with a next-step question; "no" until an unconditional written offer; no real-time term negotiation; stay courteous after a no.
+- Channels and relationships, per segment: where do they already look, cost to reach, margin after partners; relationship form (personal, dedicated, self-service, automated, community, co-creation) with its cost (ch02, 2.9). Lean Canvas block count differs by version: recheck.
+- Audience-led organisations: content -> identity (first-party data) -> transaction; segment by motivation, attachment, loyalty (ch04, 4.12).
 - Hybrid model: one metric and one CAC per revenue stream.
 - Assets: name the lever each one moves (willingness to pay or to sell).

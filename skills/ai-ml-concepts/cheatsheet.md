@@ -24,6 +24,7 @@ Figures are dated reported values or rules of thumb; they are dated snapshots, s
 | "Is this a bubble?" | Revenue against capital, margins at scale, cost per useful output, substitutes, falsifiers with dates [ch17.9] |
 | Students or staff can prompt but cannot check | Teach foundations first; oral or supervised defence; classify tasks as throughput or learning [ch18] |
 | Hiring or assessment flooded by AI applications | Work samples the person explains; a human reads the work [ch18.8] |
+| Assistant gives a researched answer with citations | Open each citation, name authoritative sources in the prompt, mark inference, keep facts apart from reading [ch10.16] |
 
 ## Maths in One Line Each
 | Idea | Plain meaning | Chapter |

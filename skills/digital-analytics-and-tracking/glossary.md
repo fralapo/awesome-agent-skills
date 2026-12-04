@@ -12,12 +12,12 @@
 **Cross-domain measurement** — setup that keeps one visitor as one user across two domains (ch02)
 **Data layer** — ordered queue of events and values the site hands to the tag manager (ch03)
 **Deduplication** — counting one conversion once when it arrives by two paths with the same name and ID (ch06)
-**Dimension** — an attribute that says "of what kind, from where, when" (ch01)
+**Dimension** — an attribute that says "of what kind, from where, when" and splits a metric; it needs a decision question (ch01, ch17)
 **Event** — one interaction with a name and parameters; the unit of event-based analytics (ch02)
 **Holdout test** — a group not exposed to ads, compared with an exposed group to measure incremental effect (ch07)
 **Incrementality** — sales the advertising actually caused, beyond what would have happened anyway (ch07)
 **Key event / conversion** — an event marked as a business outcome (ch02)
-**KPI** — a metric chosen to track progress toward a stated goal (ch01)
+**KPI** — a metric chosen because it measures progress toward a stated business goal (ch01, ch17)
 **LTV** — net profit expected from a customer over the relationship, based on margin (ch11)
 **Match quality** — how well platform events are linked to users, shown as a score (ch06)
 **Metric tree** — outcome at the top, inputs below, to read which input moved it (ch11)
@@ -64,8 +64,6 @@
 **Buy-till-you-die model** — probabilistic model estimating whether a customer is still active from identifier, date and amount (ch11)
 **CSAT** — positive answers divided by all answers for one interaction, with response count (ch11)
 **Data governance** — owners, quality standards and permitted use of data (ch19)
-**Dimension** — attribute used to split a metric; needs a decision question (ch17)
-**KPI** — a metric chosen because it measures progress toward a business goal (ch17)
 **Leading / lagging indicator** — early sign versus result (ch17)
 **North star metric** — one value-based metric per product with a few input metrics (ch17)
 **OKR** — objective with key results for a defined change in a period; KPIs track continuous health (ch17)
@@ -92,7 +90,9 @@
 
 Added later (alphabetical):
 
+**Consent management platform** — the tool that shows the banner and records the choice; it runs after the default consent state and before the tags it governs (ch05)
 **Instant form** — a lead form held inside an ad platform, so the conversion is recorded there and not on the site (ch04)
+**Lift prediction model** — a model trained on randomised tests of sampled tactics to predict lift for untested campaigns; a hypothesis until new tests confirm it (ch07)
 **LTV curve** — cumulative value of a customer group over time since first contact, by first source or launch week (ch11)
 **Manual overwrite (tagging)** — setting that lets manual campaign parameters replace automatic click tagging values (ch02)
 **Step numbering (checkout)** — the fixed numbers given to checkout steps before tracking; changing them splits the history (ch04)

@@ -48,7 +48,7 @@ Diagnose before prescribing: ask about team size, release frequency, current bra
 | Too many parameters, flags, primitives, brittle functions, data threaded through steps | [ch10](chapters/ch10-function-and-module-level-design.md) | ch05, ch11 |
 | DRY, wrong abstraction, patterns, third-party SDKs, inheritance vs composition, SOLID, injection | [ch11](chapters/ch11-duplication-abstraction-patterns-and-composition.md) | ch10, ch06 |
 | Exceptions, fail fast, raise vs return nothing | [ch12](chapters/ch12-error-handling-and-failing-fast.md) | ch10 |
-| Tools mastery, learning a language, benchmarks, internals | [ch13](chapters/ch13-engineering-culture-tools-and-benchmarks.md) | ch07 |
+| Tools mastery, learning a language, benchmarks, internals, style guides and linter triage | [ch13](chapters/ch13-engineering-culture-tools-and-benchmarks.md) | ch07 |
 | First job, motivation, burnout | [ch14](chapters/ch14-career-motivation-and-sustainability.md) | ch08, ch13 |
 | Levels, promotion, calibration, team moves, performance reviews | [ch15](chapters/ch15-careers-levels-hiring-and-offers.md) | ch08 (ownership), ch14 |
 | Hiring from either side, interview design, CV signals, offers, contracts, layoffs | [ch15](chapters/ch15-careers-levels-hiring-and-offers.md) | ch14 (first job) |
@@ -131,6 +131,7 @@ Diagnose before prescribing: ask about team size, release frequency, current bra
 - **Venture model, funding terms, primary versus secondary, earn-outs** -> ch16
 - **Subscription versus one-off pricing software** -> ch16
 - **Code owners, readability approval, pre-submit style checks** -> ch17
+- **Readability first, style guide, formatter, linter message triage** -> ch13 (13.6)
 - **Feature flags as deployment switch, metric ramps** -> ch17
 - **Legacy code, characterisation before change, dependency rot** -> ch17
 - **First design is wrong, when informal coordination stops working** -> ch17

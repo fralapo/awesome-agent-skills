@@ -30,7 +30,7 @@ Three small gaps in the earlier chapters: viewers filter out anything that looks
 
 ## 23.4 Pointers for cards already covered
 - **Five-element offer check** (clear value, a real reference price, a real deadline, low risk, easy access): the four-answer frame and levers are in [ch16](ch16-launches-promotions-and-shop-economics.md) 16.1-16.2. Regulated topic (reference prices, Italy/EU, snapshot 2026-12-04): a crossed-out price must be true; verify the current text.
-- **Warning thresholds** (bounce above about 60%, call-to-action conversion below about 2%): already in [ch01](ch01-diagnosing-a-site-that-does-not-convert.md) 1.3, with the disagreement noted in [ch18](ch18-validating-demand-fit-and-early-traction.md). One addition: re-review the proposition about every six months and track clicks and sign-ups in A/B tests of the landing page. These are indications from one guide, not universal rules.
+- **Warning thresholds** (bounce above about 60%, fewer than about 2 pages per session): already in [ch01](ch01-diagnosing-a-site-that-does-not-convert.md) 1.3, with the disagreement noted in [ch18](ch18-validating-demand-fit-and-early-traction.md). A call-to-action conversion below about 2% is a further warning sign, a rule of thumb that ch01 1.3 does not list; compare it with your own baseline. One addition: re-review the proposition about every six months and track clicks and sign-ups in A/B tests of the landing page. These are rules of thumb, not universal rules.
 
 ## Checklist
 - [ ] Creative and page checked for ad-like cues; commercial nature still clear

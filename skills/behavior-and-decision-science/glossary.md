@@ -82,4 +82,7 @@
 **Reciprocity** - tendency to return a favour; works when the first gift is useful on its own (ch16)
 **Scarcity (real)** - a true limit on places, stock or time; invented scarcity deceives (ch16)
 **Social proof (specific)** - what similar others did, stated precisely and dated (ch16)
+**Name-and-pause routine** - naming the emotion after a setback and waiting before deciding; a practice, not a trait (ch04)
+**Intrinsic aspiration** - a goal about relationships or personal growth, as opposed to wealth or fame; association with wellbeing is correlational (ch10)
+**Essential versus desired costs** - the two lists used to compute the net income actually needed (ch15)
 **Neuromarketing** - using psychology and lab measures to design messages, then testing against behaviour; vendor claims exceed proof (ch16)

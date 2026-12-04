@@ -50,6 +50,16 @@ add a contact shadow.
 **Sky only**: `select.sky` → `layer.new.layerViaCopy` "Sky" → `image.adjustments.shadowsHighlights` on that
 copy (destructive, it is a copy) or an adjustment layer created while the selection is active.
 
+## Choosing: cut out the subject, or move it inside the same photo
+Practitioner-level decision rule (2026-12-04; feature names and availability vary by app version, so confirm
+with `command_list` and test on your own image before promising a result).
+- **Cut-out (background removal, subject mask)**: the subject will go on a *different* background. Only the
+  subject is kept; nothing behind it needs to be rebuilt.
+- **In-place move (subject repositioned inside the same image)**: the photo stays, the subject shifts to free
+  space for text. The area it leaves must be rebuilt (content-aware fill, generative fill or `paint.remove`),
+  and its shadow and light must travel with it. See "Enlarge the subject without losing the original" above.
+- Decide first by where the final image lives: new ground = cut-out; same scene = move and rebuild.
+
 ## Pitfalls
 - Moving or deleting a subject: handle its shadow and the light/colour match.
 - Deselect pixels (`select.deselect`) is not deselect layers (`select.deselectLayers`).

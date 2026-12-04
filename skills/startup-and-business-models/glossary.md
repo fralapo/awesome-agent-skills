@@ -17,6 +17,7 @@
 **MVP (minimum viable product)** — smallest version that yields validated learning (ch02)
 **NRR (net revenue retention)** — existing-customer recurring revenue after expansion, contraction and churn (ch05)
 **Payback** — months to recover CAC from gross margin (ch05)
+**First-party data** — information about people collected directly by the organisation from its own audience or customers (ch04)
 **Pivot** — structural change testing a new core hypothesis (ch02)
 **PLG (product-led growth)** — product drives acquisition, conversion and expansion (ch06)
 **PQL / MQL** — product-qualified lead (experienced value) / marketing-qualified lead (engaged with content) (ch06)

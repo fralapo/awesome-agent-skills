@@ -42,7 +42,7 @@ Verb test (activity?), baseline-and-target test, completeness test. Label commit
 Write thresholds before scores. Each risk: owner, trigger (observable, numeric, checked by a named person), response (avoid/reduce/share/accept), next decision date. Cost of response <= expected damage. Log residual and secondary risk. Escalate at the trigger: facts, impact, causes, options, recommendation, next update. Occurred risk becomes an issue.
 
 ## Personal time and goals
-Goal = lasting result; priority = this week's order. Work back from the end date. If-then: when [cue], at [place], do [tiny step]. Timebox, buffer, log time before fixing waste, one technique at a time. WIP limit of 2-3. Low action for weeks: change the action, not the goal. Written review: done, postponed, surprise, change.
+Goal = lasting result; priority = this week's order. Work back from the end date. If-then: when [cue], at [place], do [tiny step]. Timebox, buffer, log time before fixing waste, one technique at a time. WIP limit of 2-3. Low action for weeks: change the action, not the goal. Written review: done, postponed, surprise, change. One person: one or two objectives, numeric key results with baseline and target, tasks in a separate plan, weekly review in the calendar (ch10, 10.11).
 
 ## Remote and data
 Judge results, not presence; write records the next reader can act on. One source of truth per record. Data strategy names objectives and owners; tactics tested with "what do we give up?". Each governance component: a decider and an executor. Employee data and monitoring: verify the current text (dated Italy/EU 2026-12-04).

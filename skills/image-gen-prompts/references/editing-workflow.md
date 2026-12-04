@@ -116,6 +116,39 @@ Format: [GRID_LAYOUT, e.g. 3x3], each panel labeled with shot type in safe margi
 | Two of the subject appear | Model duplicated | Add Strict Single-Subject Rule from `patterns.md` |
 | Ghostface / Easter egg too prominent | Background element too described | Reduce description; add "hidden, partially obscured by [foreground element]" |
 
+## Edit rounds, masks and when to restart
+Platform-level guidance, snapshot 2026-12-04 (tool behaviour and interfaces change; verify on the current product).
+- Work in rounds: open with a description of subject, style, framing and use; change **one element per round**;
+  save every version you like before the next round (the saved master is where variants branch from).
+- A **conversation that has become tangled** (instructions piling up, the image drifting) is better restarted
+  than patched: write one clean description of the image as it should be, open a new session, and attach the
+  best current image as the reference. Repeat the constraints in the new description; do not rely on the old
+  thread.
+- A mask guides an edit but is **prompt-based**: the model may not respect its exact shape. Where an area must be
+  untouched pixel for pixel, apply the approved change to a copy of the original instead of trusting the mask.
+- Reference images always need a stated role in the prompt (see Multi-Image Fusion above).
+
+## Before using a generated image (publishing checks)
+Practitioner and platform-statement level; requirements differ by platform and change over time, so verify the
+current policy and the tool's usage rights before publishing (snapshot 2026-12-04, Italy/EU context, not legal
+advice).
+1. **Details**: review hands, any text inside the image (legible and spelled correctly, also on a small
+   screen), fine details, and consistency with the brand. Full list for one model: `models/gpt-image-2-5.md`.
+2. **Identity and scope**: the product and its identity are intact, and only what was requested has changed.
+   If a part must stay pixel-identical, recompose the approved edit onto the original.
+3. **Transparency**: a file meant to be transparent really contains transparent pixels (inspect the decoded
+   alpha, not the preview).
+4. **Rights and disclosure**: confirm what the tool's terms allow for commercial use, and declare AI use where a
+   platform or a rule requires it (for example, some merchant feeds ask for a source-of-image metadata value on
+   generated product images).
+5. **RISK, presenting generated images as real product photos**: for physical products buyers choose largely
+   from the images, so a generated picture that does not show the real item misleads them. Safe alternative:
+   use real product photography; use generated images only where the item itself is not being represented, and
+   label generated media where a platform requires it.
+6. **Safest uses of generation for products**: backgrounds, format and crop variants, never the product itself.
+   A person checks each variant before it is published; test AI variants against your own images in a live
+   experiment, because the outcome depends on the audience (general guidance, not a measured effect).
+
 ## Repair recipes (GPT Image 2.5)
 
 Twenty focused follow-up edits for an image that is *almost* right. Each one changes a single thing and names what must stay. Written for GPT Image 2.5 (Sunburst for tight work), and they work on any natural-language editor (GPT Image 2, Nano Banana Pro). Source: `VulcanEon/awesome-gpt-image-2.5-prompts` `docs/REFINEMENTS.md` (MIT, original recipes, not independently tested).

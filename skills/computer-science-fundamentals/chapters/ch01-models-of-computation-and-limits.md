@@ -51,4 +51,12 @@ A model of computation says what a machine may do in one step; what can be compu
 - **Trade-off**: a better asymptotic class can lose to a simpler algorithm on small inputs or on hardware that likes the simpler access pattern (ch3, ch4).
 - **Does not hold when**: the input is small, the constants dominate, or the cost is not the one measured (memory traffic, I/O).
 
+## 1.9 What Big-O counts: basic operations, worst case, upper bound
+- **Thesis**: time complexity describes how running time grows with input size, usually counted in basic operations for the worst case. Big O gives an upper bound that ignores constants and smaller terms, so 3n + 5 is O(n). This adds the counting rules behind the ladder in 1.8.
+- **Mechanism**: count the operations the algorithm performs as a function of n, keep the dominant term, drop its multiplier. Typical classes with an example each: constant (reading an array element by index), logarithmic (binary search on a sorted list), linear (one pass over all items), n log n (efficient sorting), quadratic (nested loops over the same items).
+- **Moves**: ask how a solution scales before asking whether it works; name the dominant loop; state whether the figure is for the worst case or the typical case.
+- **Trade-off**: ignoring constants makes classes easy to compare and hides real cost differences between algorithms in the same class.
+- **Does not hold when**: inputs are very small, where simple code is often faster than the asymptotically better one, or when memory access, not operation count, dominates (ch4).
+- Evidence level: general knowledge.
+
 See also: ch11 (how to reason about these limits in practice); `ai-ml-concepts` for learning-theoretic limits (generalisation, overfitting).

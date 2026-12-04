@@ -146,7 +146,8 @@ Detailed templates and examples live in `references/`.
 - `references/text-rendering.md` — putting readable headlines, quotes, CJK in the image, per-model tier limits
 - `references/editing-workflow.md` — non-destructive editing, inpainting, multi-image fusion, before/after, character consistency across panels
 - `references/examples.md` — curated working prompts per category, attributed, with the model that produced each
-- `references/workflows.md` — Direct Generation, Content Illustration (article/video → image), and Remix/Personalization conversation patterns
+- `references/workflows.md` — Direct Generation, Content Illustration (article/video → image), Remix/Personalization, Inspiration → Prompt, and brand-template-plus-AI conversation patterns
+- (in `references/editing-workflow.md`) edit rounds and when to restart a tangled conversation; publishing checks, rights and disclosure, and the risk of passing generated images off as real product photos
 - `references/external-corpora.md` — pointers to public prompt libraries (YouMind 12k+, EvoLink ~3k, Awesome lists) when the user wants proven prompts rather than fresh composition
 - `references/models/` — per-model quirks, syntax surface, parameters, anti-patterns (`gpt-image-2-5.md` adds Flare/Sunburst choice, API size/quality rules, 10 patterns, 12 templates, known failures, review checklist)
 

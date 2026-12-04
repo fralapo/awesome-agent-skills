@@ -40,7 +40,7 @@ Diagnose first: is the question about a measure, a pattern, a rule, a calculatio
 | Task | Start with | Then |
 |---|---|---|
 | "Is it in a trend? Where is support? Is this breakout real?" | [ch01](chapters/ch01-market-structure-trend-and-levels.md) | ch03, ch05 |
-| What RSI, MACD, stochastic, ATR, ADX or a moving average measures; divergences | [ch02](chapters/ch02-moving-averages-oscillators-and-volatility.md) | ch05, ch08 |
+| What RSI, MACD, stochastic, ATR, ADX or a moving average measures (incl. lag, RSI formula, empty warm-up rows, three premises); divergences | [ch02](chapters/ch02-moving-averages-oscillators-and-volatility.md) | ch05, ch08 |
 | Candles, head and shoulders, triangles, Ichimoku, cycles, Fibonacci | [ch03](chapters/ch03-candlesticks-chart-patterns-and-ichimoku.md) | ch01, ch08 |
 | Seasonality, COT report, retail sentiment, sector rotation, analog statistics, composite readings | [ch04](chapters/ch04-seasonality-positioning-and-sentiment.md) | ch08 |
 | Rules and invalidation of trend, mean-reversion, breakout, pair, momentum, intraday methods | [ch05](chapters/ch05-strategy-families-rules-and-invalidation.md) | ch06, ch08 |

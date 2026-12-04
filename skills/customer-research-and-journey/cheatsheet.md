@@ -70,5 +70,8 @@ Signals with thresholds and an action each; decided leavers versus accidental (f
 ## Competitors (ch10)
 Ask what the customer would do without you (including nothing). Direct, indirect, historical, disruptive. Weights sum to 1. Evidence apart from interpretation; competitors' sales are not observable.
 
+## Added Methods
+Interviews plus paper prototype plus observation; requirements written so they can be verified (ch02, 2.11) | search questions grouped by intent, about twenty kept, "for/without" = segments, "how" = obstacles (ch03, 3.13) | mystery enquiry: time to first reply, person or automation, attempts, tone, clarity of quote; stay within ordinary buyer behaviour (ch10, 10.8) | packing photo is a vendor-sourced hypothesis: test on a subset, measure complaints (ch08, 8.10).
+
 ## Regulated Points (Italy/EU, snapshot 2026-12-04)
 Personal data in comments and transcripts; nurture messages to non-customers and list messaging; review solicitation; consumer protection; cancellation flows; consent for call recordings and text messages. Verify the current text.

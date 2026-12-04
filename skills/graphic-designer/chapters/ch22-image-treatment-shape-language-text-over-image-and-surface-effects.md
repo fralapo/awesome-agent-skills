@@ -53,6 +53,7 @@ Evidence labels: primary-source, platform-statement, vendor-benchmark, practitio
 ## 22.7 Illustrated and Painted Looks from a Photograph
 - **Principle**: An illustrated look comes from taking information away: less detail, stronger outlines, fewer colours. A watercolour look depends more on paper texture and irregular edges than on the filter itself. (general for the illustrated look; practitioner for the watercolour recipe)
 - **How it works**: Smoothing or painterly filters simplify the surface, a posterise step cuts the number of colours, and an edge filter draws outlines; sharpening and noise reduction keep the result clean. For watercolour, the colour comes from a painterly filter, the outline sits in a multiply layer, and a paper texture sits in multiply under the effect.
+- **Scope note**: This sequence of filters, masks and smart filters is the design-side recipe for one stylised look; the full image-editing flow (capture, retouching, colour correction, programme operation) belongs to `photography-and-image-editing` and `photocraft-expert`.
 - **Moves**:
   1. Run the filters as editable smart filters so strength can be changed later.
   2. Mask the effect off faces and key details, and vary its strength between foreground and background so the image keeps a hierarchy.

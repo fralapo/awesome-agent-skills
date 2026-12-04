@@ -60,7 +60,7 @@ Chapters [ch07](ch07-e-commerce-product-pages-checkout-and-order-value.md) and [
 
 ## 22.8 3D and augmented reality: where they help, and what comes first
 - **Principle**: Platform documentation lists four main shopping uses of 3D and augmented reality: virtual try-on, placing a product in a real space at scale, 3D inspection of a product, and social filters. They help where seeing scale or fit reduces buyer uncertainty, such as bulky or fit-sensitive products.
-- **Moves**: Fix price, delivery and checkout problems before investing in 3D or AR; a practitioner view holds that they are a nice-to-have that does not repair problems earlier in the funnel, though they can help furniture and bulky goods when the models are well made. If you try one, test the page with and without it, measuring orders and returns over the same period ([ch15](ch15-shop-pages-checkout-and-offer-audit.md) 15.11).
+- **Moves**: Fix price, delivery and checkout problems before investing in 3D or AR; a practitioner view holds that they are a nice-to-have that does not repair problems earlier in the funnel, though they can help furniture and bulky goods when the models are well made. If you try one, test it as in [ch15](ch15-shop-pages-checkout-and-offer-audit.md) 15.11.
 - **Evidence**: platform-statement for the uses; practitioner for the ordering. Results quoted by vendors have no published method and are indicative only.
 - **Trade-off**: Good models cost time and money to build and keep current; a poor model hurts more than none.
 - **Does not hold when**: The product is simple and well understood from a photo.

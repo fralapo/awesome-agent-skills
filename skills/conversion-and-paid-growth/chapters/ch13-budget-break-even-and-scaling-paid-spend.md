@@ -56,7 +56,7 @@ Paid spend is a decision about the **last unit of money**, not the average. Budg
   - Stable cost per result with a falling blended ratio: question incrementality and the upper funnel; test them.
   - Good cost per lead with poor appointment or close rates: qualification and sales follow-up.
   - A drop after a budget increase: compare real purchases and revenue over two comparable periods, not only the conversions column; check whether spend moved to products with few sales; separate brand from non-brand; change one thing at a time.
-  - Break-even ratio above current ratio: price, order value or product first.
+  - Break-even above current ratio: see 13.2.
 - **Evidence**: general heuristic; practitioner for the post-increase check. Confirm with a test before acting.
 
 ## 13.8 Platform revenue versus business revenue

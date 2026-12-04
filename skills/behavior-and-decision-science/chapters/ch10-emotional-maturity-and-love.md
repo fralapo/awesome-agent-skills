@@ -87,5 +87,13 @@ In this model, a good life and a good relationship come from **practice and valu
 - **Trade-off**: more contexts take time and tolerate awkwardness.
 - **Does not hold when**: persistent low mood or withdrawal; refer to a professional.
 
+## 10.13 Intrinsic aspirations versus wealth and fame as goals
+- **Principle**: goals tied to intrinsic aspirations (relationships, personal growth) are associated with more reported wellbeing and performance than goals centred on wealth or fame. This adds an evidence line to 10.4 (values you can control) and to the value-versus-goal point in ch07 (7.9).
+- **How it works**: a goal built on wealth or fame depends on other people's reactions and on a moving benchmark (see ch15, 15.2-15.3); a goal built on a relationship or a growth aim can be acted on today.
+- **Moves**: for each goal, ask whether it supports one of your principles or replaces one. A financial goal is fine when it serves a principle (for example security for people you care for); it is a warning sign when it stands in for the principle.
+- **Evidence**: general; the association is correlational, so it does not show that pursuing intrinsic goals causes wellbeing, nor that money should be avoided.
+- **Trade-off**: an intrinsic goal can be vague and hard to measure; pair it with a concrete weekly action.
+- **Does not hold when**: basic needs are not met; then money is a means to a basic principle, not a rival to it.
+
 ## Hand-offs
 Defences, family roles, attachment depth -> `depth-psychology`. Habit and values practice -> ch07. Listening during conflict -> ch09. Career and freelance practice -> `freelance-designer-ops`.

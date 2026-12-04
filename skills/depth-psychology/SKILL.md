@@ -76,6 +76,7 @@ argument-hint: [topic, concept name, or chapter number]
 - **Children, parenting, siblings, school** → ch04
 - **Loneliness, belonging, companion chatbots** → ch09, ch03
 - **Perfectionism, mattering, psychological safety** → ch09, ch01
+- **Self-compassion, treating a harsh thought as a thought (concepts only)** → ch09
 - **Regret, remorse, disclosure** → ch09
 - **Memory (reconstructed), change in adults** → ch09
 - **Dreams** → ch06

@@ -55,12 +55,12 @@ A referral programme is word of mouth organised by the company: it rewards custo
 - **Regulated topic** (promotional schemes, consumer information, data protection when contact details of friends are collected, Italy/EU, snapshot 2026-12-04): verify the current text and avoid collecting a friend's data without a lawful basis.
 
 ## 12.11 Design choices to fix before a referral or affiliate launch
-- **Principle**: Referral (customers bring customers, rewarded by a bonus) and affiliate (an external party earns commission on tracked sales) need different rules written before launch.
+- **Principle**: Referral and affiliate (12.10) need different rules written before launch.
 - **Moves**: Decide the attribution method (unique link or code), the tracking window, the reward or commission amount, when it becomes final (after the return period), the minimum payout and the approval rules for affiliates. Define a qualified conversion, for example a non-refunded order after the return period.
 - **Evidence**: general. Typical design choices; the right values depend on margin and the product's return rate.
 
 ## 12.12 Predictable abuse in referral and affiliate offers
-- **Principle**: Abuse follows patterns: self-referral through several accounts, codes published on coupon sites, and discounts stacking with other promotions.
+- **Principle**: Abuse follows the patterns in 12.6, plus discounts stacking with other promotions; add a no-stacking rule.
 - **Moves**: Apply a per-customer cap and a no-stacking rule, and monitor codes for public circulation.
 - **Evidence**: general; common practice, not measured rates.
 - **Risk**: Unlimited codes or stackable discounts can erase margin on a launch. *Safe alternative*: set the cap and the no-stacking rule before publishing the offer ([ch16](ch16-launches-promotions-and-shop-economics.md) 16.2).
@@ -74,7 +74,7 @@ A referral programme is word of mouth organised by the company: it rewards custo
 
 ## 12.14 Referral activity as a segment signal
 - **Principle**: How many people a user invites can separate a different segment from people who only sign up; it is a signal to check against outcomes, not a verdict.
-- **Moves**: Tag users by referral activity and compare their retention and value with users who never invite anyone; use the difference to decide where to invest. When choosing a reward structure, compare one-sided and two-sided versions: one study reports that rewards for the invited person converted better than rewards for the inviter, and another found weaker results with older and low-margin customers, so only the direction is kept here. Design fraud checks and attribution rules (unique link or code per customer) before launch, since self-referral and chargebacks can be significant.
+- **Moves**: Tag users by referral activity and compare their retention and value with users who never invite anyone; use the difference to decide where to invest. Reward split: 12.4. Design fraud checks before launch (12.6), since self-referral and chargebacks can be significant.
 - **Evidence**: general; the segment idea is a deduction from the reasoning, not a measured result; the study figures were not checked in a primary source.
 - **Does not hold when**: Too few users invite to compare groups; read the individual cases instead.
 

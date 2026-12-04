@@ -28,6 +28,8 @@
 **Quick win / big swing** — a high-impact, low-complexity project versus a high-impact, high-complexity bet (ch01)
 **Second brain (personal)** — a per-person folder with role, goals, style, projects, processes and skills that an assistant reads each session (ch02)
 **Skill** — a written procedure an assistant loads when relevant; a living standard operating procedure (ch02)
+**Source-available licence** — code you may read but whose use (commercial, hosted) is restricted, unlike a strict open-source licence; check before choosing a tool (ch07)
+**Action log** — record of every action an agent takes together with the input that triggered it, so errors can be traced and reversed (ch06)
 **Task audit** — mapping work into areas and atomic tasks with frequency, time, risk and data needed (ch01)
 **Template (messaging)** — a pre-approved message with variables required by business messaging platforms for company-initiated contact (ch04)
 **Text-to-query** — turning a question into a database query so numbers come from data, not model memory (ch03)

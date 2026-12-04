@@ -49,6 +49,14 @@ Tool and model rankings change faster than any training plan. The durable skill 
 - **Trade-off**: One tool may be weaker on a single task than a specialist one.
 - **Does not hold when**: A client or regulator mandates a specific tool.
 
+## 7.11 Three questions that decide a tool: data route, licence, integrations
+- **Principle**: What decides a tool is where the data passes, which licence applies and which integrations exist, not the feature list. The legal steps (definition of the processing, legal basis, notice, objection) stay the same whatever tool is used. This sharpens the three constraints in 7.10.
+- **Moves**: before choosing, check (1) whether client data leaves your own infrastructure and through whose servers; (2) whether the licence is open source in the strict sense or only source-available, which can restrict commercial or hosted use; (3) whether your other systems can be connected without custom work. Re-check licence terms and data routes whenever the tool changes version or hosting.
+- **Evidence**: general; based on individual opinions in a single discussion, so treat the questions as a checklist, not as findings. Licence and integration status are dated 2026-12-04.
+- **Trade-off**: self-hosting keeps data close but moves maintenance and security to you.
+- **Does not hold when**: no client or personal data is involved and the tool is used for a throwaway task.
+- Verify the current licence text and the data-protection basis with a professional.
+
 ## Common Mistakes
 - Choosing from a benchmark chart.
 - One-shot tests judged by taste.

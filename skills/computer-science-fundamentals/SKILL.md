@@ -94,6 +94,7 @@ Diagnose before prescribing: ask the size of the input, the access pattern, what
 - **Binary search, sorted-once-searched-often** → ch02
 - **Bloom filter, cuckoo hashing, B-tree, radix tree, rope** → ch03
 - **Busy beaver, Ackermann growth** → ch01
+- **Big-O counting rules (worst case, dropping constants, example classes)** → ch01 (1.8-1.9)
 - **Cache lines, sets, ways, prefetch, inclusive caches** → ch04
 - **Counter machine, Turing machine** → ch01
 - **DNS records and resolution** → ch07

@@ -43,6 +43,19 @@ Pen-tool gestures (click-drag) are not needed: give the knots directly.
 5. `shape.presets.place` a flower shape, scale to ~1.5 in height, fill yellow, no stroke.
 6. Optional: duplicate the shape at 50 % opacity for a pattern; use `layer.distribute.*` for even spacing.
 
+## Pen path for hard-edged objects
+Practitioner-level (2026-12-04). For objects with sharp geometric outlines (products, cars, packaging,
+architecture) a hand-built path gives a cleaner edge than an automatic selection, which tends to wobble on
+straight lines and corners.
+1. Draw the outline with `path.set` (few anchors; corner knots at corners, smooth knots on curves).
+2. Convert it: `path.toSelection` for a pixel mask, or `layer.vectorMask.fromPath` for a resolution-independent
+   mask that stays editable as geometry.
+3. If the resulting selection is inverted or covers the whole canvas, check the path's **combine mode** first
+   (a subtract or exclude operation against the full canvas is the usual suspect; one forum observation, not
+   checked in a primary source), then try `select.inverse`.
+4. Use automatic tools (`select.subject`, `select.object`) for organic shapes and hair, pen paths for rigid
+   ones; combine them (path for the body, refine-edge for soft parts) when an object has both.
+
 ## Pitfalls
 - Choose Shape vs Path before drawing (`shape.create` vs `path.set`).
 - Preset shapes inherit the current fill/stroke: recolour after placing.

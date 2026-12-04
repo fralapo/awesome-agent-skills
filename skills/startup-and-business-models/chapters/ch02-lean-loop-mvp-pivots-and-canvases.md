@@ -44,6 +44,7 @@ This chapter covers the working tools of early-stage business design: the build-
 - **Trade-off**: Fast to fill; easy to fill with fiction.
 - **Does not hold when**: The structure matters less than the testing.
 - **Risk**: Writing "everyone" as the segment or listing features instead of problems. Safe alternative: state which problem belongs to which people.
+- Sources disagree: the best-known version of the Lean Canvas has nine boxes, while another listing has twelve; the list above follows neither count. Recheck the version you use before quoting a number of blocks.
 
 ## 2.6 Three tools, three zoom levels
 - **Principle**: The business model canvas shows how the whole business works; the value proposition canvas checks fit between one segment and one offer; a stakeholder map shows who influences or is affected by the project.
@@ -62,3 +63,11 @@ This chapter covers the working tools of early-stage business design: the build-
 - **Moves**: Write one document per step and ask "what must be true for this to work?"; if a step does not hold, go back one step.
 - **Evidence**: general (a teaching structure, not a proven method).
 - **Risk**: Endless refinement of the store before demand is proven delays the test. Safe alternative: launch a minimal store with one offer and a small test of demand, then improve on real orders (practitioner testimony).
+
+## 2.9 Channels and customer relationships, block by block
+- **Principle**: Channels are how the value proposition reaches customers (awareness, purchase, delivery); the relationship block says what kind of relationship is kept with each segment to acquire, retain and grow revenue. Both are decided per segment, because a different segment looks in different places and expects a different relationship.
+- **How it works**: Own channels cost time but keep the relationship with the customer; partner channels give reach but divide the margin. Common relationship forms: personal assistance, dedicated assistance, self-service, automated services, community and co-creation. The relationship type sets cost: dedicated assistance needs people and costs more; automated services scale better and feel less personal.
+- **Moves**: For each segment ask where the customer already searches and what it costs to reach them there, and what is left of the margin after any partner. Choose the relationship form segment by segment and write its cost next to it (a person-hour per customer, or a system that scales).
+- **Evidence**: general (the list of forms is a standard classification; the cost trade-off is a general rule).
+- **Trade-off**: Reach through partners against margin and direct contact.
+- **Does not hold when**: A single segment with one obvious channel; no channel suits all segments, so do not copy another segment's choice. Channel tactics belong to `marketing-mba`.

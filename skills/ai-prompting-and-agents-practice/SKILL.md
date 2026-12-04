@@ -84,7 +84,7 @@ Diagnose first: what is the task, who decides each step, what is the worst reali
 | 12 | [Tool Design, Schemas, Routing and Model-in-Product Practice](chapters/ch12-tool-design-schemas-routing-and-model-in-product-practice.md) | Tool descriptions, agent brief, schemas with "unknown", code routing, deterministic retrieval, modules, state |
 | 13 | [Failure Handling and Silent Failure](chapters/ch13-failure-handling-and-silent-failure.md) | Failure paths, failing loudly, wrong values that pass, green runs that do nothing, canary, heartbeat |
 
-Chapters 1-10 were extended with sections 1.7, 1.8 (desktop or terminal), 2.7-2.9, 3.6-3.7, 4.7-4.8, 5.8, 6.7, 7.7, 8.6, 9.7, 10.7-10.8.
+Chapters 1-10 were extended with sections 1.7, 1.8 (desktop or terminal), 2.7-2.10 (2.10 goal and metric first), 3.6-3.7, 4.7-4.8, 5.8, 6.7, 7.7, 8.6, 9.7, 10.7-10.8. Chapter 11 also gained 11.9 (one question, a link per point).
 
 ## Topic Index
 

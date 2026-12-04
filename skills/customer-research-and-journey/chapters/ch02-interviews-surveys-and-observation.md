@@ -118,6 +118,16 @@ How to ask and watch so that the answers describe real behaviour, how many peopl
 **Trade-off.** Gradual rollout delays the benefit.
 **Does not hold when.** The old version is being retired for a safety or legal reason.
 
+## 2.11 Asking "what do you want?" is not enough
+**Principle.** Asking stakeholders or users what they want does not reliably capture all requirements; combine techniques so that each covers the gaps of the others.
+**How it works.** Typical failures: unclear boundaries, people who do not know what they need or forget the obvious, and needs that change over time.
+**Moves.**
+- Interviews reveal goals; a rough paper prototype reveals what nobody said; watching how people actually work reveals habits no questionnaire captures (2.5).
+- Write each requirement so it can be verified ("order confirmation is sent within one minute", not "the system is fast"). Turning requirements into a specification belongs to `product-management-practice`.
+**Evidence.** general.
+**Trade-off.** More techniques cost more time; use the cheapest one that exposes the gap.
+**Does not hold when.** The need is already observed and stable.
+
 ## Checklist
 1. Is every interview question about a past event?
 2. Do you know the circumstances (trigger, alternatives, forces)?

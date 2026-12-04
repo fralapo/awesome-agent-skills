@@ -31,6 +31,7 @@ Figures are rules of thumb or approximate values; re-test. "Position" = practiti
 | Freelance income thin despite a good rate | Price the gross week; cap share from one client or channel [ch16] |
 | Startup plan rests on untested assumptions | List them; cheapest test that could prove each wrong [ch16] |
 | Shared repo, unclear approvals | Code owners per directory, automated style, readability only where idioms matter [ch17] |
+| Style debates, noisy linter output | Formatter on save, local variations agreed once; fix fatal/error messages, then warnings, then convention; consistency in the project beats strict guide conformity [ch13.6] |
 | Flags accumulate | Owner and removal date for each flag [ch17] |
 | Legacy code no one dares to touch | Characterisation tests, find the explanation, delete what no one can explain [ch17] |
 

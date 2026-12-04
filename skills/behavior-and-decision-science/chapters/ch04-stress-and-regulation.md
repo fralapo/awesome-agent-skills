@@ -59,5 +59,13 @@ How a person **interprets** stress and arousal changes how they perform and, in 
 - **Trade-off**: positive stories can become evasion; they must be serious and data-based.
 - **Does not hold when**: your job requires continuous monitoring.
 
+## 4.9 Naming, pausing and the limits of "emotional intelligence" scores
+- **Principle**: after a setback, naming the emotion and letting it settle before deciding is a routine that can be practised, not a fixed personal trait. It builds on the granularity idea in 3.6 and the reappraisal tools above.
+- **How it works**: a named feeling is easier to treat as information about the situation than as an order to act. The pause separates the first reaction from the decision, so that the decision goes back to factual questions.
+- **Moves**: when a setback lands, (1) name the emotion in one word, (2) wait before making any decision that can be postponed, (3) return to the factual questions: what happened, what is known, what is the next reversible step.
+- **Evidence**: general (practitioner routine). Separate the routine from the construct: meta-analyses of emotional-intelligence measures find only modest correlations with job performance, and the predictive value shrinks to almost nothing once intelligence and personality are controlled for. Do not use an emotional-intelligence score as a selection or ranking tool on the strength of the routine's usefulness.
+- **Trade-off**: waiting costs time, and naming can turn into rumination if it never returns to facts.
+- **Does not hold when**: the situation needs an immediate response (see 4.6): act first, name afterwards. Persistent, disabling distress belongs to a qualified professional, not to a routine.
+
 ## Hand-offs
 Constructed emotion -> ch03. Habit and attention tools -> ch07. Any diagnosis, medication, therapy -> a qualified clinician. Unconscious roots of reaction -> `depth-psychology`.

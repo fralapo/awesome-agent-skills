@@ -8,6 +8,7 @@
 **B-tree** - tree with many sorted keys per node, shallow, suited to disk (ch3)
 **Base case** - the input on which a recursion stops (ch2)
 **Big-O** - notation for how cost grows with input size (ch1)
+**Big-O (counting rules)** - basic operations in the worst case; an upper bound that ignores constants and smaller terms, so 3n + 5 is O(n) (ch1, 1.9)
 **Binary search** - halving search on sorted random-access data (ch2)
 **Bloom filter** - bit array plus hash functions that answers "definitely not" or "maybe" (ch3)
 **Busy beaver** - largest output of a halting machine of given size; uncomputable (ch1)

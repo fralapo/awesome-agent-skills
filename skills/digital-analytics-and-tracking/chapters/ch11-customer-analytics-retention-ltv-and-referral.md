@@ -233,14 +233,12 @@ Data protection: survey and CRM data are personal data; verify the current text 
 
 ## 11.17 Lifetime-value curve by first source and by launch week
 
-**Principle.** A lifetime-value curve shows the average value of a customer group from first contact, and its accuracy depends on recognising the same person across visits.
+**Principle.** The curve by first source and the weekly cohorts around a launch are built as in 11.8 (cohort tables and payback), 11.9 (retention curve shape) and 11.11 (acquisition cost beside lifetime value, and the shared identifier, with its data-protection note). The one addition here is the identity limit: deleted cookies inflate users.
 
-**How it works.** Group customers by first source or first campaign and follow each group's cumulative value over time. Weekly cohorts before and after a launch show whether retention improves. Without a stable user identifier, cleared cookies make one person appear as several users, which inflates the user count and lowers value per user.
+**How it works.** Without a stable user identifier, cleared cookies make one person appear as several users, which inflates the user count and lowers value per user, so every curve by first source understates value per person.
 
 **Moves.**
-- Compare groups acquired from different first sources or campaigns and see whether value rises or falls over time.
-- Compare weekly cohorts before and after a launch.
-- Use a stable identifier where one exists (11.11, with its data-protection note) and say when it does not.
+- Use a stable identifier where one exists (11.11) and say when it does not.
 
 **Evidence.** practitioner (one analysis; the platform's cohort documentation does not describe lifetime value, so the behaviour is not checked against a primary source; data start dates are dated).
 

@@ -112,6 +112,7 @@
 **Unembedding** - final matrix mapping the last vector to vocabulary scores (ch7)
 **Unit economics** - cost and revenue per user or per request; heavy users drive margins (ch17)
 **Universal approximation theorem** - existence of a network approximating any function; says nothing on training (ch4)
+**Citation check** - opening each cited source to confirm it says what the answer reports; a citation shows where the assistant looked, not that it is right (ch10)
 **Verification bottleneck** - checking output needs knowledge or a checker, and is often scarcer than generating it (ch18)
 **Weak learner** - model only slightly better than chance, combined in boosting (ch4)
 **World model** - predictor of the next state given state and action, used for planning (ch14)

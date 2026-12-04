@@ -62,7 +62,7 @@ Validating an idea means **reducing uncertainty with evidence before spending ti
 - **Principle**: Traction is evidence that people want what you build, judged by growth rate rather than raw counts.
 - **Moves**: Pick one guiding number reviewed weekly, monthly and quarterly; it forces one priority instead of many partial metrics. Define success before launch with acquisition, activation (the key action done) and retention (the user returns), and avoid vanity metrics. Launch goals can be written as objectives with a few measurable key results tied to outcomes (conversion, revenue), not tasks (publish three posts); scoring conventions differ by guide, so check current guidance. Direct contact with the first users is often the best source of feedback. Read survey correlations as hypotheses: people who use many tactics may simply have more resources.
 - **Evidence**: practitioner for the guiding number; platform-statement for the key-result convention.
-- **Does not hold when**: The business has a few large clients: counts are irregular and rates are a compass, not a target.
+- **Does not hold when**: Few large clients: see 9.11.
 
 ## 18.10 Minimum viable version, manual first, one page one action
 - **Principle**: The minimum viable product is the smallest version that teaches the most about customers for the least effort, in order to test the key assumptions. Before building, state what must be true for it to count as validated.

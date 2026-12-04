@@ -100,6 +100,7 @@
 
 ## Brand Metrics, Buyer Choice, Extensions (Ch25)
 
+**Brand extension** — extending the brand name into a new category (as opposed to a line extension, a new variant in the same category) (Ch1, Ch25)
 **Decision shortcuts** — category, social proof, scarcity, authority, a free extra: simple cues that shape choice during evaluation (Ch25)
 **Experiential marketing** — making a brand felt in person; reach comes from the content people share, judged on one metric chosen in advance (Ch25)
 **First-party / zero-party data** — data you collect directly / data people declare on purpose; the base of people-based marketing (Ch25)

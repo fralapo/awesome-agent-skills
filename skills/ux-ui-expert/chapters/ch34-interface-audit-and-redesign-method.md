@@ -75,7 +75,7 @@ If the product already works well, the work is refinement, not reinvention. Do l
 **Does not hold when.** The question is whether people can complete a task: test with users.
 
 ## Heatmaps as Evidence
-**Principle.** Heatmaps show where attention and clicks go; read against page elements they reveal missing affordances and content few users reach.
+**Principle.** Heatmaps show where clicks, taps and scrolling go (a click or scroll map records behaviour; gaze maps record only looking, not attention: see the next section); read against page elements they reveal missing affordances and content few users reach.
 **Moves.**
 - In click maps look for clicks on non-clickable elements (the design suggests a link that does not exist) and check whether the main button gets attention.
 - In scroll maps check whether the key block sits above the point most users never reach. Compare by device, then test a change.

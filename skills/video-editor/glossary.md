@@ -37,6 +37,7 @@
 - **Cover (cutaway)**: a shot placed over the main picture to hide an edit; also, in seamless transitions, the element that hides a cut.
 - **Contingency**: a reserve in a budget for the unplanned.
 - **Match cut**: a cut linking two shots through a shared action, shape or movement.
+- **Editing mode (fast assembly / precise)**: two working modes of one editor over the same timeline and media; fast for rough cuts, precise for multi-track trimming, effects and multicam (chapter 7.10).
 - **Mode (documentary)**: poetic, expository, observational, participatory, reflexive or performative approach.
 - **Proximity effect**: change in a directional microphone's tone as distance changes.
 - **Room tone**: the ambience of a space without speech, recorded to fill pauses.

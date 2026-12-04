@@ -4,12 +4,11 @@
 ch40 and ch48 cover generating UI with AI tools and directing an agent to build pages. ch46 covers design-system governance. This chapter adds three small, practical pieces: a minimal design system a tool can read, the structure of a first design prompt and of revision feedback, and the first decisions for a small personal site and for a page builder. Tool features differ across versions; the practices do not.
 
 ## 58.1 A small design system as a short folder
-**Principle.** A design system can be small: a short brand description plus named tokens (colours, type styles, spacing, radii), each with a note on when to use it.
+**Principle.** The new rule here: every token carries a one-line usage note on when to use it. For what a small system contains and how to save it as persistent direction see ch48.2; for a minimal token set and role-based naming see ch46 (MVP or small site) and ch22.
 **How it works.** A tool that generates screens invents values when none are given. Named tokens with a usage rule leave it nothing to invent.
 **Moves.**
 - Give each token a name and a one-line usage rule, for example "accent only for primary actions" or "secondary grey only for helper text".
 - Keep the brand description to a few lines: who it is for, the tone, what to avoid.
-- Store the files together so the tool reads them each time (ch48.2 on persistent direction), and name tokens by role, not by hue (ch22, ch46).
 **Evidence.** platform-statement (file names and folder layout depend on the tool).
 **Trade-off.** A small folder covers few cases; screens outside it still need judgement.
 **Does not hold when.** An existing full design system already exists; then point the tool to it instead of writing a second one (ch46).
@@ -57,6 +56,7 @@ Sources disagree: ch40 rule 3 says that telling a tool what not to do often help
 **Evidence.** practitioner.
 **Trade-off.** The test costs an afternoon; a late migration costs far more.
 **Risk.** Trusting a remembered feature list. Safe alternative: sources disagree on page limits and features of builders, which change over time, so verify each in the current version.
+Sources disagree: ch48.6 says a project that needs a blog, sales or serious analytics is past a builder's limits, while this section lists blog, commerce and analytics as requirements to test in the builder. Reconcile: those needs are the tests, not an automatic rejection. Some builders cover a basic blog, a small shop or an analytics hook, others do not, and a heavy need (large catalogue, custom reporting) is where a builder fails. Test each need in the current version; if it fails, or the need is heavy, choose another tool.
 **Does not hold when.** The page is a short-lived campaign page (ch48.6).
 
 ## Checklist

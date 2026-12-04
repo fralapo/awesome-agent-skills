@@ -152,6 +152,9 @@ Diagnose before prescribing: what decision or behaviour, how much is at stake, h
 - **Neuromarketing and emotion-reading tools, colour and shape myths, ethics check** -> ch16 (16.8-16.10)
 - **Mere exposure, primacy and recency, open loops, stories** -> ch17 (17.1-17.4)
 - **Product habit loop, gamification** -> ch17 (17.5-17.6)
+- **Naming an emotion and pausing before deciding, limits of emotional-intelligence scores** -> ch04 (4.9)
+- **Intrinsic versus wealth or fame goals** -> ch10 (10.13)
+- **Costing essential and desired spending, income and adaptation** -> ch15 (15.11)
 
 ## Related Skills
 

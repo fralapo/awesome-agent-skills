@@ -25,6 +25,7 @@ Figures are rules of thumb and dated snapshots; re-test. "Position" = judgment, 
 | Monte Carlo tree search | select, expand, simulate, back up | no model, limited time | small known model |
 | Annealing | accept worse moves, cool down | rugged landscape | single smooth peak |
 | Dynamic programming | store sub-results | overlapping sub-problems | none overlap |
+| Big-O reading (ch1.9) | worst-case basic operations; drop constants and smaller terms (3n + 5 is O(n)); array index O(1), binary search O(log n), one pass O(n), efficient sort O(n log n), nested loops O(n^2) | comparing how solutions scale | tiny inputs, memory-bound code |
 
 ## Complexity Classes
 | Class | Meaning | Example |

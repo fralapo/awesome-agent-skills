@@ -111,7 +111,7 @@ Consent default before tags, updates on choice, remembered choice; server-side d
 | Search index | relative 0 to 100: shape, not volume |
 
 ## Regulated Items, Consent Testing (Italy/EU, verify the current text)
-Test consent by network requests before click, after refusal and after acceptance, with caching on; default state before tags; a shared customer identifier is personal data. Pass consent to ad tags with defaults and updates instead of blocking them; hashing is not a legal basis; no ad tag on sensitive pages; creator and customer data location and access.
+Test consent by network requests before click, after refusal and after acceptance, with caching on, and test accept-all and reject-all in the tag manager preview; load order: default state, consent solution, then tags (see also the consent default line in the privacy section above); a shared customer identifier is personal data. Pass consent to ad tags with defaults and updates instead of blocking them; hashing is not a legal basis; no ad tag on sensitive pages; creator and customer data location and access.
 
 ## KPI, CRM, Product and Test Rules
 | Item | Rule |
@@ -171,7 +171,7 @@ CRM and survey data are personal data (legal basis, notice, retention); outcomes
 | Mix model inputs | Sales series, spend per channel, promotions, price, distribution, external factors; adstock and saturation curve per channel |
 | Generalising lift | Randomised tests on sampled tactics train a lift model; check it on new tests before use |
 | LTV curve | By first source or launch week; stable identifier needed, cleared cookies inflate users |
-| Consent order (verify the current text) | Default state, consent solution, tags; test accept-all and reject-all in preview |
+| Consent order (verify the current text) | Merged into "Regulated Items, Consent Testing" above |
 
 ## Regulated Items, Cookies and Server-Side (Italy/EU, verify the current text)
 A user in reports is a browser-and-device label; browser policy and device permissions change, so no plan rests on one mechanism; server-side forwarding still checks consent at every step; hashed identifiers only with a lawful basis; exports of user-level data follow retention rules; external data for targeting is constrained.

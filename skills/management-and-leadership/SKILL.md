@@ -94,7 +94,7 @@ Diagnose first: who is involved, what is at stake, what is the cost of an error,
 - **Psychological safety, hard-to-hear feedback**: ch04 (4.9). **Preparing and recording**: ch04 (4.10).
 - **Meeting rating, daily check-in**: ch05 (5.8). **Retention, employer promise**: ch05 (5.10).
 - **Risk thresholds, assumptions**: ch09 (9.3, 9.4). **Triggers, register**: ch09 (9.5). **Responses**: ch09 (9.6). **Escalation**: ch09 (9.7).
-- **If-then plans, habits**: ch10 (10.6). **Time blocking**: ch10 (10.7). **Kanban, WIP**: ch10 (10.8). **Reviews**: ch10 (10.9).
+- **If-then plans, habits**: ch10 (10.6). **Time blocking**: ch10 (10.7). **Kanban, WIP**: ch10 (10.8). **Reviews**: ch10 (10.9). **OKR principles for one person**: ch10 (10.11).
 - **Remote work**: ch11 (11.1). **Knowledge base**: ch11 (11.2). **Data strategy, governance**: ch11 (11.4, 11.5).
 
 ## Related Skills

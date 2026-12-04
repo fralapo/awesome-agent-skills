@@ -43,6 +43,7 @@
 **Humble object** - keep a hard-to-test object trivial; move logic out (ch03)
 **Information hiding / abstraction** - parts keep secrets from each other (ch05)
 **Internal / external quality** - what developers meet in code / what users perceive (ch07, ch09)
+**Linter triage** - ordering linter messages by category (fatal and error, warning, refactor and convention, information) and fixing the most bug-like first; codes are tool-specific (ch13)
 **Law of Demeter** - do not reach through an object's structure; ask its owner (ch05, ch10)
 **Liquidation preference** - contractual order in which investors are paid when a company is sold (ch16)
 **Monorepo** - one repository holding many projects, with shared tooling and cross-project changes (ch17)

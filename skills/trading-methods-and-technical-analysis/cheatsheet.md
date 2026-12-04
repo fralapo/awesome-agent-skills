@@ -9,6 +9,8 @@ Educational concepts, not advice, signals or forecasts. Parameters are conventio
 | Is it a trend? | Higher highs and higher lows, or the reverse; otherwise a range [ch01] |
 | Is this a real breakout? | Judge the close and the candle's size against normal range; watch the retest [ch01] |
 | RSI is 80: will it fall? | No: a high reading describes a strong trend [ch02] |
+| Why is my rolling average empty at the start? | Minimum-periods default equals the window: first window-1 rows are empty; drop them. A 50-period average lags about 25 periods [ch02.10] |
+| Which indicator answers what? | Averages: trend; MACD: momentum and trend change; Bollinger: volatility; RSI: bounded momentum. One indicator per question, confirm with a different kind [ch02.11] |
 | Is this divergence a signal? | Only with higher-timeframe agreement and a structural break [ch02] |
 | Which pattern matters? | Few clear shapes at levels, confirmed on close [ch03] |
 | Does seasonality say buy? | It is a bias; needs timing, a stop, and a check against chance [ch04] |

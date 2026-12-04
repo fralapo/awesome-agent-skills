@@ -58,6 +58,7 @@
 - [ ] Target list built from sources that cite competitors, filtered by relevance
 - [ ] A repeatable, rules-compliant review request process; replies to all reviews
 - [ ] Participation in forums under a transparent identity
+- [ ] Threads chosen for a clear question, concrete answers and a title matching a real search (not for popularity); links treated as a side effect, mentions counted as presence (ch10)
 - [ ] Wrong AI statements logged and corrected: own site, counter-content, source correction, re-test
 - [ ] Client approval for every outreach or public participation on their behalf
 

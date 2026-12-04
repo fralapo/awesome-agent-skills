@@ -50,9 +50,10 @@ One unit of work · baseline (median + spread) · fixed period · costs incl. re
 | Generated app flaws | Second reviewer, platform review, expert for high stakes |
 | Unfiltered model | Own systems or written permission only; scoped; report -> fix -> retest |
 | Regulation duties | Map use, train, keep record; verify text with a professional |
+| Agent that acts (email, CRM, publishing) | Minimal permissions, log each action with its input, rehearse on fabricated data, human approval before output leaves; hiring or worker monitoring: check the high-risk annex [6.9] |
 
 ## Comparing Tools (ch07)
-5-10 own tasks · written criteria · blind or second judge · cost per completed task · data terms, region, plan · portability · prototype vs production · review date.
+5-10 own tasks · written criteria · blind or second judge · cost per completed task · data terms, region, plan · portability · prototype vs production · review date · three deciding questions: where the data passes, which licence (open source strict or source-available), which integrations [7.11].
 
 ## Method and Pilot (ch08)
 Process first, simplest solution first · map -> choose (written criteria) -> pilot (baseline) -> consolidate · test each task alone (frontier) · data: exists / quality / fresh / permitted · one-page brief: problem, current time, users, tool, data, thresholds, duration, owner, stop rules, all fixed before launch · checkpoints day 7 / 30 / 90 · gated rollout, one capability per phase · approval step in the workflow, not the prompt · monthly session, rules rewritten when a tool changes, quarterly review of access, connectors, skills, costs.

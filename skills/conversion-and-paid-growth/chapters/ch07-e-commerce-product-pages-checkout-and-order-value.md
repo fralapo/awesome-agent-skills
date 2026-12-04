@@ -56,7 +56,7 @@ In a shop, three things come before traffic: **conversion rate, average order va
 
 ## 7.10 Checkout fields and accounts
 - **Principle**: Long checkout forms and forced account creation add friction; each field not needed for delivery or payment lowers completion.
-- **Moves**: Keep only fields needed for delivery and payment; offer guest checkout and invite account creation after purchase; hide optional fields such as coupon codes; make billing the same as shipping by default. A vendor study reports checkout forms averaging well above what delivery and payment need (snapshot 2026-12-04; orientation only).
+- **Moves**: Field-level simplifications: 15.6. A vendor study reports checkout forms averaging well above what delivery and payment need (snapshot 2026-12-04; orientation only).
 - **Evidence**: vendor-benchmark.
 
 ## 7.11 Browsing context and local payment methods

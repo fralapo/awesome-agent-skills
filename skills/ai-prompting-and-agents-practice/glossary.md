@@ -31,4 +31,5 @@
 **Prompt library** — a versioned archive of approved prompts with purpose, owner, date and a good example (ch02)
 **Schema with unknown** — a fixed output shape whose fields may be "not found" or "not determinable" (ch12)
 **Silent failure** — a run that passes every check, or finishes green, while the output is wrong, empty or missing (ch13)
+**Success metric** — the outcome measure written before drafting, against which outputs and test cases are judged (ch02, 2.10)
 **Skeleton prompt** — a reusable template: role, context, task, data blocks, constraints, format, examples (ch11)

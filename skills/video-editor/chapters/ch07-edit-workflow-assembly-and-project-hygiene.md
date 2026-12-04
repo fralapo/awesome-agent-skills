@@ -69,3 +69,11 @@ SKILL.md section 13 gives the build order. This chapter adds how an edit is asse
 - **Evidence**: general.
 - **Trade-off**: A template can lock in habits that no longer suit a project.
 - **Does not hold when**: each project has radically different needs.
+
+## 7.10 Pick the editing mode by the task: fast assembly or precise control
+- **Principle**: Some editors offer two working modes over the same project: a fast-assembly mode and a precise multi-track mode. Choose the mode by the task, not by habit. (practitioner)
+- **How it works**: Fast assembly suits the structure pass of 7.1: rough cuts, vertical clips, first assemblies where speed matters. The precise mode suits several tracks, fine trimming (7.3), effects and multicam. Both modes act on the same timeline and the same media, so moving from one to the other does not rebuild the edit.
+- **Moves**: Start in the fast mode to get a rough cut on screen. Switch to the precise mode when the cut needs several tracks, tight trims, effects or multi-camera work. Before the first switch on a real project, test it on a copy of the timeline (see 7.6) and check that the edit, audio levels and effects arrived intact. For the broader choice between in-app and external editors see ch12.
+- **Evidence**: practitioner; one editor's workflow, offered as a working rule.
+- **Trade-off**: Two modes add a decision and a switch; one mode all the way avoids it but may be slow for simple jobs or cramped for complex ones.
+- **Does not hold when**: Your editor has a single mode, or the features of the two modes have converged in newer versions; then the split is only a working rule, not a hard limit.

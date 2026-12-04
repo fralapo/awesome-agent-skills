@@ -97,6 +97,8 @@ Diagnose first: size and sector of the organization, who will use the AI, which 
 - **Usage policy, plan data terms, AI-media labelling, training register** -> ch09
 - **Unfiltered models, security testing of your own apps** -> ch06
 - **Vendor lock-in, portability** -> ch03, ch07
+- **Data route, open source versus source-available, integrations** -> ch07 (7.11)
+- **Agents that act: action log, rehearsal on fake data, high-risk uses** -> ch06 (6.9)
 
 ## Related Skills
 

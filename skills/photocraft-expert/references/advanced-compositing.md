@@ -50,6 +50,21 @@ Until a generative upscale appears (re-check `command_list {filter:"upscale"}`):
 `filter.sharpen.smartSharpen` lightly; LightCraft `enhance.denoise` / Denoise models before enlarging noisy
 raws. Never enlarge more than needed; declare the limit to the client.
 
+## Disintegration (dispersion) effect
+Practitioner-level recipe (2026-12-04). It looks real when all particles drift in **one consistent direction**
+and the face and shoulder stay intact.
+1. Cut the subject out on its own layer (see selections.md), with a layer mask.
+2. Duplicate it into two copies: a **front copy** (the intact part) and a **dispersed copy** (the part that
+   breaks apart).
+3. Push the dispersed copy with a warp or Liquify (`edit.transform.warp`, `filter.liquify`) in the wind
+   direction; keep the push the same on every part.
+4. Mask both copies (not erase) so the dissolve can be reworked: the front copy hides where particles start,
+   the dispersed copy shows only the breaking-up area.
+5. Add particles with a dispersion brush on the masks (`paint.stroke {target:"mask"}`); brush sets for this are
+   often supplied separately by their authors, so check the licence before use (`brush.presets.importAbr`
+   imports sets).
+6. Match particle grain, colour and blur to the photo, and drop a subtle contact shadow or light spill.
+
 ## Pitfalls
 - Merging is irreversible – group (`layer.new.groupFromLayers`) to stay editable.
 - Pasted-into layers have an unlinked mask: moving the content reframes it inside the mask.

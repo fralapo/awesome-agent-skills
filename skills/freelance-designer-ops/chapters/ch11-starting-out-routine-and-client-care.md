@@ -10,11 +10,10 @@ Adds to ch01 (what the job is), ch03 (time), ch05 (winning clients), ch06 (contr
 - Before starting, list what an employer covered and decide how each item will be covered.
 - Turn each pro and con into a question: flexibility asks whether you can self-manage without a boss; choosing clients asks whether you have enough margin to refuse a poor one; no protection asks how many months of expenses you have set aside.
 - Write one sentence on why you are freelancing. Test it against the worst month of the next year (no new client and one late payment). If it still holds, it is a usable guide; if you cannot write it, examine that. Reread it in hard periods.
-- Keep several months of expenses in a separate account, and keep prospecting even when busy, because a pipeline takes months to fill (the number of months is a convention; it depends on your costs; see also the cushion in ch10).
+- Keep a cushion of several months of expenses in a separate account, and keep prospecting even when busy, because a pipeline takes months to fill (the number of months is a convention; it depends on your costs; see also the cushion in ch10).
 **Evidence**: general (common reflective advice; a self-check, not a measured method).
-**Trade-off**: A larger buffer delays the start; a thin one makes you accept poor clients.
-**Does not hold when**: Freelancing is a side activity next to a stable job; then the buffer and the reason carry less weight.
-Tax and social-security points depend on Italy/EU rules that were not checked here: verify the current text with the tax authority or an accountant.
+**Trade-off**: A larger cushion delays the start; a thin one makes you accept poor clients.
+**Does not hold when**: Freelancing is a side activity next to a stable job; then the cushion and the reason carry less weight.
 
 ## 2. Flat-rate tax regime versus real costs (dated snapshot)
 
@@ -31,7 +30,7 @@ Snapshot 2026-12-04, Italy/EU, orientation only: verify the current text.
 **Principle**: Flexibility is the promise of freelancing; isolation and always-on pressure are its risks, and a routine draws the boundaries. Work across distant time zones blurs the line between work and personal time, so boundaries must be explicit.
 **How it works**: Fixed times, a separate place and stated availability turn open-ended work into a business with opening hours.
 **Moves**:
-- Fix start and end times, keep a separate workspace, and book fixed time for administration and for finding clients.
+- Fix start and end times (see ch01), keep a separate workspace, and book fixed time for administration and for finding clients.
 - Put sales time in the calendar as if it were a client, and include unpaid time (admin, prospecting) in your rate.
 - Include breaks and regular contact with peers in the week.
 - With clients in other time zones, state availability windows and how quickly you answer outside them. Put uncomfortable calls into fixed blocks rather than letting them spread through the day.

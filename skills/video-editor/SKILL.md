@@ -206,7 +206,7 @@ Work top-down; don't polish low items while high ones are broken:
 | Safe areas, captions, audio rights, loudness, masters and exports, alpha, muted versions | [ch04](chapters/ch04-delivery-formats-safe-areas-captions-and-loudness.md) |
 | Correction versus grading, scopes, colour space, LUTs, looks, noise reduction | [ch05](chapters/ch05-correction-grading-scopes-and-looks.md) |
 | Motion-graphics craft, artwork preparation, animation principles, parallax | [ch06](chapters/ch06-motion-graphics-craft-and-asset-preparation.md) |
-| Edit passes, placing cover, backups, archives, template projects | [ch07](chapters/ch07-edit-workflow-assembly-and-project-hygiene.md) |
+| Edit passes, placing cover, backups, archives, template projects, fast-assembly versus precise editing mode (7.10) | [ch07](chapters/ch07-edit-workflow-assembly-and-project-hygiene.md) |
 | One-sentence idea, two-column script, budget, schedule and revision rounds, crew roles, equipment and location checks, shot list, call sheet | [ch08](chapters/ch08-pre-production-script-schedule-and-shoot-planning.md) |
 | Exposure and shutter angle, camera choice, three-point and mixed light, small sets, microphone distance, slate and recording ritual, coverage and cutaways | [ch09](chapters/ch09-on-set-practice-light-exposure-slate-and-small-setups.md) |
 | Seamless transitions: covers, match cut, whip pan, black-to-black, camera moves, selection, cutting on the peak, review passes | [ch10](chapters/ch10-seamless-transitions-planned-in-camera.md) |

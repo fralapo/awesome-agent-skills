@@ -68,7 +68,7 @@ Admin and pricing (as covered):
 Italy-specific (partita IVA) notes:
 - While studying, work with *prestazione occasionale* / *ritenuta d'acconto* (occasional-work receipts) to test freelancing without opening a VAT number; this phase lasted ~3 years. It can feel less professional when pitching companies.
 - Open the partita IVA when work becomes regular (here: the January after graduating).
-- Under the *regime forfettario* the start-up rate was 5% for the first 5 years, then 15%.
+- Under the *regime forfettario* the start-up rate was 5% for the first 5 years, then 15% (dated snapshot 2026-12-04, verify the current text).
 - In the forfettario, income counts on the **cash-in date** (*incasso*), not the invoice date: an invoice issued in December and paid in January falls into next year's income.
 - Invoices may need a *marca da bollo* (stamp duty) added manually; electronic invoicing is mandatory and usually done in the accountant's portal.
 - Taxes, contributions (INPS) and ATECO codes are confusing at first — this is what an accountant is for.

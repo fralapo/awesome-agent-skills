@@ -136,6 +136,7 @@ Diagnose before explaining: ask who the learner or decision-maker is, what they 
 - **pass-at-k vs pass-to-the-k, reliability, cost-aware comparison, model judges** → ch09 (9.15-9.16)
 - **Jagged capability, verifiability, circular benchmarks** → ch08 (8.18)
 - **Retrieval-grounded answer errors, sycophancy loop, AI-text detectors** → ch10 (10.13-10.15)
+- **Checking citations, naming sources for research agents, facts versus inference** → ch10 (10.16)
 - **Tokenizer, vocabulary trade-off, language token cost** → ch07 (7.15)
 - **Prompt practice (few-shot, format, delimiters)** → ch08 (8.19)
 - **Hallucination, reversal asymmetry, syntax over semantics** → ch10

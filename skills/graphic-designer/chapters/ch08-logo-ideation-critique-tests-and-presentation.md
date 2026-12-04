@@ -71,7 +71,7 @@ Set icon and wordmark heights from one shared circle system (a golden-ratio rela
 - Show it in context (card, signage, product, screen), not on an empty page; flat marks look different on a wall or a bottle.
 - Show the process and the reasoning; presenting a mark cold, without process, invites silence and endless revision.
 - Offer one or two deeply developed routes rather than many shallow ones (see `art-director` ch05).
-- Explain which tests it passed and which variants exist (full, compact, one colour, reversed).
+- Explain which tests it passed and which variants exist (full, compact, one colour, reversed; this list is an example, other delivery lists are in ch26 26.8b and `art-director` ch12).
 - Strong reactions to a mark mostly reflect taste; the brief and the business goal decide.
 
 ## Common Mistakes

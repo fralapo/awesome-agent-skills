@@ -45,11 +45,11 @@ Evidence labels: primary-source, platform-statement, vendor-benchmark, practitio
 - **Caveat**: cover-selection options in the app vary by version.
 
 ## 25.6 Test the Safe Area in the App
-- **Principle**: Platform interface elements (caption, account name, buttons) cover parts of the screen, so key text, faces and buttons belong where the interface does not hide them; the only reliable way to see that area is to look at it in the app. (platform-statement; the exact measurements are not given here)
+- **Principle**: The vertical-overlay rule is in 25.3 move 4 and the checklist (items 5 and 7); the only reliable way to see the covered area is to look at it in the app, which is the test below. (platform-statement; the exact measurements are not given here)
 - **Moves**:
   1. Export a test version and upload it as a draft or preview in the app.
   2. Check where the caption, the account name and the buttons land over the piece.
-  3. Keep subtitles in the centre-lower area but above the caption; leave a generous bottom margin, because most interface elements sit there.
+  3. Keep subtitles in the centre-lower area but above the caption (bottom margin: 25.3 move 4).
   4. Repeat on more than one phone.
 - **Caveat**: Third-party guides disagree on safe-area figures and the platform's official specifications change. Do not memorise a number; read the current specification and test in the app.
 

@@ -77,6 +77,15 @@ Money is valuable mainly for the choices, time and security it buys, and it is s
 - **Does not hold when**: the need is time-limited (a deadline that is real), or the person is in immediate need.
 - **Dated theory (Italy/EU, snapshot 2026-12-04)**: mechanisms only, not advice; verify the current text of any rule on pension, tax or credit before acting.
 
+## 15.11 Costing "enough" instead of searching for a magic figure
+- **Principle**: do not look for a universal income figure; cost your own. This is the practical side of 15.3 (adaptation) and 15.4 (the plateau is contested).
+- **How it works**: at a given time, happiness tends to rise with income; long-run national trends are weak or disputed, and people adapt to changes in circumstances, so a large gain can fade in felt satisfaction. Sources disagree: one account reports a flat long-run trend, a rebuttal reports a positive association over time; threshold figures quoted in popular accounts were not verified here and none is adopted.
+- **Moves**: list essential costs and desired costs separately; compute the net income needed to cover both; compare that with what actually makes you feel well (relationships, work, control over time, see 15.4). Expect that a large income gain may fade in satisfaction and plan the use of a raise before it arrives (15.3).
+- **Evidence**: general; contested (see above).
+- **Trade-off**: the list is a snapshot and costs change with family, health and place; review it on a fixed date.
+- **Does not hold when**: the person is below a basic-needs level; then more income clearly helps.
+- **Dated theory (Italy/EU, snapshot 2026-12-04)**: method only, not advice; verify current rules and figures for tax or benefits before acting.
+
 ## Stay in lane
 This chapter gives mechanisms and questions. It does not recommend specific products, investments, savings rates or tax treatment, and it does not replace advice from a qualified financial adviser or a public information service for individual circumstances. Figures and thresholds quoted in the wider literature are dated and are not reproduced here.
 

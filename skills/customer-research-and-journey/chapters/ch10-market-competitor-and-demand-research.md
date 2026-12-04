@@ -75,6 +75,16 @@ How to read a category (demand, supply, price, channels), compare competitors wi
 **Trade-off.** A weighted matrix looks precise while its scores are judgement.
 **Does not hold when.** Customers cannot compare the attributes.
 
+## 10.8 Mystery shopping an enquiry
+**Principle.** Mystery shopping observes a sales or service process from the customer's side and shows how a business, or a competitor, handles enquiries. It extends 10.5 from the purchase to the first contact.
+**Moves.**
+- Send a test enquiry and record the time to the first response, whether a person or an automation answered, the number of attempts, the tone and the clarity of the quote.
+- Use findings for training and incentives rather than punishment, and agree the scope with the client first.
+**Evidence.** general.
+**Risk.** Deceiving staff or competitors beyond normal buyer behaviour. Safe alternative: stay within what an ordinary buyer would do and agree the perimeter in advance. Licence requirements for this activity vary by jurisdiction and were not verified for Italy; verify the current text.
+**Trade-off.** A single test is one observation; repeat on different days.
+**Does not hold when.** The process is too small to produce a repeatable pattern.
+
 ## Checklist
 1. Can you write the "look for X, complain about Y, buy when Z" sentences?
 2. Direct, indirect and aspirational competitors named?

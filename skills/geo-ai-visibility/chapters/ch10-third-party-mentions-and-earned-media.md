@@ -91,6 +91,21 @@ Sources disagree: the Core Idea above treats independent sources as the main lev
 
 **Does not hold when.** The category has little discussion anywhere; then on-site clarity and the local basics carry more weight.
 
+## Discussion threads and links as a side effect
+
+**Principle.** Discussion threads that AI answers cite are often modest in votes and comments, and are usually stable question-and-answer threads, so popularity is not the main signal. Mentions and genuine participation may influence how a brand appears in answers, while the value of forum backlinks and referral traffic is uncertain: treat links as a side effect, not the goal.
+
+**Moves.**
+- When choosing a thread to answer, or to model content on, prefer a clear question, concrete answers and a title that matches a real search. Compare several results rather than relying on one example.
+- Give help that earns a mention even without a link. Count brand mentions and citations as presence, not as traffic.
+- Measure what can be measured (mentions, referral visits) and do not build strategy on unverified link value.
+
+**Evidence.** vendor-benchmark. The samples are AI citations in vendor datasets; they measure presence (citation share in samples of prompts), not traffic, return or search rankings. The ranking value of forum backlinks is unresolved, and one practitioner says forums should serve support and reputation rather than traffic.
+
+**Trade-off.** Choosing quiet, well-formed threads gives lasting answers but little visible engagement; high-traffic threads are noisy and move fast.
+
+**Does not hold when.** The category has no question-and-answer threads, or community rules forbid brand participation; then use the other tiers above.
+
 ## Handoffs
 
 - Positioning, storytelling and message: `brand-strategy-storytelling`, `marketing-mba`.

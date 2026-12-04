@@ -218,10 +218,6 @@ argument-hint: [task, topic, framework name, or chapter number]
 
 ## Topic Index
 
-- **Image fit (cover, contain) / informative vs decorative images / enlargement size / video with text / colour alpha vs opacity** → ch57
-- **Small design-system folder / first design prompt / revision feedback / personal site first decisions / page-builder requirements** → ch58
-- **Eye tracking (gaze is not attention)** → ch34
-
 - **Abandonment / drop-off rate** → ch13, ch38, ch41
 - **AI-generated UI / prompts / design-to-code / MCP** → ch40
 - **Attribution question ("where did you find us")** → ch38, ch41
@@ -229,11 +225,14 @@ argument-hint: [task, topic, framework name, or chapter number]
 - **Design QA / handoff / Dev Ready file structure** → ch40
 - **Dark patterns / habit ethics / streaks / notifications** → ch39
 - **Empty states / prescriptive errors** → ch37, ch38
+- **Eye tracking (gaze is not attention)** → ch34
+- **Image fit (cover, contain) / informative vs decorative images / enlargement size / video with text / colour alpha vs opacity** → ch57
 - **Impact-effort grid / five audit lenses / UX audit** → ch41
 - **Onboarding / permission prompts / aha moment** → ch38
 - **Premium feel / perceived quality / invisible consistency** → ch37
 - **Retention / habit loops / switching cost** → ch39
 - **Ship vs polish / closed beta / validation** → ch41
+- **Small design-system folder / first design prompt / revision feedback / personal site first decisions / page-builder requirements** → ch58
 - **Trust levers / friction at key moments** → ch37
 - **Accessibility (contrast, EAA, color alone)** → ch21, ch22, ch43
 - **Focus indicator / keyboard order / alt text / heading outline / relative units** → ch43

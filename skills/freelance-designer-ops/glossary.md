@@ -5,7 +5,8 @@
 **Block** — a 1–4 h calendar slot of one activity; typically 4 h, 3–4 h on one design project (Ch03)
 **Block + Goal** — pairing every block with a stated outcome in Google Tasks (Ch03)
 **Board view** — Notion kanban view grouped by a property such as Status; dragging a card changes it (Ch02)
-**Buffer** — gap of about 15 minutes left between events instead of scheduling back-to-back (Ch03)
+**Buffer** — gap of about 15 minutes left between events instead of scheduling back-to-back (Ch03); for months of expenses see Cushion
+**Cushion** — several months of expenses kept in a separate account before leaving a job or starting out (Ch10, Ch11)
 **Calendars as labels** — one calendar per life/work area, each with its own colour, so the week reads at a glance (Ch03)
 **Cash-in date (incasso)** — payment date of an invoice; under a cash-basis regime it decides the income year (Ch01, Ch02)
 **Client design project** — a deck, website or template made for a client; a deck takes about a month part-time (Ch01)
@@ -55,7 +56,7 @@
 **Projects database** — the hub of the workspace: active work and archive with status, timing, budget and hours (Ch02)
 **Quote phases** — content immersion, style research and revision rounds stated explicitly in a quote (Ch01)
 **Recurring event** — calendar event repeating on a fixed rhythm, e.g. content shooting every 2 weeks (Ch03)
-**Regime forfettario** — Italian flat-rate regime: 5% start-up rate for 5 years, then 15%, income on cash-in (Ch01)
+**Regime forfettario** — Italian flat-rate regime: 5% start-up rate for 5 years, then 15%, income on cash-in (Ch01; dated snapshot 2026-12-04, verify the current text)
 **Relation** — Notion property connecting two databases, optionally limited to one item (Ch02)
 **Repurposing** — publishing the same vertical content across several platforms to multiply reach (Ch04)
 **Revenue view** — table filtered to active or done projects with a Sum on Budget (Ch02)

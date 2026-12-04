@@ -167,7 +167,7 @@ Regulated topic (personal data in offline events, Italy/EU, snapshot 2026-12-04)
 
 **Principle.** Decide the checkout step numbers before tracking starts and never change them, because historical data is not recalculated when the numbering changes.
 
-**How it works.** A funnel report compares steps by their number, so a renumbered step mixes old and new meanings in one series. The decision includes optional steps and guest access: say in advance where each sits, and give each its fixed number. In the older ecommerce model the meaning of each step is set in the analytics settings; in the newer event model the step travels in the event name, so the same rule applies to names (4.8).
+**How it works.** A funnel report compares steps by their number, so a renumbered step mixes old and new meanings in one series. The decision includes optional steps and guest access: say in advance where each sits, and give each its fixed number. In the older ecommerce model the meaning of each step is set in the analytics settings; in the newer event model the step is identified by the event and its parameters sent from the code, while 4.8 notes that some checkout-step names are set in the analytics property; either way the same rule applies to names and numbers, so settings and code must agree. Payment and shipping method choices are options of a step, not extra steps (4.8), so they never change the numbering.
 
 **Moves.**
 - Write the numbered list, including optional steps and guest checkout, before the first tag is built.

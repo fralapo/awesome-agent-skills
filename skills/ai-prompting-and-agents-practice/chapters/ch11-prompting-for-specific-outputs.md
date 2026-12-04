@@ -72,6 +72,15 @@ Chapter 2 covers the general craft of a prompt. This chapter applies it to the o
 - **Trade-off**: Anonymising takes time; the gain is a smaller leak surface.
 - **Does not hold when**: The tool and agreement explicitly cover the data; confirm that in writing rather than assuming it.
 
+## 11.9 One question, one hypothesis, a link per point
+- **Principle**: Competitor research with a model works best as a narrow question with a hypothesis to test, where every point carries a link you can open.
+- **How it works**: A broad request ("analyse my competitors") returns a generic list. A single question (what does each competitor emphasise on its home page?) with a stated hypothesis gives something to confirm or reject. Section 11.2 covers the fixed table and 11.7 the claim-source log; this adds the narrowness and the link rule.
+- **Moves**: Ask one concrete question per run. Require a link or source for every point and open the links yourself before drawing a conclusion. Treat what comes back as input to your own judgement.
+- **Evidence**: practitioner (one account; a method to try, not a proven rule).
+- **Risk**: Scraping competitor sites can get accounts blocked. Safe alternative: official interfaces where they exist, or text you paste yourself (11.2).
+- **Trade-off**: Several narrow runs against one broad one that is cheaper and vaguer.
+- **Does not hold when**: Exploratory brainstorming that will not be relied on.
+
 ## Practical checklist
 1. Skeleton filled: role, context, task, data blocks, constraints, format, examples.
 2. Real material supplied; sources attached for any figure.

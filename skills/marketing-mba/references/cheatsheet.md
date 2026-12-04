@@ -139,4 +139,6 @@ Backward from the date; one action per post; waitlist with a concrete benefit; t
 | Competitor content | note free resource -> next action; engagement is attention, not return (Ch25) |
 | Post-promotion dip | compare with same period last year and a no-promotion product before calling it pulled-forward sales (Ch25) |
 | Local business | ideal customer from best customers; verify AI-proposed demographics against sources and by counting (Ch25) |
+| Experiential marketing | plan the experience and its shareable output together; one metric chosen before the event, compared with an unexposed group (Ch25) |
+| First-party data | give a reason to share, record each contact's source, list third-party signals the plan depends on and their replacement (Ch25; see Ch11.5) |
 | Line extension | start from customers of the nearest product; broad enough to read as a collection; keep parent values (Ch25) |

@@ -60,6 +60,8 @@ Stable part first, per-request part last | long documents above the question, on
 ## Specific outputs
 Skeleton: role, context, task, data blocks, constraints, format, examples | real material, sources attached for figures | ask for 3-5 options with risks, person decides | ask for weaknesses and a ranking | numbers computed in the sheet, three recalculated, sample of about twenty checked | open every citation, keep a claim-source-date log | fabricated rows instead of client data.
 
+Goal and metric written before the first draft (ch02, 2.10) | two or three known-answer cases re-run on every prompt or model change | one narrow competitor question with a link per point, links opened by you, official interfaces rather than scraping (ch11, 11.9).
+
 ## Tools and schemas
 Narrow tool, typed parameters, when and when not | schema with "unknown" and source fields | model classifies, code routes, "other" exit to a person | filters, pagination and sums in code | prompts logged, modules replaceable, state in a store.
 
