@@ -32,6 +32,13 @@ Cost behaviour, the break-even calculation and the difference between profit and
 - **Trade-off**: Detail against upkeep.
 - **Does not hold when**: The business has steady monthly receipts and no stock.
 
+## 6.5 Weekly cash view and fixed-cost use
+- **Principle**: Short horizons use the direct method: dated receipts and payments by week. A fixed workplace cost is judged against the days actually used before choosing a pay-for-use option.
+- **Moves**: Write two columns for the next eight weeks, receipts and payments, with real payment dates; a negative week is the problem. A rolling 13-week forecast with an alarm level and pre-agreed actions (delay costs, accelerate collections, credit line) prevents surprises; details in chapter 10. Divide the fixed monthly cost by days used and compare with a per-day alternative at your real usage; flexibility trades saved fixed cost against shared infrastructure.
+- **Evidence**: general; apply to your own quotes.
+- **Trade-off**: Weekly upkeep.
+- **Does not hold when**: Stable receipts and no stock.
+
 ## Practical checklist
 1. Classify costs; note step thresholds.
 2. Break-even each month, per line if margins differ.

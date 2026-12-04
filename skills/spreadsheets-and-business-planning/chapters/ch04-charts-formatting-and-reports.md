@@ -56,6 +56,15 @@ How to turn a verified table into a report a reader can use in half a minute and
 - **Trade-off**: Protection blocks accidental edits and also useful ones.
 - **Does not hold when**: The file is a working draft for one person.
 
+## 4.8 Data bars, custom rules and number formats
+- **Principle**: Data bars, colour scales and icon sets show relative size at a glance; a custom rule is a formula returning TRUE or FALSE for the top-left cell of the range, and a custom number format changes display only.
+- **How it works**: Scale rules need the minimum below the maximum and skip error cells. A rule that anchors the column and leaves the row relative highlights a whole row from one cell; combine conditions with AND and OR; alternating shading tests the row number modulo 2. Order matters, and some rules do not apply to pivot value areas. Number formats have sections (positive, negative, zero, text); a comma after a digit placeholder displays thousands while the value stays unchanged.
+- **Moves**: One colour family per table; icon thresholds as percentages of the range; test the rule on known values. Keep the real value and label the unit.
+- **Evidence**: platform-statement; verify in your application.
+- **Trade-off**: Display shortcuts against clarity when copied.
+- **Does not hold when**: Pure print layout.
+- **Risk**: A display such as "1.5 M" hides the real value when copied elsewhere. Safe alternative: keep the value and label the unit.
+
 ## Practical checklist
 1. Reconcile the summary to the raw rows.
 2. State the conclusion in the chart title; label units and period.

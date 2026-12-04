@@ -70,6 +70,14 @@ How to build a budget workbook, keep it honest through seasonality and scenarios
 - **Trade-off**: A rhythm that is too frequent becomes ritual.
 - **Does not hold when**: Actuals arrive too late to review before the close.
 
+## 5.10 Rolling forecast and plan hygiene
+- **Principle**: A rolling forecast keeps the same number of periods ahead, and each assumption has an owner.
+- **Moves**: Drive the timeline from one start-date cell; use actuals where they exist and forecast otherwise (details and the eight design questions in chapter 10). Keep every assumption in an input cell, written, testable and owned. Mark estimates in a different colour and change one parameter at a time to find leverage. A launch budget starts from target customers times acquisition cost per channel, with a stop threshold and an experiment reserve.
+- **Evidence**: practitioner; general.
+- **Trade-off**: Needs timely actuals.
+- **Does not hold when**: Actuals arrive late.
+- **Note**: Sources disagree on where inputs live: some accept inputs beside calculations in small models, others want a separate assumptions sheet from the start (see chapter 10).
+
 ## Practical checklist
 1. Revenue from drivers, net of discounts and returns.
 2. Seasonal index instead of one twelfth.

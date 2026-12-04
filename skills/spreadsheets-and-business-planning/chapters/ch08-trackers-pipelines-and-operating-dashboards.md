@@ -45,6 +45,20 @@ Small working sheets that run a business week to week: performance trackers, a w
 - **Trade-off**: More metrics dilute attention.
 - **Does not hold when**: Inputs arrive too late or too unevenly to compare month to month.
 
+## 8.7 Funnel back-calculation and CRM table hygiene
+- **Principle**: Work back from the revenue target: divide it by average contract value to get deals, then through each stage's closing rate to meetings and proposals.
+- **Moves**: Few meetings: work on acquisition; proposals not closing: work on negotiation. Update stage probabilities monthly, check stage consistency and dates (errors distort the total), and treat early probabilities as hypotheses. Optimism inflates forecasts and a complex model on few data gives false precision. Make the client list a real table so sorting does not break rows, add a filterable next-due column, keep a weekly export as backup, and connect it to a dashboard of funnel, cost and conversions; move to a proper CRM when leads arrive by the dozens a day or several people edit. Connector limits are tool-specific.
+- **Evidence**: general; practitioner.
+- **Trade-off**: Simple arithmetic needs real rates.
+- **Does not hold when**: Few deals.
+
+## 8.8 Editorial calendar fields
+- **Principle**: A calendar built backwards from publication dates turns the plan into dates, formats and owners, and each row traces back to the question it answers.
+- **Moves**: Fields: date and time, channel, status, owner, format, caption, visual, alt text, call to action with tracked link, reviewer, pillar; for articles keyword and title and description, mapping each keyword to one page. Set client review a few days before publication and leave free slots for reactive content. A shared sheet is enough if people can scan it; vendor-written guides have a commercial interest.
+- **Evidence**: practitioner; general.
+- **Trade-off**: Many columns slow entry.
+- **Does not hold when**: Approvals need a workflow tool.
+
 ## Practical checklist
 1. Total row on real revenue beside platform figures.
 2. Definitions written before the dashboard.

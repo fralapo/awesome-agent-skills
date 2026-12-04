@@ -52,6 +52,30 @@ A formula that returns a plausible number is not a correct formula. This chapter
 - **Does not hold when**: The file never leaves one known, current installation.
 - **Risk**: Relying on a newer lookup for a client on an old version, who then sees an error. Safe alternative: an older lookup pattern that every version supports.
 
+## 2.7 Flat conditions and ordered thresholds
+- **Principle**: With three or more cases a flat multi-condition structure is more readable than nested conditionals. In ordered thresholds the first true test wins, so thresholds run from highest to lowest.
+- **How it works**: Without a default, the result is an error when no condition matches. When one value is compared with a list of values, a value-matching structure is clearer. The allowed number of conditions depends on the version.
+- **Moves**: Build step by step: simplest test first, check each result, add conditions one at a time. End with an always-true test as the default. If thresholds change often, keep them in a table.
+- **Evidence**: platform-statement.
+- **Trade-off**: A threshold table adds a lookup.
+- **Does not hold when**: Two cases only.
+
+## 2.8 Error wrappers hide problems
+- **Principle**: A fallback value hides errors. Use it only where a missing result is expected.
+- **How it works**: A catch-all wrapper can also hide a broken reference, name or formula.
+- **Moves**: Handle the expected case specifically (a value not found in a lookup, with a visible marker, counted) and let other errors show. Test the formula without the wrapper first.
+- **Evidence**: platform-statement.
+- **Trade-off**: Visible errors look untidy until fixed.
+- **Does not hold when**: A presentation sheet must show a clean cell for a known empty case.
+- **Risk**: Wrapping every formula to show 0 or a dash keeps broken references invisible. Safe alternative: handle only the expected case.
+
+## 2.9 Reading an inherited workbook
+- **Principle**: A formula that looks wrong may encode a historical reason; read it fully before changing it.
+- **Moves**: Show formulas next to results, document key formulas with a formula-text function (it errors on protected sheets and when an external workbook is closed), read nested formulas from the innermost function outward, and name parts of a complex formula. In a large workbook use predictable sheet names, an index sheet with links and defined names for key ranges; references to closed external workbooks fail and some online versions do not support them. Declare the minimum required version on a note sheet, and for mixed versions prefer older constructions and run the compatibility check. See chapter 9 for advanced lookups.
+- **Evidence**: platform-statement; general for the index sheet.
+- **Trade-off**: Documentation time.
+- **Does not hold when**: You wrote the file yesterday and nobody else opens it.
+
 ## Practical checklist
 1. Anchor shared rates; test a copy in two cells.
 2. Align criteria and sum ranges; reconcile with a manual sum.

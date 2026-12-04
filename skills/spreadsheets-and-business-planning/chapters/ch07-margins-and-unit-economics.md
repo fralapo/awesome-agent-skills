@@ -46,6 +46,13 @@ Definitions that a model must state and keep consistent: margins, recurring reve
 - **Trade-off**: Needs reliable time tracking.
 - **Does not hold when**: Pricing is fixed-fee with no time record.
 
+## 7.7 Break-even cost per order
+- **Principle**: Lifetime value on net profit is the ceiling of what a customer can cost to acquire or keep; break-even cost per order equals the first order's margin plus a share of the expected margin from later orders.
+- **Moves**: Example (invented): a customer costs 50 to acquire and is worth 60 over time, so acquiring similar customers pays. Base the estimate on repeat-purchase data.
+- **Evidence**: general.
+- **Trade-off**: Depends on repeat data.
+- **Does not hold when**: Few repeat orders are observed.
+
 ## Practical checklist
 1. Write the definition of each metric in the sheet.
 2. Recurring revenue from contracts only.

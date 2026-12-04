@@ -66,6 +66,13 @@ When to calculate in the sheet, when in code, and what a language model should a
 - **Does not hold when**: Local rules or internal policy prescribe a different control.
 - **Verify the current text**: accounting and tax rules (Italy/EU, snapshot 2026-12-04).
 
+## 3.9 Judging a tool by hours saved
+- **Principle**: Judge an AI subscription by the hours it saves per month against its cost, using a real task.
+- **Moves**: Note the monthly fee, whether an annual plan needs upfront payment, usage limits and the per-use cost if you automate through an interface; compare with hours saved on a real task during a trial. Prices change often: check the official pages and apply the arithmetic of 3.7. The tool matters less than consistency: a notebook, a sheet or an app works if it is kept up to date, so change tool if you stop updating it.
+- **Evidence**: general; practitioner for the consistency point.
+- **Trade-off**: A trial costs time.
+- **Does not hold when**: The work is rare.
+
 ## Practical checklist
 1. Ask the model for a method, not a result; recompute.
 2. Original file untouched; output to a new file.

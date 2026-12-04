@@ -1,12 +1,12 @@
 ---
 name: spreadsheets-and-business-planning
-description: "Evergreen practice of working with spreadsheets and planning a small business in them: clean data tables, dates and blanks, formula and lookup pitfalls, calculating in a sheet versus code or AI, files written by scripts, charts, formatting, print and report layout; budgets, forecasts, seasonality, scenarios and variance; cost behaviour, break-even and cash; margins, churn, lifetime value and acquisition cost; weighted pipelines, channel trackers, content sheets and monthly dashboards. Use when the user builds, audits or hands over a workbook, plans a budget or forecast, models unit economics, or asks which numbers a small business or agency should track. Definitions vary, so state yours. Management arithmetic, not accounting, tax or financial advice; accounting and tax rules are handed off."
+description: "Evergreen practice of working with spreadsheets and planning a small business in them: clean data tables, dates and blanks, formula and lookup pitfalls, calculating in a sheet versus code or AI, files written by scripts, charts, formatting, print and report layout; budgets, forecasts, seasonality, scenarios and variance; cost behaviour, break-even and cash; margins, churn, lifetime value and acquisition cost; weighted pipelines, channel trackers, content sheets and monthly dashboards; importing and cleaning data, pivots, advanced lookups; business plans and liquidity ratios. Use when the user builds, audits or hands over a workbook, plans a budget, forecast or business plan, models unit economics, or asks which numbers a small business or agency should track. Definitions vary, so state yours. Management arithmetic, not accounting, tax or financial advice; accounting and tax rules are handed off."
 allowed-tools: Read
 argument-hint: [workbook problem, budget or forecast question, metric, or chapter number]
 ---
 
 # Spreadsheets and Business Planning
-**Chapters**: 8 written | **Corpus**: practitioner and platform notes on spreadsheet craft, budgeting and small-business metrics | **Snapshot**: 2026-12-04
+**Chapters**: 10 written | **Corpus**: practitioner and platform notes on spreadsheet craft, budgeting and small-business metrics | **Snapshot**: 2026-12-04
 
 ## Role and Boundaries
 
@@ -42,6 +42,8 @@ Diagnose first: what is the file for, who edits it next, what version does the r
 | Break-even, cost types, cash and liquidity | [ch06](chapters/ch06-costs-break-even-and-cash.md) | ch05 |
 | Margins, churn, LTV, CAC, payback | [ch07](chapters/ch07-margins-and-unit-economics.md) | ch06 |
 | Channel tracker, pipeline, lead or content sheet, dashboard | [ch08](chapters/ch08-trackers-pipelines-and-operating-dashboards.md) | ch07 |
+| Importing files, cleaning, merging, pivots, shared filters, advanced lookups, dynamic arrays | [ch09](chapters/ch09-import-transform-data-model-and-pivots.md) | ch01, ch02 |
+| Business plan, multi-year projection, rolling forecast, cash forecast, current and quick ratio | [ch10](chapters/ch10-business-plans-projections-and-liquidity.md) | ch05, ch06 |
 | Quick rules and checks | [cheatsheet](cheatsheet.md) | glossary |
 
 ## Core Principles
@@ -69,8 +71,10 @@ Diagnose first: what is the file for, who edits it next, what version does the r
 | 06 | [Costs, Break-even and Cash](chapters/ch06-costs-break-even-and-cash.md) | Cost behaviour, break-even, profit versus cash, trapped cash |
 | 07 | [Margins and Unit Economics](chapters/ch07-margins-and-unit-economics.md) | Gross and contribution margin, recurring revenue, churn, LTV, CAC, payback, delivery margin |
 | 08 | [Trackers, Pipelines and Operating Dashboards](chapters/ch08-trackers-pipelines-and-operating-dashboards.md) | Channel tracker, dashboard choice, weighted pipeline, lead and content sheets, monthly dashboard |
+| 09 | [Importing, Transforming, Relating Data, Pivots and Advanced Lookups](chapters/ch09-import-transform-data-model-and-pivots.md) | Source tables, delimited imports and locale, recorded steps, append and merge checks, dirty text, data model and star layout, pivots and shared filters, advanced lookups, dynamic arrays, test data |
+| 10 | [Business Plans, Multi-year Projections and Liquidity](chapters/ch10-business-plans-projections-and-liquidity.md) | Plan questions, horizon, start-up costs, driver revenue and range, break-even, staff steps, workbook design, rolling forecast, business case and earned value, cash forecast, current and quick ratio |
 
-Chapters 09 (importing, transforming and relating data, pivots and shared filters, advanced lookups and dynamic arrays) and 10 (business plans and multi-year projections, liquidity ratios) are the planned continuation of this map.
+Sections added to earlier chapters: 1.8 (text to numbers and dates), 2.7 to 2.9 (flat conditions, error wrappers, inherited workbooks), 3.9 (tool by hours saved), 4.8 (conditional rules and number formats), 5.10 (rolling forecast), 6.5 (weekly cash view), 7.7 (break-even cost per order), 8.7 and 8.8 (funnel back-calculation, editorial calendar).
 
 ## Topic Index
 
@@ -78,6 +82,7 @@ Chapters 09 (importing, transforming and relating data, pivots and shared filter
 - **Pie, stacked, line, rebasing**: ch04 (4.2, 4.3). **Protection and print**: ch04 (4.7).
 - **Seasonal index**: ch05 (5.5). **Variance**: ch05 (5.8). **Break-even**: ch06 (6.2). **Cash**: ch06 (6.3).
 - **LTV, CAC, churn**: ch07 (7.2, 7.3). **Pipeline**: ch08 (8.3).
+- **Import, locale, merge, pivots, filters**: ch09 (9.2 to 9.8). **Index-match, modern lookup, dynamic arrays**: ch09 (9.10, 9.12). **Business plan, start-up costs, rolling forecast**: ch10 (10.1 to 10.9). **Cash forecast, current and quick ratio**: ch10 (10.12, 10.13), ch06 (6.5).
 
 ## Related Skills
 

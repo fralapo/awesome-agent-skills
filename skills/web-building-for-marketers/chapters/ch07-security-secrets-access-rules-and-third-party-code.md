@@ -127,6 +127,14 @@ Small sites and tools are rarely attacked cleverly; they leak through keys in th
 - **Trade-off**: The stored text differs slightly from the input; keep the original where it matters.
 - **Does not hold when**: The cell is intentionally a formula written by you, not by a visitor.
 
+## 7.15 Three goals of data security
+
+- **Principle**: Data security protects information and systems from unauthorised access, use, disclosure, disruption, modification or destruction. Standards bodies describe three goals: confidentiality (access limited to authorised parties), integrity (protection from improper change, including authenticity) and availability (timely access for those entitled).
+- **Moves**: Treat security as a requirement of every data choice: before storing or collecting something, write down who may access it, with which controls, and what happens if it leaks, changes or disappears.
+- **Evidence**: primary-source (definitions from a standards-body glossary; no specific control set is endorsed here).
+- **Trade-off**: Raising one goal can cost another: tighter access (confidentiality) can slow the people who need the data (availability).
+- **Does not hold when**: The data is public by design; the questions about integrity and availability still apply.
+
 ## Practical checklist
 1. No secret in code, prompts, shared files or the repository; private key server-only.
 2. Rules on every exposed table; two-account and logged-out test passed.

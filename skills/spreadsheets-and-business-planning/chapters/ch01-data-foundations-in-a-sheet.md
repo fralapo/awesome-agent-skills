@@ -61,6 +61,14 @@ Most wrong totals are decided before the first formula: a date that is really te
 - **Does not hold when**: The table is a quick private scratch calculation.
 - **Verify the current text**: obligations about sources and reuse of company information depend on the provider's terms and on the applicable rules (Italy/EU, snapshot 2026-12-04).
 
+## 1.8 Converting text to numbers and building dates
+- **Principle**: A number stored as text is not summed or sorted correctly, and a date stored as text cannot be sorted or used in date arithmetic. Convert, then check the result.
+- **How it works**: Convert numbers with a value function or by adding zero; convert text dates with a date-conversion function and then apply a date format. If the cell already holds a real date, the conversion returns an error. Build dates from year, month and day with four-digit years; out-of-range values roll over into the next month or year, and a month-add function shifts by months. Conversion depends on language and regional settings, and the day/month order must match the source (see chapter 9 for imports).
+- **Moves**: Convert in a new column, compare sums before and after, then replace. Test a few known rows.
+- **Evidence**: platform-statement.
+- **Trade-off**: An extra column during the cleaning step.
+- **Does not hold when**: The data are typed correctly at import.
+
 ## Practical checklist
 1. One header row, one record per row, no totals inside the data.
 2. Currency, period, unit and year stated.

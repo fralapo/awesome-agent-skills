@@ -54,6 +54,32 @@ Revenue from drivers (sessions x conversion x order value, net of discounts and 
 ## Reference Thresholds (one source, subscription software, orientation only)
 LTV-to-CAC above 3 with gross margin at least 80 percent; payback under 12 months, up to about 20 for enterprise land-and-expand. Not targets.
 
+## Import, Clean, Summarise (ch09)
+| Situation | Rule |
+|---|---|
+| Delimited file | Import with explicit delimiter, encoding, locale, column types; never just double-click |
+| Monthly exports, same columns | Recorded steps, refresh each month; append stacks, merge adds columns |
+| After a merge | Row count and amount total unchanged; left join keeps main rows |
+| Text keys will not match | Non-breaking space and non-printing characters; compare distinct counts |
+| Remove duplicates | Decide the key, work on a copy, compare counts |
+| Pivot | Table source; refresh before reading; shared filters need the same source |
+| Lookup left of key | Position lookup plus index, or modern lookup; exact match; visible not-found marker |
+| Newer functions | List them; check the receiver's version; older equivalent for mixed versions |
+| Generated or linked data | Paste as values and record the date before delivery |
+
+## Business Plan and Liquidity (ch10; dated theory, verify the current text)
+| Item | Rule |
+|---|---|
+| Plan | Core questions first, numbers second, summary last |
+| Horizon | About five years, first year monthly or quarterly |
+| Costs | One-time versus recurring; quarterly and annual bills to monthly; contingency; acquisition cost included |
+| Range | Prudent and optimistic from the same formulas; trend as sanity check |
+| Cash | Dated receipts and payments; eight weeks direct; rolling 13 weeks with alarm level and actions |
+| Current ratio | Current assets / current liabilities |
+| Quick ratio | Same without stock and prepaid items |
+| Earned value | CV = EV - AC; CPI = EV / AC; SPI = EV / PV; EAC = BAC / CPI if trend continues |
+Ratios below or above 1 are not verdicts: read them with cash timing and sector.
+
 ## Hand-over Checklist
 1. Opens on a summary: title, three key numbers, ordered table.
 2. Few styles, at most three colours, legend visible.
