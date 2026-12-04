@@ -2,6 +2,11 @@
 
 Versions follow the plugin version in `.claude-plugin/plugin.json`.
 
+## 1.41.0 (2026-12-04)
+
+- 25 new chapters and about 100 new sections added to 30 existing skills, theory only and source-free, with SKILL.md maps, cheatsheets and glossaries updated: `ai-assisted-content-and-automation`, `art-director`, `brand-strategy-storytelling`, `business-law-basics-italy`, `client-acquisition-and-service-offers`, `coding-with-agents`, `conversion-and-paid-growth`, `copywriting-and-email-marketing`, `creative-director`, `crypto-and-digital-assets`, `digital-analytics-and-tracking`, `ecommerce-operations`, `economics-finance`, `freelance-designer-ops`, `graphic-designer`, `influencer-pr-and-events`, `lead-generation-and-crm`, `local-seo-and-service-sites`, `marketing-mba`, `paid-media-management`, `personal-finance-italy`, `presentation-design`, `pricing-and-sales-negotiation`, `product-management-practice`, `seo-practice`, `small-agency-operations`, `ux-ui-expert`, `video-editor`, `workshop-facilitation`, `youtube-channel-growth`.
+- Duplicate and contradiction pass on `conversion-and-paid-growth`, `social-algorithm` and `public-speaking-persuasion`: repeated passages turned into pointers, contradictions reconciled or marked "Sources disagree:", pattern lists and glossaries completed.
+
 ## 1.40.0 (2026-12-04)
 
 - 16 new skills, theory only and source-free: `ai-prompting-and-agents-practice`, `business-law-basics-italy` (dated Italy/EU snapshot), `career-and-job-search`, `copywriting-and-email-marketing`, `customer-research-and-journey`, `digital-analytics-and-tracking`, `ecommerce-operations`, `influencer-pr-and-events`, `lead-generation-and-crm`, `management-and-leadership`, `paid-media-management`, `photography-and-image-editing`, `product-management-practice`, `spreadsheets-and-business-planning`, `startup-and-business-models`, `web-building-for-marketers`.
