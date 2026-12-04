@@ -120,3 +120,11 @@ Select element → path (freehand/arc/circle) or emphasis (spin, teeter) → eas
 - **Agency menu deck:** chapter tabs that open to full slide (morph 1 s → 0.7 s) to host content and close automatically ("after") to move to the next tab.
 - **Pitch deck for a tech startup:** slow path loops (5–10 s, auto-reverse) on background glows only on big-statement slides.
 - **Event-style three-point list:** three rounded rectangles entering in sequence with 0.5 s morph, built from the final slide backwards.
+
+## Test Question and Live-Event Risk (addition)
+Evidence: practitioner.
+- **Principle**: Use an animation only when it explains something, such as revealing the steps of a process in order or highlighting one element.
+- **Moves**: before adding an effect ask what information it carries; if the answer is "it looks nice", remove it. Use the same effect for the same purpose, keep durations short, and avoid sound.
+- **Trade-off**: fewer showy moments; practitioners generally prefer simple fades to moving shapes, and specific durations are individual opinions.
+- **Risk**: surprise visual effects can distract in a professional meeting, and keyboard shortcuts that trigger them can fire by accident when switching windows or handing over control. Safe alternative: rehearse on the same computer you will use and brief whoever shares the controls; shortcut behaviour changes between versions, so check it before the event.
+- **Risk**: long or decorative transitions break the rhythm of the talk. Safe alternative: a simple fade or no transition, kept to a fraction of a second.

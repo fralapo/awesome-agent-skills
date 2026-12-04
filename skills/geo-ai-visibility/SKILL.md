@@ -1,6 +1,6 @@
 ---
 name: geo-ai-visibility
-description: "GEO (Generative Engine Optimization) / AI-visibility knowledge base: how to get content cited by ChatGPT Search, Perplexity, Google AI Overviews/AI Mode, Copilot and Gemini. Covers the founding GEO research and technique impact data, how answer engines retrieve, rank and cite (RAG), optimization techniques (quotations, statistics, structured data, entity content, llms.txt), AI-visibility tools (Profound, Peec AI, Otterly, AthenaHQ), GEO vs. SEO, and audit checklists. Use when planning content for AI answer engines, auditing a page for AI citability, explaining GEO/AEO/LLMO, choosing a tracking tool, or diagnosing why an AI recommends a competitor over a local business or agency (entity disambiguation, 'service + city' coverage, LocalBusiness schema with sameAs, NAP consistency, third-party corroboration). Also: query fan-out, third-party mentions, measuring AI visibility, conversion of AI traffic, risks to avoid."
+description: "GEO (Generative Engine Optimization) / AI-visibility knowledge base: how to get content cited by ChatGPT Search, Perplexity, Google AI Overviews/AI Mode, Copilot and Gemini. Covers the founding GEO research and technique impact data, how answer engines retrieve, rank and cite (RAG), optimization techniques (quotations, statistics, structured data, entity content, llms.txt), AI-visibility tools (Profound, Peec AI, Otterly, AthenaHQ), GEO vs. SEO, and audit checklists. Use when planning content for AI answer engines, auditing a page for AI citability, explaining GEO/AEO/LLMO, choosing a tracking tool, or diagnosing why an AI recommends a competitor over a local business or agency (entity disambiguation, 'service + city' coverage, LocalBusiness schema with sameAs, NAP consistency, third-party corroboration). Also: query fan-out, third-party mentions, measuring AI visibility, conversion of AI traffic, risks, platform guidance. Not SEO how-to."
 allowed-tools:
   - Read
   - Grep
@@ -42,6 +42,7 @@ relevant chapter file before answering.
 | 12 | [From AI visibility to conversion](chapters/ch12-from-ai-visibility-to-conversion.md) | Compressed journeys, landing pages for recommended visitors, agent-readable actions, paid as a stable base |
 | 13 | [Risks and safe workflows](chapters/ch13-risks-and-safe-workflows.md) | Practices to avoid with safe alternatives, misleading efficacy claims, rules for AI-assisted SEO work, credentials and client data |
 | 14 | [Site architecture, indexing and local surfaces](chapters/ch14-site-architecture-indexing-and-local-surfaces.md) | Service and place page planning, indexing diagnosis, crawler access, local profile and citations |
+| 15 | [Platform guidance, eligibility and honest expectations](chapters/ch15-platform-guidance-eligibility-and-honest-expectations.md) | What platforms state about AI features, crawlers by function, trust signals, product data, employer-brand questions, what may be promised |
 
 See also [cheatsheet.md](cheatsheet.md) (audit checklist), [glossary.md](glossary.md) (terminology), [patterns.md](patterns.md) (audit procedure).
 
@@ -75,6 +76,8 @@ See also [cheatsheet.md](cheatsheet.md) (audit checklist), [glossary.md](glossar
 
 **Conversion and risk**: AI-referred visits are reported to be fewer and better qualified, so the landing page must continue the recommendation (what, why trust, next step), and paid and owned channels stay as the stable base ([chapter 12](chapters/ch12-from-ai-visibility-to-conversion.md)). Bought links and reviews, hidden text, mass generic content and doorway pages are risks, each with a safe alternative; AI-assisted workflows need real data, human approval of external actions, secret hygiene and client separation ([chapter 13](chapters/ch13-risks-and-safe-workflows.md)). Page architecture, indexing diagnosis and local profiles are in [chapter 14](chapters/ch14-site-architecture-indexing-and-local-surfaces.md).
 
+**Platform statements first (chapter 15)**: search platforms state that AI answer features run on the search index and need no special files or AI-specific markup, and that appearing is not guaranteed. Treat llms.txt, schema and length as cheap, unproven add-ons; where platform text and practitioner material disagree, both are kept and marked "Sources disagree". Decide crawlers by function (search, training, user fetch), never with one "block all AI bots" rule, and never promise a client that an assistant will recommend them ([chapter 15](chapters/ch15-platform-guidance-eligibility-and-honest-expectations.md)). Audit method additions (run shares over many runs, citation vs recommendation, competitor gap scoring) are in [chapter 11](chapters/ch11-measuring-ai-visibility.md).
+
 **Evidence labels used in chapters 9-14**: consensus (repeated across practitioner notes), position (one coherent school), contested (practitioners or measurements disagree), unverified (plausible, no solid evidence). Figures quoted from practitioners are orders of magnitude to verify, not facts.
 
 ---
@@ -95,5 +98,6 @@ This skill covers GEO/AI-visibility strategy and research: how generative answer
 | Which practices are risky and what to do instead | `software-engineering-practice`, `coding-with-agents` for secrets, access and automation hygiene |
 | What to expect from AI-referred visitors and how a landing page should continue a recommendation | `ux-ui-expert` for layout and interaction; `pricing-and-sales-negotiation` for what happens after the lead |
 | Which claims are consensus, contested or unverified | `scientific-thinking` for testing a claim on your own data |
+| What platforms state about AI features, crawler choices by function | `seo-practice` for ordinary search work; `local-seo-and-service-sites` for local profiles; `digital-analytics-and-tracking` for channel groups and attribution setup |
 
 Chapters 9-14 give no legal, tax, medical or financial advice and treat practitioner figures as orders of magnitude to verify. Corpus: practitioner notes.

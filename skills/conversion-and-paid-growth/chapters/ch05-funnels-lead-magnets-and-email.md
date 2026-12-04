@@ -49,6 +49,11 @@ A funnel is a sequence of **small, low-risk, attractive steps** that fits the vi
 ## 5.8 Measure each stage
 - Track **per stage**: entry, conversion to the next stage, time spent, drop-outs, by source. Use parameters on links to know which channel produced a lead. Judge email by clicks and results, not opens alone. Watch churn separately from new sales.
 
+## 5.9 Product-finder quiz and opt-in page
+- A product-finder quiz works when it starts from a purchase decision customers find hard, asks three to five closed questions, shows at most two or three products with the reason for each, and asks for an email only with explicit consent; use the answers to segment follow-up. Details in [ch15](ch15-shop-pages-checkout-and-offer-audit.md) 15.10; the opt-in page structure and the thank-you page are in [ch14](ch14-single-action-landing-pages.md) 14.8 and 14.9.
+- **Evidence**: general.
+- **Regulated topic** (consent, Italy/EU, snapshot 2026-12-04): verify the current text.
+
 ## Common Mistakes
 - Identical broadcasts to the whole list.
 - Several calls to action in one email.

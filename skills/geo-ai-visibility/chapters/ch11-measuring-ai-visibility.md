@@ -84,9 +84,41 @@ A report that merges these hides the diagnosis. A dip in a composite score tells
 - Do not buy tracking before the content and third-party basics exist; measuring an invisible brand produces zeros.
 - Do not feed client data or customer conversations into external tools without consent and a privacy check.
 
+## Audit method: additions
+
+**Principle.** A visibility audit tests a fixed set of real prompts across several AI answer tools and records whether the site is cited, mentioned or absent. Because answers vary between runs, one result or screenshot is noise; compare shares over many runs.
+
+**Moves.**
+- Write 20-30 prompts from real buyers, grouped by type: problem, comparison, "best X for Y", brand. Run each on every tool; record citation, mention or absence and which domains are cited. Repeat the same prompts after a few weeks.
+- Run the same prompt many times and count the share of runs in which the site appears, weighting recent runs more. Keep a few fixed questions to repeat monthly.
+- Compare search-engine AI results and chat-style tools separately; they retrieve pages differently.
+- Audit two problems separately: being cited as a source (technical readability, sourcing) and being recommended as the answer (how clearly the brand says who it is for and what it replaces).
+- Page checklist order: indexing and snippet eligibility, crawler access, clear answers, accurate sourced facts, disclosed authors, linked clusters, one intent per URL, no mass production without value. Record pass or fail per item per page.
+- Choose what to create or update from the query groups where pages already appear in AI features and from core topics where the share of AI answers is low; use search console reports that group queries and show generative-feature impressions, and study pages with high click-through.
+
+**Evidence.** general (the prompt method and the checklist order are composed by the writer; each checklist item rests on platform guidance); practitioner for run-to-run variation (one testimony claims a weak correlation between crawler access and citations, unverified); platform-statement for the console reports, whose names and availability change.
+
+**Trade-off.** More runs give steadier shares at higher cost; a small fixed set is comparable over time, a big one drifts.
+
+**Does not hold when.** Very low-volume niches: a monthly manual test of ten prompts is enough (see above).
+
+## Competitive gaps by query group
+
+**Principle.** The competitors that appear in search results and AI answers can differ from your market competitors; identify them from the results.
+
+**Moves.** List the queries where they appear and you do not. For each domain score query overlap, intent match, formats owned (snippets, "people also ask" boxes, citations inside AI answers) and how often it publishes or updates. Compare format, depth, freshness, author and original data; look for weak points (outdated information, missing comparisons, missing practical answers). Label every gap with intent and format and queue it as a brief. Imitate structure, never wording.
+
+**Evidence.** general. Criteria and weights are a working method, not a standard; practitioner testimony recommends the same approach.
+
+**Trade-off.** Scoring gives order, not truth; weights depend on the business.
+
+**Does not hold when.** The query group has no business value: skip it ([chapter 14](ch14-site-architecture-indexing-and-local-surfaces.md) on small competitor sets).
+
 ## Handoffs
 
 - Evidence, sampling, causal claims: `scientific-thinking`, `behavior-and-decision-science`.
+- Channel groups, referral attribution and tracking setup: `digital-analytics-and-tracking`.
+- Organic query research and page-level optimisation: `seo-practice`; local profiles: `local-seo-and-service-sites`.
 - Funnel, pricing and revenue modelling: `marketing-mba`, `pricing-and-sales-negotiation`.
 - Dashboard and chart design: a data-visualization skill if available in the environment.
 

@@ -36,6 +36,11 @@ Answer engines assemble local recommendations from sources they consider trustwo
 ## 4.7 Local advertising
 Paid local ads do not improve organic ranking. They can produce jobs and therefore reviews, and suit high-volume, low-ticket services; they suit regulated sectors less. Changing the listing name or address during a paid campaign can disrupt it (ch01).
 
+## 4.8 Small additions to the local link routine
+- **Moves**: Ask suppliers, partners and local associations for a link; turn unlinked mentions of the business into links; when reusing a lost link, redirect the old page to its replacement. Directories can rank for local queries even if their weight is small, so identical NAP there is cheap insurance. A complete listing (specific category, updated hours including holidays, services, photos, review requests) is the base the links sit on.
+- **Evidence**: practitioner (survey opinions, not search-engine data).
+- **Regulated edge**: Outreach by email is subject to EU and Italian rules on unsolicited commercial messages; verify the current text, or ask a professional, before any mass sending.
+
 ## Common Mistakes
 - Starting with a list of 200 generic directories.
 - Adding new listings before fixing inconsistent ones.

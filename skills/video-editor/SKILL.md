@@ -2,15 +2,19 @@
 name: video-editor
 description: >-
   Software-agnostic system for editing short-form and long-form video for retention, rhythm, clarity,
-  narrative impact, perceived quality, and shareability. Use when planning, cutting, or reviewing any
-  edit — talking-head reels, motion-graphics, cinematic/aesthetic montages, character/avatar animation,
-  hand-drawn overlays, viral caption animation, tutorials, vlogs, client promos, fan/gaming edits.
-  Provides decision frameworks, structure templates (HPC for short, 4-pillar for long), a hook system,
-  motion/text/sound/color/character-animation systems, intervention priorities, anti-patterns, and
-  checklists. Works alone or alongside an executor skill like /video-use (this decides WHAT and WHY;
-  the executor does the software HOW). Distilled from 25 expert breakdowns; tool-neutral. Keywords -
-  video editing, reels, shorts, tiktok, retention, hook, pacing, b-roll, captions, motion graphics,
-  keyframes, easing, sound design, color grade, transitions, viral.
+  narrative impact and shareability. Use when planning, shooting, cutting, grading, delivering or
+  reviewing any edit: talking-head reels, motion graphics, cinematic or aesthetic montages, character
+  and avatar animation, hand-drawn overlays, viral caption animation, tutorials, vlogs, client promos,
+  ads, fan and gaming edits, generated-footage projects. Gives decision frameworks (HPC, 4-pillar),
+  hook, motion, text, sound and colour systems, brief and previsualization, shoot planning, in-camera
+  transitions, safe areas, loudness, delivery, grading with scopes, edit workflow, checklists. Decides
+  WHAT and WHY; an executor does the HOW. Keywords - video editing, reels, shorts, tiktok, retention,
+  hook, pacing, b-roll, keyframes, easing, color grade. Hands off: tooling to filmcraft-expert and
+  ffmpeg, platform ranking to social-algorithm, channel strategy to youtube-channel-growth.
+allowed-tools:
+  - Read
+  - Grep
+argument-hint: "[edit goal, format, or chapter number]"
 version: 1.0.0
 source: "Distilled and deduplicated from 25 expert YouTube video-editing breakdowns (talking-head, motion-graphics, cinematic/aesthetic, character animation, hand-drawn overlays, caption animation), 2026."
 ---
@@ -191,3 +195,23 @@ Work top-down; don't polish low items while high ones are broken:
 - This skill decides **WHAT and WHY** (structure, hook, pacing, which technique, intervention priority). Hand the executor concrete, tool-neutral instructions: *"eyeline-matched punch-in on the claim word; overshoot-pop the caption; whoosh peak-aligned to the zoom; cut at the music dip; grade warm; vignette+grain finish."*
 - Production-correctness (sync, safe margins, export at source resolution/frame rate, duck levels, no copyright music) is **hard** and owned by the executor; everything above is artistic direction.
 - If used alone, apply the same instructions manually in any editor.
+
+## 15. Chapter map (deeper theory; numbers are orientation only, verify per platform and tool)
+
+| Need | Read |
+|---|---|
+| Brief, storyboard, animatic, budget for shoots or generated clips, judging takes | [ch01](chapters/ch01-brief-previs-and-generated-footage.md) |
+| Short-video scripting blocks, named structures, openings, length, ad checklist, one-change tests, clip choice | [ch02](chapters/ch02-short-video-structure-openings-and-testing.md) |
+| Gear priority, audio and light, shooting habits, in-camera transitions, stabilisation, sync | [ch03](chapters/ch03-capture-audio-light-and-shooting-craft.md) |
+| Safe areas, captions, audio rights, loudness, masters and exports, alpha, muted versions | [ch04](chapters/ch04-delivery-formats-safe-areas-captions-and-loudness.md) |
+| Correction versus grading, scopes, colour space, LUTs, looks, noise reduction | [ch05](chapters/ch05-correction-grading-scopes-and-looks.md) |
+| Motion-graphics craft, artwork preparation, animation principles, parallax | [ch06](chapters/ch06-motion-graphics-craft-and-asset-preparation.md) |
+| Edit passes, placing cover, backups, archives, template projects | [ch07](chapters/ch07-edit-workflow-assembly-and-project-hygiene.md) |
+| One-sentence idea, two-column script, budget, schedule and revision rounds, crew roles, equipment and location checks, shot list, call sheet | [ch08](chapters/ch08-pre-production-script-schedule-and-shoot-planning.md) |
+| Exposure and shutter angle, camera choice, three-point and mixed light, small sets, microphone distance, slate and recording ritual, coverage and cutaways | [ch09](chapters/ch09-on-set-practice-light-exposure-slate-and-small-setups.md) |
+| Seamless transitions: covers, match cut, whip pan, black-to-black, camera moves, selection, cutting on the peak, review passes | [ch10](chapters/ch10-seamless-transitions-planned-in-camera.md) |
+| Backup and checksums, relinking, post order, editing approaches, mix order and room tone, documentary, derived versions, export checks | [ch11](chapters/ch11-footage-safety-post-order-documentary-and-export-checks.md) |
+| Short vertical practice: formats and series, reasons to keep watching, text jobs, captions, sound choice, overlays, tool choice, readiness check | [ch12](chapters/ch12-short-vertical-practice-formats-text-sound-and-tools.md) |
+| Quick rules and checks | [cheatsheet.md](cheatsheet.md), [glossary.md](glossary.md) |
+
+Evidence labels used in the chapters: primary-source, platform-statement, vendor-benchmark, practitioner, general. Where sources disagree, the chapter says "Sources disagree".

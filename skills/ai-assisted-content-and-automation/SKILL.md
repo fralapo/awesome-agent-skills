@@ -1,6 +1,6 @@
 ---
 name: ai-assisted-content-and-automation
-description: "Practical theory for producing and distributing content with AI assistants safely: prompts and context for writing, brand voice and reusable instructions per client, research before drafting and source verification, content pipelines with human approval gates and quality checks, no-code automations, queues and agents for publishing, avatars, synthetic voice, images and video with consent and rights, security of keys, data and access, and the main errors and risks (platform rules, over-automation, regulated topics, self-reported success claims). Use when the user writes with an AI assistant, builds a content workflow or publishing automation, sets up client instructions or voice, generates media, or asks whether an automation or a claim is safe. Labels practitioner consensus versus positions and flags unverified figures. Gives no legal, tax, medical or financial advice."
+description: "Practical theory for producing and distributing content with AI assistants safely: prompts and context for writing, brand voice and reusable instructions per client, research before drafting and source verification, content pipelines with human approval gates and quality checks, no-code automations (triggers, webhooks, messaging windows), queues, scheduled reports and agents for publishing, avatars, synthetic voice, images and video with consent and rights, security of keys, data and access, and the main errors and risks (platform rules, over-automation, regulated topics, self-reported success claims). Use when the user writes with an AI assistant, builds a content workflow or publishing automation, sets up client instructions or voice, generates media, or asks whether an automation or a claim is safe. Labels practitioner consensus versus positions and flags unverified figures. Gives no legal, tax, medical or financial advice."
 allowed-tools:
   - Read
   - Grep
@@ -8,7 +8,7 @@ argument-hint: [situation, topic, or chapter number]
 ---
 
 # AI-Assisted Content and Automation
-**Chapters**: 8 | **Corpus**: practitioner notes on writing with AI assistants, client voice and instructions, content pipelines, no-code publishing automations, generated media and consent, and security and risk | **Generated**: 2026-11-30
+**Chapters**: 13 | **Corpus**: practitioner notes and platform statements on writing with AI assistants, client voice and instructions, content pipelines, no-code publishing automations, generated media and consent, reports and unattended runs, platform policy, and security and risk | **Generated**: 2026-11-30 | **Extended**: 2026-12-04
 
 ## Role and Boundaries
 
@@ -51,6 +51,11 @@ Diagnose first: what is being produced (text, images, audio, video), for whom (s
 | Make an avatar, voice, image or video piece | ch06 | ch08 section 8.2, ch07 |
 | Store keys, decide where data may go, grant permissions | ch07 | ch05 section 5.7 |
 | "Is this safe or against the rules?", read a success story, quote a service | ch08 | ch07, `pricing-and-sales-negotiation` |
+| Make marketing images, compare generation methods, control cost | ch09 | ch06, ch07 |
+| Build a client report, extract tasks from transcripts, schedule an unattended run | ch10 | ch05, ch07 |
+| Wire triggers, webhooks, filters, email parsing or a message bot; choose what to automate | ch11 | ch05, ch10 |
+| Generate ideas, plan a calendar, publish under platform policy, disclose synthetic media | ch12 | ch04, ch06, ch08 |
+| Decide whether AI fits a decision; predictive models, CRM messages, recommendations | ch13 | ch05, ch11 |
 | Quick lookup | [cheatsheet.md](cheatsheet.md), [glossary.md](glossary.md) | |
 
 ## The Core Principles
@@ -79,6 +84,11 @@ Diagnose first: what is being produced (text, images, audio, video), for whom (s
 | [ch06](chapters/ch06-avatars-voice-images-and-video-with-ai.md) | Avatars, Synthetic Voice, Images and Video | phased approvals, clip prompts, consent, rights, image hygiene, safe zones, provenance |
 | [ch07](chapters/ch07-security-of-keys-data-and-access.md) | Security of Keys, Data and Access | secrets, data classes, third-party code, permissions, external text as data, account terms |
 | [ch08](chapters/ch08-errors-risks-and-claims.md) | Errors, Risks and Claims | quality failures, platform-rule risks, over-automation, regulated sectors, reading numbers, selling services, incidents |
+| [ch09](chapters/ch09-generated-images-for-marketing-cost-method-and-review.md) | Generated Images for Marketing | concept first, method grid, cost per approved image, real product over empty scene, text in an editor, enlargement review, seed |
+| [ch10](chapters/ch10-reports-extraction-and-unattended-runs.md) | Reports, Extraction and Unattended Runs | per-client report agents, rendered check, source-sentence extraction, folder structure, status line, time zone, structured message fields |
+| [ch11](chapters/ch11-no-code-automation-mechanics-and-messaging-flows.md) | No-Code Mechanics and Messaging Flows | trigger and action, operation counting, signed webhooks, filters, backfill, branches, run history, what to automate first, email parsing, message windows |
+| [ch12](chapters/ch12-ideas-plans-and-platform-policy-for-ai-content.md) | Ideas, Plans and Platform Policy | post archive, mother note, plan sequence, idea grid, variety loss, simulated respondents, scaled-content policy, disclosure, public replies |
+| [ch13](chapters/ch13-where-ai-belongs-predictive-models-and-customer-messages.md) | Where AI Belongs | screening questions, predictive vs generative, model lifecycle, offers from rules, limits in code, recommendations and cold start |
 
 ## Topic Index
 
@@ -99,11 +109,20 @@ Diagnose first: what is being produced (text, images, audio, video), for whom (s
 - **Reading income and growth claims** -> ch08
 - **Repurposing and per-platform versions** -> ch04
 - **Subscriptions versus API terms** -> ch07
+- **Image cost, method grid, product compositing, seed** -> ch09
+- **Reports, transcript extraction, status line, time zone** -> ch10
+- **Webhook signature, filters, backfill, branches, run history, email parsing** -> ch11
+- **Message windows, templates, delivery status** -> ch11
+- **Idea selection, editorial plan, post archive** -> ch12
+- **Scaled-content policy, disclosure of synthetic media, review replies** -> ch12
+- **Predictive model, offers from rules, recommendations, when not to use AI** -> ch13
 
 ## Related Skills
 
 - `coding-with-agents`: building, verifying and operating agents and automations; context, tokens, evals, hooks, skills.
 - `ai-adoption-in-organizations`: company-wide rollout, training, company knowledge, customer and sales assistants, measuring return, tool comparison.
+- `ai-prompting-and-agents-practice`: prompting craft, agent and tool design.
+- `copywriting-and-email-marketing`, `seo-practice`, `lead-generation-and-crm`: copy and email craft, search practice, lead flows and CRM.
 - `social-algorithm`: platform dynamics, hooks, retention, organic acquisition and funnels.
 - `geo-ai-visibility`, `marketing-mba`, `brand-strategy-storytelling`: visibility in answer engines, market and offer logic, positioning and voice substance.
 - `creative-director`, `art-director`, `graphic-designer`, `image-gen-prompts`, `seedance-prompts`, `video-editor`, `filmcraft-expert`, `presentation-design`, `ux-ui-expert`: concept, visual direction, model prompts, editing, decks and site UX.

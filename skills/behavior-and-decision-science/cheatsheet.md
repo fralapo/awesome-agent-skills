@@ -66,6 +66,25 @@ Figures are approximate and not verified; re-test. "Position" = interpretation, 
 | Income raises lose their effect on mood | Observational, contested | Plateau size disputed [ch15] |
 | Junk information activates reward like useful content | Experimental, partial | Size in real feeds unknown [ch14] |
 | Early news reports are often revised | General knowledge | Wait for the primary source [ch14] |
+| Persuasion levers (reciprocity, scarcity, social proof, authority, consistency, liking, unity) | General, partly primary-source | Heuristics, not laws; six or seven by source; each works only if the fact is true [ch16] |
+| Anchoring changes judged price | General, partly contested | Some random-anchor experiments did not replicate; test it [ch16] |
+| Decoy option shifts choice | Contested | Appears near indifference with obvious dominance; absent in realistic scenarios in other work [ch16] |
+| Prices ending in 9 raise demand | Primary-source (abstract only), debated | Stronger on new items; test on your own offer [ch16] |
+| Losses weigh about twice as much as gains | Contested | Size disputed; ratio is an estimate; weaker for small sums [ch16] |
+| Emotion AI and gaze tools reveal feelings | Contested | They read expression and gaze, not inner states; use as hypotheses [ch16] |
+| Colours or shapes carry fixed emotions | Weak | Small, dated, culture-bound studies [ch16] |
+| 7-38-55 split of words, tone, face | Misapplied | Narrow experiments on single words about feelings [ch16] |
+| Mere exposure raises liking | General, ceiling | Fatigue after many repeats; weaker for art; ad effects mixed [ch17] |
+| First and last list items are remembered best | General (word lists) | Transposition to video is untested [ch17] |
+| Open loops and unfinished tasks stay in mind | Contested | A 2025 meta-analysis reportedly found no memory advantage; verify [ch17] |
+| Stories release a brain chemical that sells | Contested | Critics; no independent replication found [ch17] |
+| Gamification raises engagement | Mixed | Short-term gains, long-term unclear; use a control group [ch17] |
+
+## Persuasion Honesty Check (ch16)
+1. Is the scarcity, deadline, number or credential real and dated? 2. Is the need established before the cue? 3. Is the lever tested on your audience, not copied from a study? 4. Would the buyer still have a reason to stay after purchase? 5. Could you explain what you are doing out loud? 6. For crossed-out prices and urgency: verify the current consumer rules (Italy/EU, snapshot 2026-12-04).
+
+## Waiting Rule (ch15, 15.10)
+Non-urgent purchase on a discount: wait 24 to 48 hours; ask whether you would buy at full price; compare savings in euros, not percentages.
 
 ## The Saturation Routine (ch02)
 1. Name it: "I am saturated."

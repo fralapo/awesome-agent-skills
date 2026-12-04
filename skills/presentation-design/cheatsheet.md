@@ -175,3 +175,33 @@ All sizes in pt on a 1920×1080 px, 16:9 canvas (pt ≈ px). Scale proportionall
 | Per option (5 slides) | isolated on white; 1-colour light/dark; standard mock-ups; small format; large format; isolated again |
 | Questions | "missed the mark?", "how would [persona] react?", "right direction for [pain point]?", "one to cross off?"; never "what did you think?" |
 | Language | plain words + familiar references + sensory close; no jargon; check descriptors for negative meanings |
+
+## Generated Decks (Ch14)
+- Brand rules in files (colours/fonts/logo/margins; tone with examples; structure per deck type); validate with 2-3 test slides, store each correction.
+- Order: approved brief -> approved outline -> content slide by slide -> design. Outline in a text file.
+- Claim without a source sentence = "to confirm"; conditional never becomes confirmed. Figures only from the data file; the model writes text, not numbers.
+- Revisions rebuild from the source file; manual edits only just before delivery.
+- Define "verified" per deck type. Machine checks: fonts, colours, overflow, slide count. Human checks: content, tone, numbers, alignment.
+- File name with date and version; sending needs human approval.
+
+## Accessible and Exportable Decks (Ch15)
+| Check | Rule |
+|---|---|
+| Contrast | 4.5:1 normal text, 3:1 large text (about 18 pt or 14 pt bold): verify against the current standard |
+| Size | 18 pt is a vendor floor; type scale (24-32 body) governs; two-metre and thumbnail tests |
+| Structure | layouts and placeholders; real lists (3-5 items); check reading order on step slides; alt text on meaningful images |
+| Tables | few rows/columns, header row marked, numbers right/decimal aligned; merged cells only if the deck is projected only |
+| Status | icon + colour, never colour alone; 5-6 milestones per slide |
+| Export | check footers, hidden slides, links, fonts page by page; PDF tags if offered |
+| Links | descriptive text; QR code with its address printed |
+| Record | editable original + dated copy of what was sent |
+
+## Sales Deck and Results Report (Ch09)
+- Open with the buyer's problem in their words; order: problem, who, cost, options and limits, what changed, solution, proof, price, next step.
+- Every claim survives "how do you know?"; dated source; one customer's result is that case, not a percentage.
+- Appendix slide the second time a question arrives. Master deck + tailored versions.
+- Review: titles in sequence tell the story; proof on every slide; buyer knows what to decide; balance "we" and "you".
+- Results report: what must this audience decide? One-page summary of three results vs objectives; missed objective stated at once; defensible estimate.
+
+## Slide Count and Time (Ch01 additions)
+- Sources disagree (about 10 per 20 min, about 1 per minute, about 15 per 10 min). Time the content with two rehearsals; cut an example, not the closing; end a few minutes early; backup slides after the close.

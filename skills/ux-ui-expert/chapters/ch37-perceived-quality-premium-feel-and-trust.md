@@ -71,5 +71,15 @@ Trust is what makes someone enter a card number or upload an ID. Check each leve
 - [ ] Friction added only where an action is irreversible or sensitive.
 - [ ] Premium cues backed by real product quality.
 
+## Attractive Looks Can Hide Usability Problems
+**Principle.** People tend to rate attractive products as easier to use, and appearance can hide usability problems in tests.
+**How it works.** Polish builds trust, but participants tend to praise the look instead of reporting difficulties, so judge usability from what people do, not what they say.
+**Moves.**
+- Ask participants to complete tasks and record failures.
+- Craft signals such as generous margins, few typefaces, strict alignment and consistent imagery communicate reliability.
+**Evidence.** primary-source (a classic study of banking interfaces); the craft signals are design practice, not study results.
+**Trade-off.** Attractiveness forgives small problems, not large ones.
+**Does not hold when.** The usability problem blocks the task outright.
+
 ## Connects To
 ch17 (consistency, states), ch18 (states, micro-interactions), ch20 (fluency, peak-end, labor illusion, Von Restorff), ch31 (anticipation), ch35 (signals must mean something), ch38 (cancellation, paywall), ch41 (where to spend polish).

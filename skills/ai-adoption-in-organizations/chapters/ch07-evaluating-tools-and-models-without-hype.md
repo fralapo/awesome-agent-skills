@@ -42,6 +42,13 @@ Tool and model rankings change faster than any training plan. The durable skill 
 - Questions that cut through: What exactly was tested? By whom? On how many runs? What was the baseline? What does the author sell? When was it measured? Ranking lists that reshuffle every few months show how perishable the conclusion is.
 - Maintain a **watch list with a review date**, not a love for one tool.
 
+## 7.10 Choose tools from tasks, not from a collection
+- **Principle**: List the tasks first (sourced research, document writing and analysis, images or video, automation), assign one tool to each, and check three constraints: data privacy for client data, integration with existing systems, and cost.
+- **Moves**: Start with one main tool; add a second only when a specific function is needed and the time saved can be measured. Read each tool's terms, especially where client data is involved (see ch09).
+- **Evidence**: general. Privacy terms and plan features change.
+- **Trade-off**: One tool may be weaker on a single task than a specialist one.
+- **Does not hold when**: A client or regulator mandates a specific tool.
+
 ## Common Mistakes
 - Choosing from a benchmark chart.
 - One-shot tests judged by taste.

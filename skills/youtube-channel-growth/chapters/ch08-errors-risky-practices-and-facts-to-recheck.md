@@ -51,6 +51,7 @@ Do not state these from memory; read the current official documentation and note
 - **Third-party tools**: free tiers, prices, trial lengths, feature gates and affiliate links; keyword scores differ by tool.
 - **Third-party platform limits**: automated message limits and windows on other social platforms.
 - **Disclosure and data rules**: how to label sponsored and affiliate content, music and licence rules, personal data in lead forms, minors, regional consumer law.
+- **Audio and delivery specs (ch09, ch10)**: loudness and true-peak targets, feed requirements, encoding starting values, safe-zone margins, subtitle line rules, live-session eligibility, trailer display on show pages.
 - **Analytics**: names of the current analytics reports; older versions of web analytics have been replaced.
 - **Search and answer features**: how AI summaries and answer engines cite pieces change quickly; claims about appearing in them "within a day" are unverified.
 
@@ -67,6 +68,14 @@ Do not state these from memory; read the current official documentation and note
 - Do not promise outcomes; propose a period with review points and process indicators.
 - Make sure licences, consent for people shown, and client testimonials are in order.
 - Back up templates and data before migrating a channel; read the list of what a migration loses (pieces, subscribers, comments, history, addresses) before agreeing.
+
+## 8.7 Platform statements on common myths
+- **Principle**: Several widely repeated beliefs are not supported by platform statements; plan around the content's needs, not around them.
+- **List (platform-statement, re-check the current wording)**: there is no ideal length; trying different formats does not confuse the system; monetisation status does not change visibility; tags are a minor factor (compare ch06.1); publishing frequency matters less than sustainability: a help page reports that views did not correlate with the time between uploads and that pauses did not seem to harm channels.
+- **Moves**: Decide length and format by what the content needs; set a cadence you can keep for months; after a missed date return to the cadence without trying to catch up all at once; keep a calendar with keyword, promise, thumbnail and date, and write ideas, scripts and recording on separate blocks (one author's method). Balance evergreen and trending content: evergreen pieces form the long tail of search, trend pieces only with a distinct point of view and fast production; check whether older pieces rise or fall over time. No official ratio exists; a topic losing popularity can pull a channel down.
+- **Sources disagree**: ch05.2 reports practitioners who say volume teaches and a fast early cadence helps learning; the platform statement above finds no correlation between views and upload gaps. Both can hold (learning speed is not distribution); decide by what you can sustain.
+- **Evidence**: platform-statement for the list; practitioner for the calendar method.
+- **Rights and claims, whole-channel rules**: see ch11.6.
 
 ## When Not to Apply
 - The ladder is a diagnosis aid for channels with some data; a brand-new channel has none.

@@ -2,6 +2,12 @@
 
 Versions follow the plugin version in `.claude-plugin/plugin.json`.
 
+## 1.40.0 (2026-12-04)
+
+- 16 new skills, theory only and source-free: `ai-prompting-and-agents-practice`, `business-law-basics-italy` (dated Italy/EU snapshot), `career-and-job-search`, `copywriting-and-email-marketing`, `customer-research-and-journey`, `digital-analytics-and-tracking`, `ecommerce-operations`, `influencer-pr-and-events`, `lead-generation-and-crm`, `management-and-leadership`, `paid-media-management`, `photography-and-image-editing`, `product-management-practice`, `spreadsheets-and-business-planning`, `startup-and-business-models`, `web-building-for-marketers`.
+- 21 existing skills extended with new chapters or sections and updated SKILL.md, cheatsheet and glossary: `ai-adoption-in-organizations`, `ai-assisted-content-and-automation`, `behavior-and-decision-science`, `brand-strategy-storytelling`, `conversion-and-paid-growth`, `crypto-and-digital-assets`, `geo-ai-visibility`, `graphic-designer`, `investing-and-financial-history`, `local-seo-and-service-sites`, `marketing-mba`, `personal-finance-italy`, `presentation-design`, `pricing-and-sales-negotiation`, `public-speaking-persuasion`, `seo-practice`, `small-agency-operations`, `social-algorithm`, `ux-ui-expert`, `video-editor`, `youtube-channel-growth`.
+- Where sources disagree the chapter says so; regulated topics are dated snapshots to re-verify. README skill count 58 -> 74, plugin and marketplace versions bumped.
+
 ## 1.39.0 (2026-12-01)
 
 - New skill `workshop-fabrication-practice` (7 chapters): measuring, templates, reference points and test pieces; woodworking, sheet goods and joinery; 3D printing, CNC and laser; moulds, casting and forming; finishes, glues and restoration; light renovation and fit-out; workshop layout, machines, dust and safety.

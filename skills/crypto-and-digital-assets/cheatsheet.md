@@ -26,6 +26,22 @@ Educational concepts, not advice or forecasts. Figures are dated snapshots or wo
 | Is this promised return real? | Compound it first; a daily rate gives an annual figure no source sustains [ch10] |
 | Is there an anchor for this price? | Without cash flows, none; size the position with a loss budget [ch08] |
 | Who controls this new token? | Mint, freeze and admin rights; pool depth and who holds its liquidity tokens [ch13] |
+| How decentralised is this service? | Who holds keys, who can change rules, what outside data and hosting it depends on [ch14] |
+| Who decides the event a contract reacts to? | The oracle; one oracle is one point of failure [ch14] |
+| Does the NFT prove I own the work? | It proves control of a token record; file location and rights are separate [ch15] |
+| Is this the real collection? | Contract address from an official source plus token ID in an explorer [ch15] |
+| Is this game or rewards scheme sound? | Remove the token: is the experience still worth it? Where do rewards come from? [ch15] |
+| Do we need a token for loyalty? | Define the benefit first; points, codes or NFC reach it with less friction [ch15] |
+
+## Decision Rules (added 2026-12-04, educational)
+- Shared ledger only when several parties who distrust each other must keep one record [ch14].
+- Smart contract only where the rule is simple, the data verifiable and an error bearable [ch14].
+- Before signing: read recipient, amounts, permission granted and slippage; raw data you cannot read means do not sign [ch14].
+- Read TVL with token prices; it falls when prices fall without withdrawals [ch14].
+- Stablecoin: name the backing, the controller and the redemption right [ch07].
+- Authorities and companies do not ask for payment in crypto [ch10].
+- Compare the sender of a transfer event with the address that sent the transaction [ch15].
+- Verify the current text of any regulatory or tax statement; these are snapshots.
 
 ## Figures to Keep in Mind (dated, context-bound)
 | Statistic | Value | Where |

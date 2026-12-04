@@ -68,6 +68,15 @@ Money is valuable mainly for the choices, time and security it buys, and it is s
 - **Trade-off**: fear-driven saving can become anxiety that spoils the present; if it does, seek support.
 - **Does not hold when**: the motive is already aligned across areas; then there is nothing to transfer.
 
+## 15.10 Steep discounting, mental accounts and the waiting rule
+- **Principle**: people discount the future steeply, preferring small immediate rewards and postponing saving; they also file money in mental accounts, so the same saving looks large or small depending on the price of the item it is attached to. Discounts add urgency.
+- **How it works**: the moment of choice is the weak point, since the present reward is vivid and the future one is not. A saving of 20 on a small item feels big and 20 on a large item feels small, though the euros are the same. A discount that expires today borrows the urgency of 15.5.
+- **Moves**: decide saving rules in advance, while calm, and automate them so no new choice is needed (one example: a contribution increase agreed in advance and tied to pay rises). Convert purchases into a common unit before deciding (for example hours of net work) and compare savings in absolute euros rather than percentages. For non-urgent purchases wait 24 to 48 hours and ask whether you would buy at full price; a discount offered today is usually still available tomorrow.
+- **Evidence**: general. The mental-accounts description comes from an encyclopedic summary and no effect size is taken from it. Evidence for nudges used alone is mixed: a government review cited in the source found little evidence for them on their own, so treat them as a design aid, not a guarantee. The waiting rule is common practice, not a measured result.
+- **Trade-off**: automation removes friction and also removes attention; review it on a fixed date.
+- **Does not hold when**: the need is time-limited (a deadline that is real), or the person is in immediate need.
+- **Dated theory (Italy/EU, snapshot 2026-12-04)**: mechanisms only, not advice; verify the current text of any rule on pension, tax or credit before acting.
+
 ## Stay in lane
 This chapter gives mechanisms and questions. It does not recommend specific products, investments, savings rates or tax treatment, and it does not replace advice from a qualified financial adviser or a public information service for individual circumstances. Figures and thresholds quoted in the wider literature are dated and are not reproduced here.
 

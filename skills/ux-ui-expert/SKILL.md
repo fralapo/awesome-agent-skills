@@ -1,6 +1,6 @@
 ---
 name: ux-ui-expert
-description: "UX research and UI design knowledge base. Research: study plans, roadmaps, sample sizes, small-sample reporting, experiment design, ethics, stakeholders, ROI of UX, Double Diamond. Design: user flows, hierarchy, grids and spacing, component states, dark mode, design systems, typography laws, UX writing and microcopy, color systems (60-30-10, HSL, tokens, WCAG/EAA) and UX psychology (cognitive load, goal gradient, peak-end, choice overload). Practice: portfolios, job search, research buy-in, recruiting, personas, prioritisation, prototyping, design sprints. Product UX: trust and premium feel, onboarding, paywall and cancellation flows, ethical retention, AI-assisted UI, design-to-code handoff, design QA and UX audits. Use whenever the user plans or runs user research, reviews or critiques a UI, screen, app, landing page or dashboard, picks fonts or colors, writes button, error or empty-state copy, maps a flow, builds a business case for UX, or asks why users behave a certain way, even if they never say 'UX'."
+description: "UX research and UI design knowledge base. Research: study plans, sample sizes, experiments, ethics, ROI of UX, Double Diamond. Design: user flows, hierarchy, grids, component states, design systems and tokens, typography laws, UX writing and microcopy (forms, errors, chat, voice), color systems (60-30-10, contrast), accessible markup basics, UX psychology. Practice: portfolios, job search, research buy-in, recruiting, personas, prototyping, design sprints. Product UX: trust and premium feel, onboarding, paywall and cancellation, ethical retention, AI-assisted UI, handoff, UX audits, site structure and findability. Use when the user plans user research, critiques a UI, app, landing page or dashboard, picks fonts or colors, writes button, error or empty-state copy, maps a flow, builds a UX business case, or asks why users behave a certain way. Scope: interface and research practice; conversion experiments go to conversion-and-paid-growth, visual identity to art-director."
 allowed-tools:
   - Read
   - Grep
@@ -8,7 +8,7 @@ argument-hint: [task, topic, framework name, or chapter number]
 ---
 
 # UX/UI Research & Design Expert
-**Chapters**: 42 | **Supporting files**: cheatsheet, patterns, glossary
+**Chapters**: 56 | **Supporting files**: cheatsheet, patterns, glossary
 
 **Role boundary.** This skill is the UX/UI designer: screens, flows, interaction, usability evidence. Concept and insight → `creative-director`; visual direction and identity rules → `art-director`; print, poster, logo and layout craft → `graphic-designer`. Adapt their direction to interfaces and report back when it fails on screen (ch23, ch29 mood board handoff). Workshops, design sprints and group alignment exercises (agenda, timing, voting, facilitation) → `workshop-facilitation`.
 
@@ -74,6 +74,32 @@ argument-hint: [task, topic, framework name, or chapter number]
 **Use AI tools to generate UI, hand off to developers or run design QA**: intern briefing, one screen at a time, PRD-first build, file hygiene, QA issue fields (ch40).
 
 **Decide what to polish versus ship, or run a UX audit tied to results**: ship/polish rules, closed-beta launch, five-step audit with five lenses and impact-effort grid (ch41, with ch34).
+
+**Check accessibility basics in a design or build**: contrast thresholds measured at full precision, second cue beside colour, focus-visible, text settings, markup meaning (ch43; verify the current standard text).
+
+**Write forms, error messages, empty states, links or permission requests**: brief with states, function table, visible labels, specific errors, validation on leaving the field, explain permissions first (ch44, with ch21, ch38).
+
+**Design a chatbot, voice assistant, phone menu or prompt box**: say what it is, give examples and an exit to a person (ch45, with ch31).
+
+**Set up, document, version or retire a design system or tokens**: foundations by rule, roles, maturity tags, semantic versioning, deprecate before removing (ch46, with ch19, ch33); design-file layout and prototype behaviour (ch47).
+
+**Direct an AI agent to build a landing page or small site**: structure then copy then look, persistent direction, references as described compositions, check at three widths (ch48, with ch40).
+
+**Improve findability on a site or shop**: homepage check, top-nav categories, subcategories versus filters, product cards, search, reviews, redesign inventory (ch49, with ch34, ch42).
+
+**Word usability tasks and questions, rank findings, report a small test**: goals not instructions, past episodes, severity and counts, five usability components, more than one measure (ch50, with ch08, ch27).
+
+**Check a flow or screen for effort, manipulation and feedback**: extraneous load, deceptive patterns and the leave-as-easily test, microinteraction purpose, buttons that still look clickable, icon labels (ch51, with ch39).
+
+**Choose navigation, motion or scroll behaviour**: count destinations, tab bar versus hamburger, reduced motion, carousels, no scroll-jacking (ch52, with ch43).
+
+**Review accessibility principles, input context or responsive approach**: four principles and 2.2 criteria, no hover-only information, breakpoints only where content breaks (ch53, with ch43; verify the current standard text).
+
+**Test visual hierarchy, grouping or line length**: squint test, three levers, spacing unit, measure ranges (ch54, with ch18, ch21).
+
+**Order the design artefacts, choose fidelity or study reference products**: flow, sitemap, wireframe, mock-up, prototype each answer one question; neutral style while open; copy sequences, not looks (ch55, with ch16, ch30).
+
+**Detail a shop or small-site homepage, listing, filter or checkout form**: theme test, widgets, footer, swatches, filters, guest checkout (ch56, with ch49, ch44).
 
 **Run a workshop or design sprint with stakeholders**: hand off the process design, exercises and timing to `workshop-facilitation` (ch01, ch07); keep the research questions and usability evidence here (ch05, ch08).
 
@@ -169,6 +195,20 @@ argument-hint: [task, topic, framework name, or chapter number]
 | [ch40](chapters/ch40-ai-assisted-ui-workflow-and-design-to-code-handoff.md) | AI-Assisted UI, Design-to-Code Handoff, Design QA | 5 generation rules, PRD-first build, file structure, QA issue fields |
 | [ch41](chapters/ch41-shipping-vs-polishing-and-results-driven-ux-audit.md) | Shipping vs Polishing, Results-Driven UX Audit | ship/polish rules, closed beta, 5-step audit, 5 lenses, impact-effort |
 | [ch42](chapters/ch42-professional-look-and-page-conversion-structure.md) | Professional Look and Page Conversion Structure | goal first, colour discipline, above the fold, sticky CTA, honest decoy use |
+| [ch43](chapters/ch43-accessible-interface-foundations.md) | Accessible Interface Foundations | contrast at full precision, colour plus second cue, focus-visible, text settings, meaning in markup |
+| [ch44](chapters/ch44-microcopy-in-the-flow-forms-errors-and-empty-states.md) | Microcopy in the Flow | screen brief, function table, forms and errors, empty states, links, scanning, pull help, permissions |
+| [ch45](chapters/ch45-conversational-voice-and-prompt-interfaces.md) | Conversational, Voice and Prompt Interfaces | prompt examples, bot scope and exit, voice recovery, phone menus |
+| [ch46](chapters/ch46-design-system-foundations-tokens-and-governance.md) | Design System Foundations, Tokens, Governance | roles, scales by rule, component docs, token naming, adoption, semantic versioning, deprecation |
+| [ch47](chapters/ch47-design-file-structure-layout-logic-and-prototype-behaviour.md) | Design-File Layout Logic and Prototype Behaviour | containers vs groups, robustness test, instances, prototype paths |
+| [ch48](chapters/ch48-directing-an-agent-to-build-pages-and-sites.md) | Directing an AI Agent to Build Pages | structure-copy-look order, persistent direction, described references, self-check, fair comparison |
+| [ch49](chapters/ch49-site-structure-catalogue-findability-and-homepage.md) | Site Structure, Catalogue Findability, Homepage | homepage check, categories, subcategories vs filters, cards, search, reviews, redesign start |
+| [ch50](chapters/ch50-usability-research-practice-details.md) | Usability Research Practice Details | question before method, goal tasks, neutral prompts, severity and counts, five usability components |
+| [ch51](chapters/ch51-cognitive-load-deceptive-patterns-and-microinteractions.md) | Cognitive Load, Deceptive Patterns, Microinteractions | intrinsic vs extraneous load, leave-as-easily test, trigger and feedback, interaction cues |
+| [ch52](chapters/ch52-navigation-patterns-motion-and-scroll.md) | Navigation Patterns, Motion and Scroll | pattern by destination count, reduced motion, carousels, scroll-jacking |
+| [ch53](chapters/ch53-accessibility-principles-input-context-and-responsive-choices.md) | Accessibility Principles, Input Context, Responsive Choices | four principles, 2.2 criteria, capability not screen size, breakpoints by maintenance cost |
+| [ch54](chapters/ch54-visual-hierarchy-checks-grouping-and-readable-measure.md) | Visual Hierarchy Checks, Grouping, Measure | squint test, three levers, spacing unit, line-length ranges, real-content tests |
+| [ch55](chapters/ch55-from-map-to-prototype-artefacts-fidelity-and-references.md) | From Map to Prototype | artefact questions, sitemap first, fidelity dimensions, studying references |
+| [ch56](chapters/ch56-shop-and-homepage-interface-details.md) | Shop and Homepage Interface Details | theme test, widgets, footer, swatches, filters, checkout form practices |
 
 ## Topic Index
 
@@ -185,7 +225,26 @@ argument-hint: [task, topic, framework name, or chapter number]
 - **Retention / habit loops / switching cost** → ch39
 - **Ship vs polish / closed beta / validation** → ch41
 - **Trust levers / friction at key moments** → ch37
-- **Accessibility (contrast, EAA, color alone)** → ch21, ch22
+- **Accessibility (contrast, EAA, color alone)** → ch21, ch22, ch43
+- **Focus indicator / keyboard order / alt text / heading outline / relative units** → ch43
+- **Forms / error messages / validation timing / placeholder vs label / login error** → ch44
+- **Empty states / sample data / pull-style help / permission explanation** → ch44 (with ch38)
+- **Link text / scanning / F-shaped reading** → ch44
+- **Chatbot / voice assistant / phone menu / prompt box** → ch45
+- **Design tokens (naming, themes) / type scale / spacing scale / semantic versioning / deprecation / adoption** → ch46
+- **Auto layout / detached copy / prototype links** → ch47
+- **AI-built landing pages / persistent direction / reference sites** → ch48
+- **Homepage / categories / filters / product cards / site search / reviews / redesign inventory** → ch49
+- **Usability tasks / leading questions / severity / usability components / heuristics list** → ch50
+- **Cognitive load (intrinsic, extraneous) / deceptive patterns / microinteractions / icon labels / flat buttons** → ch51
+- **Hamburger vs tab bar / information architecture depth / reduced motion / carousel / scroll-jacking** → ch52
+- **POUR / target size / focus not obscured / drag alternative / dark-mode contrast / hover-only / breakpoints vs variants** → ch53
+- **Squint test / hierarchy levers / proximity / elevation levels / line-length ranges** → ch54
+- **Flow vs wireframe vs mock-up vs prototype / sitemap / fidelity / rough tools / reference study / design thinking** → ch55
+- **Theme choice / chat widget / footer / swatches / filters / guest checkout / autocomplete** → ch56
+- **Design debt / variables vs styles** → ch46
+- **Handoff process choice** → ch40
+- **Heuristic review / heatmaps** → ch34
 - **Affordances & signifiers** → ch18
 - **AI-assisted analysis** → ch07
 - **Alignment (text)** → ch21
@@ -305,6 +364,11 @@ argument-hint: [task, topic, framework name, or chapter number]
 - `freelance-designer-ops`: pipeline, client acquisition, content and organisation for the career chapters (ch24, ch25); growth and marketing of the product itself is outside this skill.
 - `workshop-facilitation`: running workshops and design sprints (agenda, silent work, voting, remote).
 - `pricing-and-sales-negotiation`: quoting UX/UI work and paid discovery.
+- `graphic-designer`: print, poster, logo and layout craft; platform safe areas for social video.
+- `product-management-practice`: roadmaps, prioritisation and product decisions around the UX work.
+- `customer-research-and-journey`: customer research, journeys and voice-of-customer beyond usability studies.
+- `conversion-and-paid-growth`: conversion experiments, A/B tests and paid acquisition; this skill only covers page structure and interface evidence (ch42, ch49).
+- `behavior-and-decision-science`: deeper theory behind choice, bias and nudges (ch20 covers the interface application).
 
 ## Scope & Limits
 

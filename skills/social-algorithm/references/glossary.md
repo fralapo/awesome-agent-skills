@@ -315,3 +315,143 @@ Key terms from the organic personal brand system + IG algorithm archive.
 **Zero-click search** — a search that ends on the results page without a visit to any site (Ch 18)
 
 **Objective per piece** — giving each content piece a single goal (growth, awareness, community, positioning or sales) for later review (Ch 18)
+
+**Strategy chain** — business goal, audience, channels, content, measures, in that order; the calendar comes last (Ch 19)
+
+**Content pillar** — one of three to five recurring themes tied to a goal, split into micro-themes and formats (Ch 19)
+
+**Micro-theme** — a single question or angle under a pillar that one piece answers (Ch 19)
+
+**Strand test** — a fixed period and one metric chosen before starting a new pillar, then keep, change or drop (Ch 19)
+
+**Rubric** — a recurring named slot tied to a pillar, built from one parent format and a few derived formats (Ch 19)
+
+**Engagement denominator** — the base of an engagement rate (reach, impressions or followers); chosen by goal and declared in every report (Ch 19)
+
+**Share of voice** — brand mentions divided by all mentions in the category, tracked over time (Ch 19)
+
+**Three speeds of trends** — macro (years, changes strategy), platform (months, changes calendar), micro (days, only if it fits) (Ch 19)
+
+**Predicted response** — the platform's estimate of whether a viewer will watch, finish, share, comment, follow or skip, used to order interest-based feeds (Ch 20)
+
+**Surface** — one ranking context of a platform (feed, stories, explore, short video) with its own signals (Ch 20)
+
+**Engagement bait** — a prompt that asks for interaction without giving value or that promises something not delivered; platforms state they reduce it (Ch 20)
+
+**Engagement pod** — a group that trades likes or comments to inflate engagement; reduced by platforms (Ch 20)
+
+**Macro format** — a widely used structure such as question and answer, before and after, a list or a reaction (Ch 21)
+
+**Distinctive element** — the one thing only you bring to a macro format: a character, place, rhythm, phrase or object (Ch 21)
+
+**Five-block template** — hook, context, development, proof, call to action (Ch 21)
+
+**Repurposing / crossposting / reposting** — adapting an idea to new formats and platforms / sharing the same piece as is on another platform / republishing on the same platform (Ch 21)
+
+**Container (stories)** — a recurring source of daily story material: a moment of work, a question, a small result, a choice, a lesson (Ch 22)
+
+**Sticker task** — a tap, vote or reply that an interactive sticker asks of the viewer and that signals interest (Ch 22)
+
+**Guardrail tiers** — routine replies anyone can send, replies needing a second opinion, topics never answered in public (Ch 23)
+
+**Co-creation** — letting the audience into the process and showing how their input changed the outcome (Ch 23)
+
+**Declared affiliation** — saying openly that you represent the product you mention, the baseline of forum conduct (Ch 23)
+
+**Channel scoring grid** — rating each candidate channel 1 to 5 on audience presence, format fit, time required, contact capture and competition, then keeping the top two (Ch 24)
+
+**Discovery, verification, contact** — the three moments through which social brings in local customers; fix the weakest first (Ch 24)
+
+**Found, chosen, remembered** — three stages of the local customer path used to label each planned post (Ch 24)
+
+**Owned channel** — a website or contact list that depends less on platform rules, though email delivery still depends on mail providers (Ch 24)
+
+**Employee voice** — staff writing in their own words about real work, voluntary and guided by short rules on what not to publish (Ch 24)
+
+**Results document** — an editorial plan written around objectives, whose main job is to decide what not to publish (Ch 25)
+
+**Twenty-idea test** — listing about twenty ideas for a candidate pillar; fewer means it is only a label (Ch 25)
+
+**Micro-topic** — a single audience question that one piece of content answers (Ch 25)
+
+**Seasonal layer** — a plan above the annual plan with one main goal, scheduled backwards from the launch date (Ch 25)
+
+**Two-stage approval** — topics and copy approved first, finished visuals one or two weeks before publication, each with a fixed deadline (Ch 25)
+
+**Evergreen base** — content that runs all year and keeps the community active in low season (Ch 25)
+
+**Buying committee** — the several people involved in a business purchase, each needing content for their role (Ch 25)
+
+**Hook line** — the one-line reason to keep watching, written before cutting a clip (Ch 26)
+
+**Relaunch** — a second curiosity point placed where the retention curve drops (Ch 26)
+
+**Packaging** — hook or title, cover, format, invitation to act and publishing time (Ch 26)
+
+**Idea flow** — collect, filter, develop, package; the filter step is most often skipped (Ch 26)
+
+**Dwell time** — how long a reader keeps an update in view, counted in a feed-ranking description dated 2020 (Ch 27)
+
+**Monitoring versus listening** — reacting to what people say versus finding why they say it to inform longer-term decisions (Ch 27)
+
+**Four kinds of negative comment** — fair criticism, misinformation, trolls, harassment or threats (Ch 23)
+
+**Share with a position** — a reshare that adds a sentence on the content, your view and the reason from experience, instead of passing the link along (Ch 28)
+
+**Holding reply** — a fast, short, sober first answer in a public backlash ("we are checking and will update you") given before all facts are known (Ch 28)
+
+**Pattern library** — one row per past post with hook, format, theme, length, day, time and commenters, used to compare top and weak posts (Ch 28)
+
+**Variety insertion** — a recommendation feed deliberately avoiding two consecutive videos with the same sound or creator and occasionally showing content outside stated interests (Ch 29)
+
+**Inferred category** — the topic a system assigns to a video or account from what it covers, not from a menu choice (Ch 29)
+
+**Eligibility for recommendation** — whether a video may be recommended at all; spam, duplicates, dangerous content and videos under review are not (Ch 29)
+
+**Format versus pillar** — a format is a recurring structure with a name; a pillar is the subject area it serves (Ch 29)
+
+**Four trend checks** — safe for the brand, consistent with the voice, personalisable, still current (Ch 29)
+
+**Review window** — judging short-form results over 30 to 90 days, with one variable changed at a time (Ch 29)
+
+**Three account levels** — the account type, the creator payment programmes and the access to live gifts, each with its own rules (Ch 30)
+
+**Qualifying view** — a view that counts toward payment in a programme; paid, repeated, disliked or ad-driven views do not (Ch 30)
+
+**Live appointment** — a live session held in a fixed recurring slot with a fixed reason to attend (Ch 30)
+
+**Three-reading audit** — showcase, content mix and relationship with the audience (Ch 30)
+
+**Platform role** — the single job given to a platform: discovery, conversation or customer service (Ch 31)
+
+**Community management** — monitoring, engaging, moderating and measuring in public spaces, distinct from planning and publishing content (Ch 31)
+
+**Messaging window** — the period after a user's action during which a business may write freely on a messaging platform (Ch 31)
+
+**First commercial document** — the public profile, which a prospect reads before replying to a message or taking a call (Ch 32)
+
+**Stranger test** — asking someone who does not know you what you do and for whom, to check a bio (Ch 32)
+
+**Findable words** — key terms placed in the profile name, first caption line, speech, on-screen text and captions, so search can read them (Ch 32)
+
+**Recipient sentence** — "this video is for [person] who is [situation] and wants [result]", written before filming (Ch 33)
+
+**Five-question card** — who it is for, why they stop, what stays, next action, how you will know it worked (Ch 33)
+
+**Post as a test** — a hypothesis written before publishing and read after the metrics settle (Ch 33)
+
+**Niche by intersection** — the overlap of what you know, what you enjoy and problems an audience wants solved (Ch 33)
+
+**Volume-to-quality switch** — a written rule, set before starting, for when to move from publishing many pieces to deepening what worked (Ch 33)
+
+**Four format checks** — recognisability, repeatability, value for the target and distinctiveness (Ch 34)
+
+**Content-centred creation** — starting from what the viewer wants to learn, with the product as an example inside the topic (Ch 34)
+
+**Three brand stages** — awareness, credibility, conversion content on short-video channels, a vendor planning model (Ch 34)
+
+**Purchase-path content** — discovery, consideration, social proof and conversion content for an online shop, ending in orders as the metric (Ch 34)
+
+**Honest vote** — a community poll whose result will really change the outcome (Ch 34)
+
+**Tension arc** — a story sequence that goes down into the problem and then up to the turn (Ch 22)

@@ -38,6 +38,15 @@ Most designs that "look like a beginner made them" aren't failing on big creativ
 5. Every user action needs a visible response; missing feedback makes a working UI feel broken.
 6. For charts, prioritize an accurate, readable value over visual novelty.
 
+## Recognisable Controls, Look-alikes and Decorative Icons
+**Principle.** Look-alike elements compete with each other, a static element made to look clickable misleads the viewer, and buttons must stay recognisable even in flat design.
+**Moves.**
+- Avoid many coloured boxes of different sizes; reserve button styling for elements that actually act, and give all clickable elements the same treatment.
+- Without shadows keep a rectangular form (rounded corners are fine) and a clear border; making the image, icon and text of a control all clickable enlarges the target.- Ask whether information is lost if an icon is removed; if not, remove it. Where icons are used, place them in lists of similar items on a grid, each paired with a line of text.- Limit colours (roughly two primary and two secondary at most is usability guidance) and never carry meaning by colour alone (ch43).
+**Evidence.** practitioner.
+**Trade-off.** Flat styles vary; test the result with a few people.
+**Does not hold when.** An icon has a universally understood meaning in the platform.
+
 ## Connects To
 - **Ch16**: sketching the full user flow before designing screens is the same discipline recommended there for catching missing states via flow diagrams.
 - **Ch12**: the UX Iceberg's "visual design is only ~10% of the work" reinforces why structural fixes (flow, spacing system, component consistency) matter more than surface polish.

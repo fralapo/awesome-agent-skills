@@ -65,6 +65,25 @@ A single place to check a plan, a vendor proposal or a "trick" against what usua
 5. What happens if the engine's rules change next month?
 6. Who approves anything that reaches a third party?
 
+## 8.5 Further risks from assistant, catalogue and technical work
+| Practice (risk only) | Why it is risky | Safer alternative |
+|---|---|---|
+| Scraping result pages yourself | Breaks provider terms; fragile | An official or licensed data provider, with location, language, device and date recorded (chapter 9). |
+| Publishing machine-drafted titles, descriptions, alternative text or markup unreviewed | They appear in results; markup must match the page; invented facts reach customers | An approval step for every generated field; validate markup, then read the content (chapters 9, 10). |
+| Letting an assistant write internal links | It can invent plausible URLs | An allowed list of real pages and a code check before publishing. |
+| Mass-generating pages from a template with little value | A documented spam risk | Fewer pages, each with unique useful content; review each batch. |
+| Changing dates or text only to look fresh | Treated as a warning sign | Update the real facts (chapter 3). |
+| Padding pages with statistics to look informative | Adds nothing to the answer | Add only details that change the answer. |
+| Marking up content that is invisible or false | Can lead to a manual action; the data is then ignored | Describe only visible content (chapter 5). |
+| Blocking a URL in the crawl file and expecting it to leave the index | Crawlers cannot see a noindex on a blocked URL | Noindex on a fetchable URL (chapters 5, 10). |
+| Full-screen popups on arrival from search | Penalised interstitials | Small dismissible banners; required legal notices are accepted. |
+| Indexed test variants and permanent redirects in tests | Duplicates; confused signals | Canonical to the original and temporary redirects. |
+| Disavowing links before checking manual actions and update dates | Acts on the wrong cause | Check the reports and the timeline first (chapter 6). |
+| Buying paid links without a qualifier | Link-scheme rules | Mark paid links as sponsored, or earn links (chapter 6). |
+| Reacting to an update before it finishes; deleting content as a first response | Acts on noise; loses working pages | Wait at least a week, compare, improve sustainably (chapter 7). |
+
+Platform policies are snapshots dated 2026-12-04: verify the current text.
+
 ## When NOT to Apply
 - This chapter is not a legal review. Use it to **stop and ask**, not as clearance.
 - Practices flagged here as risky are not equally risky in every context; the platform's current rules decide.

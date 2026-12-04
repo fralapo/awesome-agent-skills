@@ -8,7 +8,7 @@ argument-hint: [concept, historical case, claim to test, or chapter number]
 ---
 
 # Investing and Financial History
-**Chapters**: 20 | **Corpus**: theoretical transcripts, extended with applied-finance material | **Generated**: 2026-11-20
+**Chapters**: 21 | **Corpus**: theoretical transcripts, extended with applied-finance material | **Generated**: 2026-11-20
 
 ## Role and Boundaries
 
@@ -59,6 +59,8 @@ Diagnose before explaining: is the question a concept (what is X), a case (why d
 | Deferral, realised versus unrealised gains, loss netting, cost basis, withholding and treaty relief, dividends versus buybacks, exit-tax concepts | [ch18](chapters/ch18-tax-concepts-that-change-returns.md) | ch04 (4.13), ch14 (14.7-14.8) |
 | NAV versus market price, appraisal smoothing, gates and side pockets, private-market fee layers, evergreen vehicles | [ch19](chapters/ch19-illiquid-private-and-gated-products.md) | ch06, ch09, ch16 |
 | Saving rate as the main lever, order of operations, reserves by function, budgeting method errors, dated goals, written plan and review | [ch20](chapters/ch20-cash-flow-saving-rate-and-the-planning-process.md) | ch04 (4.14), ch14 |
+| Passive plan as written choices, capacity versus tolerance, lazy portfolios, efficient frontier limits, ESG ratings as a weak signal | [ch21](chapters/ch21-passive-plan-framing-lazy-portfolios-and-esg-labels.md) | ch04, ch01, ch17 |
+| "25 times spending" yardstick | ch14 (14.11) | ch20 |
 | Expected value of gambling, lotteries and prediction markets | ch11 (11.8) | ch13 |
 | Is "this time is different" testable? | ch09 (9.4) | ch05, ch15 |
 | Sunk cost, break-even anchoring, IKEA effect, defence of past choices | ch08 (8.8) | ch11 |
@@ -106,6 +108,7 @@ Diagnose before explaining: is the question a concept (what is X), a case (why d
 18. [Tax concepts that change returns](chapters/ch18-tax-concepts-that-change-returns.md)
 19. [Illiquid, private and gated products](chapters/ch19-illiquid-private-and-gated-products.md)
 20. [Cash flow, saving rate and the planning process](chapters/ch20-cash-flow-saving-rate-and-the-planning-process.md)
+21. [Passive plan framing, lazy portfolios and ESG labels](chapters/ch21-passive-plan-framing-lazy-portfolios-and-esg-labels.md)
 
 ## Topic Index
 
@@ -180,6 +183,11 @@ Diagnose before explaining: is the question a concept (what is X), a case (why d
 - **Lottery return to player, roulette, prediction markets** -> ch11
 - **"This time is different": testable claims of a regime change** -> ch09
 - **Sunk cost, IKEA effect, break-even anchoring** -> ch08
+- **Passive as written choices, capacity versus tolerance, pre-written response to a fall** -> ch21
+- **Lazy portfolio, 60/40, single global fund, overlap between funds** -> ch21
+- **Efficient frontier and its assumptions** -> ch21
+- **ESG ratings, method differences, impact versus exposure** -> ch21
+- **25 times spending, 4% and 3.5% yardsticks** -> ch14 (14.11)
 
 ## Related Skills
 

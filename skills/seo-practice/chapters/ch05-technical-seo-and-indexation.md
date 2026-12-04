@@ -56,6 +56,39 @@ Confirm that you can control: the crawl file, sitemap, per-page title/descriptio
 ## 5.9 Search Console basics
 Verify the domain property, submit the sitemap, read the coverage/indexing report, URL inspection, performance and the manual actions and security reports. Read monthly for trends; check weekly during projects. Set up analytics with one tag per page, and verify it in a real-time view before trusting reports. See [chapter 7](ch07-measurement-audit-and-reporting.md).
 
+## 5.10 Core Web Vitals: what the platform states
+- **Principle**: Page experience is judged on three metrics at the 75th percentile, separately for mobile and desktop; a page passes only if **all three** are met. **Evidence**: platform-statement (a web-performance reference); thresholds can be revised, so verify the current text before quoting.
+- **Orientation figures**: the platform states largest contentful paint within about 2.5 seconds, interaction to next paint within about 200 milliseconds, and cumulative layout shift up to about 0.1.
+- **Moves**: measure each important page on mobile and desktop with a speed tool and treat a page that misses any one of the three as failing; keep the earlier rule of measuring before and after (5.5). This does not change the reading in 5.5 that the ranking effect is small and contested.
+
+## 5.11 Sitemap as a hint, ownership and domains
+- **Sitemap**: submitting is only a hint; engines may not fetch it and it does not guarantee indexing. Submit, then read the report for last access and errors and monitor page coverage over time. A site in private or password mode cannot be read by crawlers. **Evidence**: primary-source.
+- **Ownership**: verify the site in the search-performance tool **before launch**, so the sitemap can be submitted on the first day; connect the domain only when the site is ready (general).
+- **Extra domains** that do not serve regional targeting should redirect to the main domain, otherwise the same content is reachable at several addresses; keep each regional domain with its own sitemap and its own verification. **Evidence**: platform-statement (read 2026-12-03).
+- **Platform defaults**: confirm what your platform generates automatically (sitemaps, often canonical tags and some markup) by checking a page's source; titles, descriptions and category content remain the owner's job.
+
+## 5.12 Redirects: when they fire
+- **Principle**: Changing the address of an indexed page needs a permanent server-side redirect, and a redirect only fires when the old address no longer shows a valid page. Temporary redirects keep the old address visible, so avoid them for moves. **Evidence**: primary-source.
+- **Moves**: create the permanent redirect from the old to the new address, then **test the old address after saving**. **Risk**: changing an indexed address with no redirect.
+
+## 5.13 Structured data: additions
+- **Principle**: Markup describes what the page shows in a standard vocabulary and makes a rich result **eligible, not guaranteed**. Use JSON-LD where possible, describe only content the user can see, include all required properties and only the recommended ones you can keep accurate, and do not create empty pages to hold markup. Validate before publishing and watch the performance reports afterwards. **Evidence**: platform-statement.
+- **Risk**: marking up invisible or false content can lead to a manual action, after which the data is ignored. Validators check validity, not every violation (spam content is not detected), so review by hand.
+- **Key properties**: for articles, author (name and URL), publication and modification dates in ISO 8601 with a time zone, a headline, and images in several aspect ratios; for a local business, name and address (required) plus recommended items such as coordinates with enough decimals, opening hours, telephone and URL. Choose the most specific type. Required and recommended lists are a snapshot dated 2026-12-04: verify the current text.
+- **Sources disagree**: the sources opened give two different dates for when one question-and-answer rich result stopped being shown, and they could not be reconciled; re-check the current platform document. The gallery of supported types changes.
+- Structured data is **not required** for AI features or to appear in local results; it still helps rich results (see also 5.6 and 5.7).
+
+## 5.14 Interstitials
+- **Principle**: Engines penalise interstitials that cover content right after arrival from search or while scrolling. Interstitials required by law (cookie or age checks) and small, easy-to-close banners are accepted. **Evidence**: platform-statement, as published when read; re-check.
+- **Moves**: avoid full-screen popups on arrival from search; use small dismissible banners; delay sign-up popups until after an interaction.
+
+## 5.15 Test variants and indexing
+- **Principle**: Variants of a page used in a test can affect visibility if indexed as duplicates of the original.
+- **Moves**: point the variant's canonical to the original, and use temporary (302) redirects, not permanent ones, when splitting traffic. **Risk**: indexed duplicates and permanent redirects confuse engines. **Evidence**: practitioner; check the current guidance for the specific setup.
+
+## 5.16 AI search features rest on the same systems
+- **Principle**: Answers generated by AI search features rest on the same indexing, ranking and quality systems as normal results, so the basics come first: make sure pages are indexed and eligible to show a snippet before any AI-specific work, then build topical coverage, content and structure and measure. Clear headings, scannable structure and good images help readers and systems; structured data is not a condition for visibility. **Evidence**: platform-statement, snapshot 2026-12-04. Details: `geo-ai-visibility`.
+
 ## Common Mistakes
 - Forgetting noindex or disallow after launch.
 - Blocking pages in the crawl file *and* expecting them to leave the index.

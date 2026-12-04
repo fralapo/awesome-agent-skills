@@ -41,6 +41,19 @@ Reviews do three jobs: they persuade the person who reads them, they feed promin
 ## 2.7 Monthly routine
 Read new reviews, reply, tag themes (price, delay, quality), and tell the owner which sentences customers repeat. Use those themes as headings and FAQ on the service pages (ch03). Check once a month, as a public viewer, that user-uploaded photos or "facts" on the listing are correct.
 
+## 2.8 What review policy states (snapshot 2026-12-04)
+- **Principle**: Platform policy excludes fake or paid reviews, reviews given in exchange for discounts or goods, and reviews from people with a conflict of interest (current or former staff, consultants, competitors, family members). Requests must not discourage negative reviews, target only satisfied customers, or pressure customers in the shop. Requests may link or use a QR code to the review form.
+- **Moves**: Ask every customer in the same way, with a plain link or QR code and no reward tied to what they write. A common practice, labelled practitioner: a personal request when the job is done, then one message with the link a couple of days later, signed by the owner. Any quoted reply rate is an anecdote.
+- **Removal route**: A review can be removed only if it breaks the rules (not based on a real experience, incentivised, several accounts of one person, conflict of interest). Disliking a review is not a ground. Name the specific violation when flagging; expect several days; removal is not guaranteed. Paying to remove reviews or posting fake ones leads to removal by the platform and can lead to suspension of the account. **Safe alternative**: flag real violations only and answer negative reviews publicly.
+- **Evidence**: platform-statement. **Sources disagree:** one source advises asking "every satisfied customer"; this reads as gating and conflicts with the rule to ask every customer (2.1, 2.2); follow the platform text. Verify the current text before acting.
+
+## 2.9 Reply craft and what consumers say
+- **Principle**: A reply is positive or constructive, professional, brief and relevant; personalised with the customer's name and one detail from the visit; signed; sent quickly. Identical thank-you messages put customers off.
+- **Moves**: For a negative review: acknowledge the problem honestly, apologise where warranted without accepting blame that is not yours, reveal no private data, do not attack the reviewer, move complex cases to phone or email, keep sales language out. Set a rule to reply to every review with a same-day target (ch02.3 sets the working target).
+- **Evidence**: platform-statement for the reply rules. Vendor surveys (US, self-reported, read as risk signals, no figures reproduced) report that many consumers are discouraged by generic replies, expect a reply to every review, and that some want it the same day; that businesses answering all reviews are more likely to be chosen; and that many consumers want recent reviews, a minimum number of reviews and a high rating, with a share of them excluding businesses below a rating threshold before price is compared.
+- **Moves from this**: Plan a steady flow of recent reviews rather than a one-off batch; track average rating and review count next to price.
+- **Does not hold when**: Surveys come from another country or sector; test locally (ch06).
+
 ## Common Mistakes
 - Gating, incentives, staff quotas, kiosk requests at the till.
 - Asking only after good experiences, or choosing who to ask.

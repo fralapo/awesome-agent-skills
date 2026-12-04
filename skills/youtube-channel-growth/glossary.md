@@ -26,4 +26,12 @@
 - **Safe area**: the central region of a banner or thumbnail that stays visible on every device (ch01, ch03).
 - **Pinned comment**: a comment fixed at the top, carrying one action (ch06).
 - **Owned audience**: people you can reach without a platform's permission, such as an email list (ch07).
+- **Claim (copyright)**: a match between an upload and a rights holder's file; the holder may block, monetise or track the piece (ch11).
+- **Feed (podcast)**: the public address apps read to get episodes; never change it without a redirect (ch10).
+- **Format**: a repeatable structure with fixed elements and variable content (ch09).
+- **Loudness target**: a measured level (in LKFS or LUFS) and true-peak ceiling set before encoding audio (ch10).
+- **Peak-end weighting**: people judge an experience mostly by its most intense point and its end; used as an editing heuristic (ch09).
+- **Reverse engineering (content)**: tabulating the hook, structure, length and action of about ten top pieces to find what repeats (ch09).
+- **Trailer (podcast)**: a short episode zero stating promise, audience and how to follow (ch10).
+- **Whole-channel rule**: a monetisation policy applied to the channel as a whole, not to one piece (ch11).
 - **Watch time**: total time viewers spend watching, alongside average duration and retention (ch04).

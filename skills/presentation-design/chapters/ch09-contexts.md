@@ -164,3 +164,38 @@ The principles stay the same in every context: one message per slide, the voice 
 - **Software-house annual showcase (30 min, international clients):** a visible grid derived from the logo with coloured rectangles moving across it, a "zen" logo wall, and feature text on the left with screenshots on the right, using zoom and blur to guide focus.
 - **AI company event:** company growth from 4 to 50+ people animated with the logo's symbols; illustrations for spoken hypotheses; key numbers built from simple shapes.
 - **Art lesson at school:** an artist slide with a portrait seen through a mask cut into a full-slide rectangle filled with a colour sampled from the painting, the image darkened −40%, and Inter + Lora typography.
+
+## Sales Deck, Results Report and Pitch Checks (additions)
+Evidence labels: **practitioner**, **general**. Sales-guide sources are written by tool sellers and sales writers: treat them as checklists, not as proof of conversion. The content sequence of an investor pitch is in `public-speaking-persuasion` ch12; discovery calls and negotiation are in `pricing-and-sales-negotiation`.
+
+### Sales deck (buyer-facing, may be forwarded)
+- **Principle**: A sales deck must be understandable when the seller is not in the room, because complex buyers spend limited time with vendors and circulate materials among people the seller never met.
+- **How it works**: each slide makes sense alone and states its message in a full sentence; the first slide is about the buyer's problem and the people who have it, in the buyer's terms, and the company story comes after.
+- **Moves**:
+  - Order: problem, who has it, its cost, existing options and their limits, what changed, how the solution works, proof that it is better, then price; a concrete next step closes. Write the titles as full sentences first and read them in order; they must tell the story alone.
+  - Why now: ask what is changing in the buyer's sector (rules, technology, competitors), what doing nothing costs, and what competitors are already doing; every claim has a dated source, otherwise it is opinion.
+  - Every claim must survive "how do you know?": list the core claims and find evidence for each, or rewrite or remove them. Quantify the cost of the problem at the buyer's own scale; show quantitative and qualitative proof for each value claim; state the inputs of any return model with an optimistic and a cautious scenario; cite third-party statistics with source and year in the slide note; present a single customer's result as that case, not as a general percentage.
+  - Personalise from discovery: one slide per problem the prospect named, in their words, and nothing more; choose the material from what matters now. Keep a master deck from which tailored versions are made, start from a minimal version, and keep competitor comparisons and edge cases in an appendix.
+  - Show the draft early and let it evolve from real objections: create an appendix slide the second time a question arrives, not the first. Keep the next step small enough to complete quickly.
+  - Weak decks share a short list of mistakes that raise the buyer's effort to justify the choice: features instead of value, self-praise, generic social proof, recycled old content, one deck for every buyer, too much proof, no clear next step, and rebuilding materials by hand each time.
+- **Review (four questions)**: do the titles, read in sequence, tell a story; does every slide have proof; does the buyer understand what they must decide; is there a balance between "we" and "you". Or: does it open with the customer's problem in their words, have an agenda, show value before price, and close with a concrete next step. These are review practices, not validated scores.
+- **Evidence**: practitioner (industry guides; the share-of-time figures in the sources conflict and are not used). The three why-now questions are a working scheme, not a published method.
+- **Trade-off**: a tailored deck takes more time than a standard one.
+- **Does not hold when**: the sales cycle is very short or the product is simple; then fewer slides and no appendix. The structure of a guide written for software sales with a different cycle should be adapted, not copied; an investor-oriented template is not a direct reference.
+- **Risk**: tables overloaded with numbers hide the message. Safe alternative: one message per slide.
+
+### Pitch checks
+- **Principle**: A pitch is a story with a request, built around one core idea.
+- **How it works**: problem someone lives with, why it matters now, the solution, a modest but real proof, and a specific request. If two minutes contain five stories, none will stay.
+- **Moves**: give the deck to an outsider and ask them to repeat in one sentence what you do and who pays; if they cannot, rewrite the first two slides. Read only the titles in sequence: problem, who has it, why now, and only then product screenshots, because an investor decides quickly whether the company fits their thesis. Every number has a source you can show.
+- **Evidence**: practitioner (one community comment for the outsider test; the sourcing rule is general practice).
+- **Trade-off**: the outsider test needs a willing outsider.
+- **Does not hold when**: the audience is a specialist panel that already knows the sector.
+
+### Results report to stakeholders
+- **Principle**: Presenting results means translating the report into a decision for a specific audience, and that audience decides the content.
+- **How it works**: start from the question: what must this audience decide? Finance looks at costs, revenue and return; sales at contacts and requests; communications at reach and content; sponsors at visibility and feedback.
+- **Moves**: open with a one-page summary of the three key results against the objectives; then the event story, budget, feedback and learnings; finally next steps with precise requests for funds, dates or people. If an objective was missed, say so at once and explain the probable cause. Prefer a defensible estimate to an inflated one. Keep the slides few, with one number each.
+- **Evidence**: general.
+- **Trade-off**: some audiences get a tailored version of the same report.
+- **Does not hold when**: the report is a formal document with a fixed template; then follow the template.

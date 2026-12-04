@@ -51,6 +51,12 @@ Verify the business and the site on the second major search platform and on map 
 ## 6.9 What a good report contains
 Baseline; what changed and when; map coverage per service; Search Console queries and clicks for the service pages; calls and forms; reviews (count, average, response time, themes); next actions; caveats (what could not be measured). Show conversions before positions. Use ranges for volumes, the most conservative estimate, and say plainly what is unknown.
 
+## 6.10 Reading competitors and direct actions
+- **Competitor listings**: Compare the top listings in the category and area on completeness, review count and score, photos and hours. Recurring complaints in competitors' reviews (waiting time, closed hours, a missing service) are opportunities. An AI assistant can summarise review themes; check a sample against the originals.
+- **Direct actions**: Count messages, calls, bookings and direction requests from the listing and from social profiles, and log "how did you find us?" answers (ch08). Do not attribute these to rank without the dated baseline (6.8).
+- **Query types**: Test explicit queries (town named) and implicit ones ("near me") as in 6.2; the device location drives the second.
+- **Evidence**: practitioner and platform-statement (query types). Decision rule: if the first check shows the client trails on completeness, fix that before spending on anything else.
+
 ## Common Mistakes
 - Judging success from one keyword, one point or one day.
 - Treating average position as the answer.

@@ -1,6 +1,6 @@
 ---
 name: pricing-and-sales-negotiation
-description: "Pricing, quoting, selling and negotiating for freelancers, designers and small studios. Use whenever the user needs to price a project, quote or bid a job, build a proposal, raise rates, answer a discount request or 'too expensive', handle a low or missing budget, run a discovery or first call, qualify a lead, choose between hourly, day-rate, fixed-fee, package or value-based pricing, present three options, anchor a number, package a productised offer or retainer, niche down, cut scope creep with change orders, say no or fire a bad-fit client, or close a reluctant prospect. Covers value-based pricing math, bottom-up cost bids with markup and profit, price brackets and option ladders, discovery question frames, the embrace-and-pivot objection method, concession rules and red flags. Use it for any money-and-client conversation in a design practice, even if the user never says 'pricing'. Works with freelance-designer-ops, public-speaking-persuasion, marketing-mba and creative-director."
+description: "Pricing, quoting, selling and negotiating for freelancers, designers and small studios. Use to price a project, quote or bid, build a proposal, raise rates, answer a discount request or 'too expensive', handle a low budget, run a discovery or cold call, qualify a lead, choose hourly, day-rate, fixed, package, subscription or value-based pricing, present three options, anchor a number, price usage rights, check discount margins, test a price, set a launch price, announce a price rise, map a buying group, classify objections, close honestly, package an offer or retainer, cut scope creep, refuse a bad-fit client, or measure a sales process. Works with freelance-designer-ops, public-speaking-persuasion, marketing-mba and creative-director; pipeline, CRM and sequences go to lead-generation-and-crm; finding clients to client-acquisition-and-service-offers."
 allowed-tools:
   - Read
   - Grep
@@ -8,7 +8,7 @@ argument-hint: [situation, topic, or chapter number]
 ---
 
 # Pricing and Sales Negotiation
-**Chapters**: 12 | **Corpus**: ~100 theory notes on pricing, bidding, discovery, negotiation and positioning for creative freelancers and small studios | **Generated**: 2026-11-06
+**Chapters**: 23 | **Corpus**: ~100 theory notes on pricing, bidding, discovery, negotiation and positioning for creative freelancers and small studios, extended 2026-12-04 (part 1) with margin arithmetic, willingness-to-pay research, subscription and tier design, B2B deal progress and usage-rights deals, and (part 2) with call openers, discovery craft, objection types and closing, pricing strategy, payment models and price announcements, and a repeatable sales process | **Generated**: 2026-11-06
 
 ## Role and Boundaries
 
@@ -42,6 +42,17 @@ Pick the row that matches the situation, read the chapter, then adapt. Always **
 | Create a package, productised service, guarantee or retainer | ch11 | ch04 (tiers), ch08 (bonuses) |
 | Raise rates, decline a client, firing, referral | ch12 | ch05 (MLE), ch08 |
 | Closing a reluctant prospect | ch06 + ch11 (risk reversal) | ch08 |
+| "What does a discount really cost me?", minimum rate, effective rate, price-rise break-even | ch13 | ch12, ch08 |
+| Find out what clients would pay, run a price test, doubt about anchoring or decoys | ch14 | ch04, ch01 |
+| Subscription, usage-based or tiered offer; free trial; upsell | ch15 | ch11, ch14 |
+| Business deal with several stakeholders, champion, stalled deal, next steps | ch16 | ch05, ch06 |
+| Usage rights, licences, exclusivity, itemised quote, client conflict | ch17 | ch09, ch07 |
+| First call, cold or warm call, opener, gatekeeper, "send me an email" | ch18 | ch16, ch06 |
+| Run or review a discovery call: talk share, depth, listening, what to hold back, lost deal | ch19 | ch05, ch16 |
+| Tell the value story, classify an objection, close honestly, follow up, build a case study | ch20 | ch08, ch06, ch16 |
+| Choose a launch price, skimming or penetration, elasticity, price sensitivity, value map | ch21 | ch01, ch14, ch15 |
+| One-off versus recurring, annual plan, lifetime offer, plan design, announce a rise or a reduction | ch22 | ch13, ch12, ch15 |
+| Sales numbers, stage conversion, replicable process, before scaling | ch23 | ch20, `lead-generation-and-crm` |
 | Quick lookup | [cheatsheet.md](cheatsheet.md), [patterns.md](patterns.md), [glossary.md](glossary.md) | |
 
 ## The Core Principles (recurrence order)
@@ -73,6 +84,17 @@ Pick the row that matches the situation, read the chapter, then adapt. Always **
 | [ch10](chapters/ch10-positioning-niche-and-getting-found.md) | Positioning, Niche and Getting Found | room and distance tests, escaping commodity, ERRC, funnel, referrals |
 | [ch11](chapters/ch11-packaging-offers-and-retainers.md) | Packaging, Productised Offers and Retainers | offer design sequence, tension map, tiers, guarantees, sprint package |
 | [ch12](chapters/ch12-raising-rates-client-mix-and-red-flags.md) | Raising Rates, Client Mix and Red Flags | rule of three, price as a filter, 80/20 client mix, capacity check, red-flag table, referral and exit |
+| [ch13](chapters/ch13-margin-arithmetic-and-discount-economics.md) | Margin Arithmetic, Discounts and Price Changes | minimum rate, effective rate, contribution after discount, volume needed, tolerable loss on a rise, planned and honest discounts |
+| [ch14](chapters/ch14-willingness-to-pay-and-price-tests.md) | Measuring Willingness to Pay and Testing Prices | four-question method, acceptable-price range, price tests, reference points and decoys with caveats |
+| [ch15](chapters/ch15-subscription-usage-and-tier-design.md) | Subscription, Usage and Tier Design | price metric, usage versus flat, free tier and trials, tiers and versioning, value ladder, upsell and cross-sell |
+| [ch16](chapters/ch16-buying-groups-discovery-depth-and-deal-progress.md) | Buying Groups, Discovery Depth and Deal Progress | opportunity test, four question kinds, pain test, demo, champion, mutual action plan, price timing, high-ticket funnel |
+| [ch17](chapters/ch17-quotes-usage-rights-and-multi-issue-deals.md) | Quotes, Usage Rights and Multi-Issue Deals | variables traded together, usage rights, itemise scope not hours, maintenance plan, objective criteria, client crisis |
+| [ch18](chapters/ch18-calls-openers-and-first-contact.md) | Calls, Openers and First-Contact Conversations | stated reason, five-part call, opening objections, gatekeepers, warm over cold |
+| [ch19](chapters/ch19-discovery-craft-and-call-review.md) | Discovery Craft and Call Review | questions not speech, talk share, depth, echo and label, weak-call list, what versus how, lost-deal review |
+| [ch20](chapters/ch20-value-story-objection-types-closing-and-proof.md) | The Value Story, Objection Types, Closing and Proof | four value positions, feature-benefit-result-proof, four objection types, honest close, follow-up, case studies |
+| [ch21](chapters/ch21-pricing-strategy-position-launch-and-elasticity.md) | Pricing Strategy: Position, Launch and Elasticity | floor and ceiling, skimming, penetration, aligned band, elasticity, sensitivity, perceived value map, versions |
+| [ch22](chapters/ch22-payment-models-plans-and-price-announcements.md) | Payment Models, Plans and Price Announcements | one-off versus recurring, annual and lifetime, plan measures, price-rise notice, reference price, discount pacing |
+| [ch23](chapters/ch23-sales-as-a-repeatable-process.md) | Sales as a Repeatable Process | outbound order, win rate and velocity, stage diagnosis, before scaling, handover |
 
 ## Topic Index
 
@@ -98,12 +120,34 @@ Pick the row that matches the situation, read the chapter, then adapt. Always **
 - **Red flags, firing a client** → ch12
 - **Retainers, trials** → ch11
 - **Value-based pricing** → ch01
+- **Minimum rate, effective rate, delivery margin** → ch13, ch03
+- **Discount maths, planned discounts, bundles** → ch13, ch08
+- **Price-rise break-even, acceptance-rate test** → ch13, ch12
+- **Willingness to pay, four-question method, price tests** → ch14
+- **Anchoring and decoy: evidence caveats** → ch14, ch04
+- **Price metric, usage-based, hybrid, free trial, freemium, value ladder, upsell** → ch15
+- **Buying group, champion, mutual action plan, next step owner** → ch16
+- **Opportunity test, pain-point test, real urgency, when to name the price** → ch16
+- **High-ticket application funnel, proof before volume** → ch16
+- **Usage rights, licence scope, exclusivity, itemised quote, maintenance plan** → ch17
+- **Positions versus interests, client crisis, door-in-the-face** → ch17, ch09
+- **Cold call, opener, gatekeeper, warm versus cold** → ch18
+- **Talk share, open questions, depth of pain, echo and label, weak discovery, what versus how** → ch19
+- **Value proposition positions, feature-benefit-result-proof, insight** → ch20
+- **Objection types (budget, authority, need, timing), objection log** → ch20, ch08
+- **Closing, follow-up, contract path, case studies** → ch20, ch06
+- **Skimming, penetration, aligned price band, elasticity, price sensitivity** → ch21
+- **Perceived value map, three fractions of value, versions at different prices** → ch21, ch14
+- **One-off versus recurring, annual plan, lifetime offer, packaging measures** → ch22
+- **Price-rise notice, reference price for reductions, discount pacing** → ch22, ch13
+- **Win rate, pipeline velocity, stage diagnosis, scaling conditions, handover** → ch23
 
 ## Related Skills
 
 - `freelance-designer-ops`: operating the practice (Notion CRM pipeline, hour tracker, scoping time); acquisition routes, onboarding and contract routine, presenting and handling rejection (ch05 to ch07).
 - `public-speaking-persuasion`: objection psychology (ch10), sales pitching (ch12), calls to action (ch13), cognitive biases (ch05).
 - `marketing-mba`: pricing strategy (ch03), positioning (ch02), sales pipeline and principled negotiation (ch07).
+- `lead-generation-and-crm`: pipeline stages, outreach channels and sequences, exit conditions, the CRM record, sales roles and enablement (ch18 and ch23 cover only the call and the numbers); `client-acquisition-and-service-offers`: finding clients, audits, outreach, onboarding; `conversion-and-paid-growth`: shop promotions, funnels and checkout; `behavior-and-decision-science`: research behind anchoring, framing and decoys.
 - `creative-director`, `art-director`, `graphic-designer`, `ux-ui-expert`, `presentation-design`: the work being sold.
 
 ## Scope & Limits

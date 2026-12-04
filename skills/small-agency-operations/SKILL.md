@@ -1,6 +1,6 @@
 ---
 name: small-agency-operations
-description: "Practical theory for running and growing a small marketing, design or digital agency with a team: hiring and evaluating people (role outcomes, work samples, structured references), delegation and documented processes, culture, values and accountability, community and small events as an acquisition channel, podcasts and founder-led content (with cautions), growth, margins, client retention, pricing models and acquisitions or mergers of small agencies, and a list of common mistakes with a diagnosis table. Use when the user owns, manages or advises a small agency, plans its first hires, wants to leave day-to-day delivery, asks how to build a community or events channel, or weighs buying another agency. Labels practitioner consensus versus positions and flags unverified figures. Gives no legal, tax, employment or financial advice."
+description: "Practical theory for running and growing a small marketing, design or digital agency with a team: hiring and evaluating people, delegation and documented processes, culture and accountability, community and events as a channel, founder-led content (with cautions), growth, margins and acquisitions, plus client operations: onboarding, written scope and change control, approvals, access by role, deliverable handover, remote asynchronous communication, appointment booking flows, quotes, contracts and usage rights (dated Italy/EU outline), retainers, capacity arithmetic, retention and referrals, and a diagnosis table. Use when the user owns, manages or advises a small agency, plans hires, wants to stop scope creep, set client terms, or weighs buying an agency. Labels evidence levels and flags unverified figures. Gives no legal, tax, employment or financial advice; solo practice goes to freelance-designer-ops."
 allowed-tools:
   - Read
   - Grep
@@ -8,7 +8,7 @@ argument-hint: [situation, topic, or chapter number]
 ---
 
 # Small Agency Operations
-**Chapters**: 7 | **Corpus**: practitioner notes on running, staffing and growing small agencies | **Generated**: 2026-11-30
+**Chapters**: 11 | **Corpus**: practitioner notes on running, staffing and growing small agencies | **Generated**: 2026-11-30
 
 ## Role and Boundaries
 
@@ -49,6 +49,10 @@ Diagnose first: team size, share of revenue from the largest client, margin per 
 | Margin falling, clients leaving, plan for growth | ch06 | ch02, `pricing-and-sales-negotiation` |
 | Consider buying or merging with an agency | ch06 section 6.8 and 6.9 | professional advice |
 | Something is wrong and the cause is unclear | ch07 | the chapter it points to |
+| New client, scope creep, approvals, change requests | ch08 | ch10, ch09 |
+| Client accounts, access, handover, remote or asynchronous work, booking flow | ch09 | ch08 |
+| Quote, contract, usage rights, creator content (Italy/EU, dated) | ch10 | professional advice |
+| Revenue goal versus hours, retainers, margin leaks, retention, referrals | ch11 | ch06 |
 | Quick lookup | [cheatsheet.md](cheatsheet.md), [glossary.md](glossary.md) | |
 
 ## The Core Principles (recurrence order)
@@ -74,7 +78,11 @@ Diagnose first: team size, share of revenue from the largest client, margin per 
 | [ch04](chapters/ch04-community-and-events-as-a-channel.md) | Community and Events as an Acquisition Channel | give before asking, small dinners, webinars, peer groups, moderators, referrals, risks |
 | [ch05](chapters/ch05-podcasts-and-founder-led-content.md) | Podcasts and Founder-Led Content (Use With Caution) | purpose first, long horizon, niche, repurposing, revenue models, consent and client boundaries |
 | [ch06](chapters/ch06-growth-margins-and-acquisitions.md) | Growth, Margins and Acquisitions | cash first, growth ladder, margin, retention, specialisation, buy versus build, due-diligence checklist |
-| [ch07](chapters/ch07-common-mistakes-and-diagnosis.md) | Common Mistakes and Diagnosis | symptom table, recurring errors, reading advice critically, quarterly review, stuck-agency reset |
+| [ch07](chapters/ch07-common-mistakes-and-diagnosis.md) | Common Mistakes and Diagnosis | symptom table, recurring errors, reading advice critically, quarterly review, stuck-agency reset, reading case studies |
+| [ch08](chapters/ch08-client-onboarding-scope-and-change-control.md) | Client Onboarding, Scope and Change Control | onboarding sequence, brief, one approver, review rounds, scope-creep causes, change request, gift versus default |
+| [ch09](chapters/ch09-client-delivery-access-and-remote-communication.md) | Client Delivery, Access, Handover and Remote Communication | space per client, role-based access, locked deliverables, social production stages, site handover, asynchronous default, booking flow |
+| [ch10](chapters/ch10-quotes-contracts-and-usage-rights.md) | Quotes, Contracts and Usage Rights (dated Italy/EU) | quote contents, offer and acceptance, determinable object, withdrawal, rights chain, creator sourcing, partner terms |
+| [ch11](chapters/ch11-capacity-unit-economics-and-retention.md) | Capacity, Unit Economics and Client Retention | goal-to-hours arithmetic, hourly-cost denominator, margin leaks, retainers, concentration, monthly report, reactivation, referrals |
 
 ## Topic Index
 
@@ -89,10 +97,15 @@ Diagnose first: team size, share of revenue from the largest client, margin per 
 - **Podcast, newsletter, founder voice, sponsors** -> ch05
 - **Quarterly review, diagnosis table** -> ch07
 - **Values, feedback, exits, partner vesting** -> ch03
+- **Scope creep, change request, review rounds, approver** -> ch08
+- **Client access, passwords, handover, deliverables, async, double booking** -> ch09
+- **Quote, contract, withdrawal, usage rights, creator content, referral terms** -> ch10
+- **Hourly cost, effective rate, retainer, capacity, reactivation, referrals** -> ch11
 
 ## Related Skills
 
-- `freelance-designer-ops`: the solo practitioner's version (clients, time, first delegation).
+- `freelance-designer-ops`: the solo practitioner's version (clients, time, first delegation, portfolio, minimum rate).
+- `client-acquisition-and-service-offers`, `management-and-leadership`: offers and finding clients; leading and managing people.
 - `software-engineering-practice`: careers, hiring from the candidate's side, independent work and businesses.
 - `workshop-facilitation`: running offsites, peer-group sessions and reviews.
 - `pricing-and-sales-negotiation`, `marketing-mba`, `brand-strategy-storytelling`, `social-algorithm`, `public-speaking-persuasion`, `geo-ai-visibility`: sales, market, brand and channel mechanics.

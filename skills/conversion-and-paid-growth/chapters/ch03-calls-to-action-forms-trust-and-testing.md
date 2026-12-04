@@ -52,6 +52,35 @@ A call to action (CTA) converts when the **value looks high, the risk looks low,
 - **Evidence**: Practitioner consensus.
 - **Hand-off**: `ux-ui-expert` ch27 (recruiting and running sessions) and ch08.
 
+## 3.7 Reviews and the doubts they answer
+- **Principle**: Reviews answer a buyer's doubt before the sales conversation starts, and the effect is larger when the perceived risk of buying is high.
+- **Moves**: Read your own and competitors' reviews to find the doubts (price doubts ask whether it is worth it; reliability doubts ask whether it arrives on time) and write pages and messages that answer them. Reply to negative reviews too: it shows someone is listening. A very high average can look less credible than a slightly lower one, so a perfect score is not the goal; keep reviews authentic and negative ones visible with a reply.
+- **Evidence**: primary-source for the effect and the rating band; the study concerns online retail products, so use it as an indication for services.
+- **Sources disagree:** the primary study places the highest purchase likelihood between about 4.0 and 4.7 stars, while a secondary summary reports a narrower band of 4.2 to 4.5. Treat the band as rough.
+
+## 3.8 Incentives, scarcity and trust signals must be real
+- **Principle**: An incentive works when it reduces an anxiety or adds a real benefit; a scarcity message works only if the limit is real. Trust signals (reviews, order counts, guarantees, shipping) must be real, dated and sourced.
+- **Moves**: Name the anxiety the offer removes (cost, risk, effort) before adding a bonus. If a limit is stated, make it true and checkable. Read counts from the real data source, show date and origin, keep the source for audit. Scripts that write to the page can flicker and break after a theme change: check after each update.
+- **Evidence**: general.
+- **Risk**: Simulated counters and fake "recent purchase" messages. *Safe alternative*: real data or none. **Regulated topic** (consumer protection, Italy/EU, snapshot 2026-12-04): rules on unfair commercial practices prohibit misleading information and aggressive techniques; the details on fake reviews and urgency messages were not checked here; verify the current text.
+
+## 3.9 Exit-intent pop-ups
+- **Principle**: Exit-intent detection depends on the device. On desktop it watches the pointer moving toward browser controls; on mobile it relies on fast upward scrolling, inactivity or the back button, which are noisier signals.
+- **Moves**: Show it on high-intent pages (cart, checkout, pricing) and only after obvious usability problems are fixed. Give the close button the same visual weight as the offer, keep touch targets at least 44 by 44 pixels, allow one per session, test with the keyboard, and measure views and closes with events.
+- **Evidence**: practitioner; vendor figures are not reproduced.
+- **Does not hold when**: The pop-up collects an email without valid consent; consent is a regulated topic (data protection, Italy/EU, snapshot 2026-12-04): verify the current text.
+- **Hand-off**: Experiment design for any of these is in [ch10](ch10-experiment-design-and-statistics.md).
+
+## 3.10 Button cues, labels and layout laws
+- **Principle**: An element looks clickable only when it shows the familiar cues of a button, so non-clickable elements must not borrow them; a call to action works with one clear button, a short specific label and the same label for the same action everywhere.
+- **Moves**:
+  - Keep at least one cue (a rectangular shape, preferably with rounded corners, perhaps a thin border) even in flat design; use a colour that stands apart from the rest of the palette and keeps the contrast the button text needs.
+  - Label: two to four words with a verb that states what happens; avoid unclear wordplay and a bare "OK". Place it where the eye ends naturally (usually bottom or right), with white space around it and enough size to be the second point of entry after the title. In a single post or banner use one button: several equal options compete and none wins.
+  - Two usability laws serve as layout checks, not guarantees: more choices slow decisions, and targets that are larger and closer are faster to reach. Reduce competing choices and give the main action a large, near target. The laws are summaries from a UX compendium: verify them against the original research before relying on them.
+  - Recall check: show the graphic or page to one or two people from the target audience for about five seconds and ask what they remember; if it is not the intended message, the hierarchy is not working however attractive it looks ([ch02](ch02-offer-clarity-and-landing-page-structure.md) 2.1).
+- **Evidence**: practitioner for cues, label and placement (interface practice; test with the real audience); general for the laws; the five-second check is a small-sample practical test, not statistics. In static graphics a button is only a simulation of an action.
+- **Risk**: Giving button styling to a title or decorative element, or link styling to plain body text, makes users try to click it. *Safe alternative*: reserve button and link styling for real actions and links, and create emphasis through size or weight.
+
 ## Common Mistakes
 - "Contact us" or "learn more" as the only action.
 - A CTA only in the footer.

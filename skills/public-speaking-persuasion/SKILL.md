@@ -1,6 +1,6 @@
 ---
 name: public-speaking-persuasion
-description: "Public speaking and persuasion: persuasion fundamentals, storytelling and attention, argumentation and logical fallacies, cognitive biases, voice and delivery, speech structure and openings, stage anxiety, audience analysis, objection handling, persuasive writing, sales pitching, calls to action, leadership communication and client conversations. Use when the user prepares a speech, talk, pitch or presentation script, wants to open or close strongly, needs to handle objections or a hostile audience, asks how to persuade someone, wants a text or argument checked for fallacies or bias, is nervous about speaking, or prepares questions for a client conversation."
+description: "Public speaking and persuasion: persuasion fundamentals, storytelling and attention, argumentation and logical fallacies, cognitive biases, voice and delivery, speech structure and openings, stage anxiety, audience analysis, objection handling, persuasive writing, sales pitching, calls to action, leadership communication, client conversations, rehearsal, Q&A and tough questions, interviews, video calls and spoken English for work. Use when the user prepares a speech, talk, pitch or presentation script, wants to open or close strongly, needs to handle objections or a hostile audience, asks how to persuade someone, wants a text or argument checked for fallacies or bias, is nervous about speaking, rehearses or reviews a talk, answers audience questions, speaks on video, or prepares for a client conversation. Slides: presentation-design; interviews as job search: career-and-job-search."
 allowed-tools:
   - Read
   - Grep
@@ -8,7 +8,7 @@ argument-hint: [topic, framework name, or chapter number]
 ---
 
 # Public Speaking & Persuasion
-**Chapters**: 16 | **Generated**: 2026-07-15
+**Chapters**: 21 | **Generated**: 2026-07-15 | **Extended**: 2026-12-04 (ch17-ch21)
 
 ## How to Use This Skill
 
@@ -45,6 +45,12 @@ When you ask about a topic not covered in Core Frameworks below, I will read the
 
 **Criticism is answered with a sequence, not a defence.** Pause, find common ground, concede the true part, move to a principle, show evidence (ch16). Give feedback privately, about behaviour, tied to the person's aspiration; learn the pressure patterns of influence as warning signs, not as tools.
 
+**Delivery is rehearsed in steps and reviewed once (ch17-ch18).** Short recorded sessions over weeks beat one long run; memorise the opening and the structure, not every sentence; test any pre-speech routine in two rehearsals. After the talk, write three things that worked and three to improve, then choose one dated improvement. Pause before hard answers, correct a slip in one sentence without apologising, and end on one idea plus one action, not on "questions?".
+
+**Questions are met with techniques chosen in advance (ch19).** Anticipate, pause, restate, answer in a short structure (point, reason, example), and say "I don't know" with a follow-up commitment. Restating used only to dodge reads as evasion. Hosts listen more than they talk; guests prepare examples, not answers. Write for the ear: short sentences, signposts, one call to action.
+
+**Video and spoken English (ch20-ch21).** On camera the lens is the eye, pauses need a visual signal, and a short fixed technical checklist beats more equipment. Build low-effort participation before open questions. In business English the aim is to be understood the first time: prepare phrase sets per situation and practise a few high-impact sounds.
+
 **Closing requires emotion, not just logic.** Every close is **Direct** (name the action) or **Indirect** (dramatize the cost of inaction) — pick one. Logic produces agreement; emotion produces commitment. Make inaction structurally harder than acting (**Institutional Yes**).
 
 ---
@@ -69,6 +75,11 @@ When you ask about a topic not covered in Core Frameworks below, I will read the
 | [ch14](chapters/ch14-leadership-communication.md) | Leadership Communication & Mentoring | 4 Steps to Great Communication, Mentee Onboarding Structure |
 | [ch15](chapters/ch15-client-conversations-questions-pacing.md) | Client Conversations: Questions, Pacing and Fit | Fit-Assessment Frame, PROACT, Good-Question Rules, 3-Lesson Confidence Sequence |
 | [ch16](chapters/ch16-criticism-feedback-and-reading-influence.md) | Handling Criticism, Giving Feedback and Reading Influence | Hostile-challenge sequence, constructive-feedback moves, 7-step persuasive presentation, trust inversion, defensive catalogue of influence techniques |
+| [ch17](chapters/ch17-rehearsal-routines-and-review.md) | Rehearsal, Pre-Talk Routines and Post-Talk Review | Stepwise rehearsal, what to memorise, outward purpose lines, pre-speech routine, two-step debrief |
+| [ch18](chapters/ch18-delivery-cues-pace-pauses-and-closing.md) | Delivery Cues: Pace, Pauses, Fillers, Gaze, Slips and the Close | Pause use, filler counting, rising endings, gaze, pratfall effect, closing sequence, delivery myths |
+| [ch19](chapters/ch19-questions-answers-interviews-and-audio-scripts.md) | Q&A, Tough Questions, Interviews and Scripts for the Ear | Tough-question techniques, "I don't know", guest and host roles, scripts for the ear |
+| [ch20](chapters/ch20-video-calls-and-remote-speaking.md) | Speaking on Video Calls, Audio-Only and Remote Audiences | Lens gaze, before/during/after, technical checklist, audio-only, low-effort participation |
+| [ch21](chapters/ch21-spoken-english-for-work.md) | Spoken English for Work | Intelligibility goal, high-impact sounds, stress and rhythm, phrase sets, repair phrases |
 
 ## Topic Index
 
@@ -106,6 +117,19 @@ When you ask about a topic not covered in Core Frameworks below, I will read the
 - **Storytelling for attention/social** → ch03
 - **Story-first opening, introverts** → ch07, ch02
 - **Video / tutorial structure** → ch07 (Overview-Steps-Outro)
+- **Rehearsal / practice schedule** → ch17, ch06
+- **Pre-speech routine** → ch17
+- **Debrief / feedback after a talk** → ch17
+- **Pace, pauses, fillers, uptalk** → ch18, ch06
+- **Eye contact, gestures** → ch18
+- **Blank mind, small errors, pratfall effect** → ch18
+- **Closing a talk** → ch18, ch13
+- **Q&A / tough questions / "I don't know"** → ch19, ch10, ch16
+- **Interviews (guest, host, podcast)** → ch19 (job interviews: `career-and-job-search`)
+- **Writing for the ear / scripts** → ch19, ch11
+- **Video calls / camera / technical setup** → ch20
+- **Audio-only calls** → ch20
+- **Business English / pronunciation / phrase sets** → ch21
 
 ## Supporting Files
 
@@ -117,4 +141,4 @@ When you ask about a topic not covered in Core Frameworks below, I will read the
 
 ## Scope & Limits
 
-This skill covers persuasion theory, storytelling, argumentation, cognitive bias, public speaking delivery, and sales/leadership communication only. For hands-on execution (writing an actual speech, running a live pitch), combine with project context. For topics beyond this corpus, ask the agent directly. For presenting design work to clients see `presentation-design` ch12. For pricing, bids, discount requests and sales calls for freelance or studio work, use `pricing-and-sales-negotiation`. Giving clear exercise instructions and managing a room: `workshop-facilitation` ch03.
+This skill covers persuasion theory, storytelling, argumentation, cognitive bias, public speaking delivery, and sales/leadership communication only. For hands-on execution (writing an actual speech, running a live pitch), combine with project context. For topics beyond this corpus, ask the agent directly. For presenting design work to clients see `presentation-design` ch12. For pricing, bids, discount requests and sales calls for freelance or studio work, use `pricing-and-sales-negotiation`. Giving clear exercise instructions and managing a room: `workshop-facilitation` ch03. Slide design and deck sequences: `presentation-design`. Job interviews as a search for work: `career-and-job-search`.

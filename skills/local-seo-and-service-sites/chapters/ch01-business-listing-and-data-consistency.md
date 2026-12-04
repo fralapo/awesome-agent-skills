@@ -44,6 +44,18 @@ For most local searches the map pack and the business listing come first, and th
 - **Moves**: Build a master record (exact strings, one canonical phone, one canonical URL form). Audit by search: list every place the business appears and compare each field. The link on the listing must point to the indexed version of the domain (with or without `www`, secure or not), not to a redirecting variant.
 - **Does not hold when**: Two real locations legitimately differ; then each has its own record.
 
+## 1.8 What platforms state about local ranking and the listing (snapshot 2026-12-04)
+- **Principle**: Platform documentation names three ranking factors (relevance, distance, prominence) and states that a better local position cannot be requested or bought. Prominence includes links from other sites and the number and score of reviews. Weights are not published.
+- **Moves**: Put effort into a complete, accurate listing, genuine reviews and a clear site; refuse any paid promise of placement (ch07). Local queries are **explicit** (a town or neighbourhood is named) or **implicit** ("near me", where the device supplies the location): check both (ch06). Keep the description factual (what, for whom, where): descriptions must not contain links, promotions, prices or sales language. Keep regular and special hours, attributes (parking, Wi-Fi), photos of the outside and of the work, and answered reviews up to date. Listing changes are reviewed before they appear, so allow time. Third parties can suggest edits that change the data: check monthly, as for a shop window, and correct what was not made by the business.
+- **Evidence**: platform-statement for the factors, the no-purchase rule and the description rules; practitioner for the monthly routine. Practitioners also say that, when a map block appears, the profile weighs more than organic results for that query, and that completeness, activity, reviews and proximity outweigh keywords in the description: both are opinions, any percentage is **Unverified**. Reviews, photos, links and verified hours correlate with better positions; this is correlation, not proven cause, so none moves a position alone.
+- **Does not hold when**: The platform changes its documentation; read the current text and verify before acting.
+
+## 1.9 What NAP errors are worth
+- **Principle**: Check the usual errors: a wrong digit in the postcode or phone, old data after a move, mistakes introduced by third parties, a missing element. Formatting differences such as abbreviations matter less, because engines recognise equivalents.
+- **Moves**: Fix the source data first, then the listings that copy it. Keep NAP consistency as low-cost hygiene, not as a ranking lever on its own.
+- **Evidence**: vendor-benchmark. **Sources disagree:** one vendor study places citation consistency among the top local factors in specialist surveys, while other practitioners report that its weight has declined; no independent experiment isolated the effect. See also ch04.2 (Contested).
+- **Also**: Old promotions and dormant or impostor accounts that use the name make a business look abandoned; remove expired material and verify ownership where the platform allows (ch08).
+
 ## Common Mistakes
 - One generic listing with one category and no services.
 - Services on the listing with no matching page on the site (ch03).

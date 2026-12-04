@@ -118,3 +118,13 @@ A good deck is built from a small set of recurring slide types, each with one jo
 - **Brand with a strong personality:** each section divider has its own background colour, slow looping geometric shapes and a mascot that enters from the bottom with a simple animation. Content slides stay on a single darker colour.
 - **Corporate event template rejected:** a heavy photo footer, only three layouts, and white titles with black shadows on white. The fix: a light footer and multiple content layouts.
 - **Partner slide:** logos of mixed shapes and colours placed in equal white rounded boxes and converted to monochrome; the slide reads as ordered at a glance.
+
+## The Closing Slide During Questions (addition)
+Evidence labels: **platform-statement**, **practitioner**.
+- **Principle**: The final slide stays on screen during questions, so it must state one clear action and remain readable.
+- **How it works**: it doubles as the backup slide for the question period, so it uses the same text size and style as the rest of the deck, with the cover's look to close the loop.
+- **Moves**: replace a bare "Thank you" with the requested action in one sentence, plus one main contact. Use descriptive link text rather than "click here", since the slide may be sent as a PDF; if a QR code is added, print its address beside it. Keep backup slides after the closing for questions you can foresee, and know how to jump to them (see chapter 1).
+- **Evidence**: platform-statement for link and QR guidance; practitioner for the backup-slide habit.
+- **Trade-off**: a closing slide with an action is less ceremonial than a thank-you.
+- **Does not hold when**: the context calls for a quiet close (school, ceremony); then a plain "Thank you" is acceptable, as above.
+- **Risk**: financial figures copied onto the closing slide from an unapproved draft. Safe alternative: check every figure against the approved version before presenting.

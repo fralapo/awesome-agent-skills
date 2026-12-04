@@ -64,6 +64,22 @@ Paid traffic is arithmetic before it is creativity. Decide the **maximum accepta
 ## 6.10 Agency or in-house
 - **Position**: Use an agency to test channels; hire in-house only for channels already proven and with the total cost computed (salary, tools, management time). Prerequisites for any engagement: demonstrated demand, a budget for at least a year, someone with time to approve work, and access to your own data. Commission-per-lead deals without data access are a warning sign.
 
+## 6.11 Customer economics beyond campaign return
+- **Principle**: The return on ad spend of one campaign does not show whether the business earns money. Customer-level economics do: acquisition cost, order value, lifetime value and payback time.
+- **Moves**: Compare cost per **new customer**, not per order, with the margin of the first order plus expected repeat purchases. If repeat purchase is likely, a higher first-order cost can be acceptable; if not, only first-order break-even counts. How much to accept is a cash and risk decision. Lifetime value estimates are assumptions unless measured on your own cohorts.
+- **Evidence**: general.
+
+## 6.12 Retargeting and incrementality
+- **Principle**: Retargeting often takes credit for purchases that would have happened anyway, and platform reports cannot separate the two. Only a holdout or lift test shows the incremental effect.
+- **Moves**: Run a holdout or a platform lift test on the retargeting audience, comparing buyers who saw ads with a control group; while it runs, consider turning off view-through counting for recent-visitor segments. No sourced typical level of over-attribution was found, so the claim stays a general belief to test.
+- **Evidence**: platform-statement for the test types.
+- **Hand-off**: Method detail belongs to `digital-analytics-and-tracking`. Lift, geo and mix-model designs are in [ch20](ch20-measuring-incrementality-lift-geo-tests-and-mix-models.md).
+
+## 6.13 Launching a channel
+- **Principle**: Launch one channel at a time: a new channel started with little money on several fronts rarely leaves its learning phase.
+- **Moves**: Put tracking and the landing page in place; give the new channel a small share of budget for several weeks; scale only after its incremental effect holds; add a second channel only after the first has finished learning. Shares and durations are one agency's practice, not a platform rule. Campaign-level management belongs to `paid-media-management`.
+- **Evidence**: general and practitioner.
+
 ## Common Mistakes
 - Spending before the site converts or tracking works.
 - Comparing channels with different methods.

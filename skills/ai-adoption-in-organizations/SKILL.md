@@ -8,7 +8,7 @@ argument-hint: [situation, topic, or chapter number]
 ---
 
 # AI Adoption in Organizations
-**Chapters**: 7 | **Corpus**: ~100 practitioner notes on training teams, company knowledge assistants, customer and sales automations, case studies, tool comparisons and AI risks | **Generated**: 2026-11-26
+**Chapters**: 9 | **Corpus**: ~100 practitioner notes on training teams, company knowledge assistants, customer and sales automations, case studies, tool comparisons and AI risks, plus adoption method, usage rules and a dated EU snapshot | **Generated**: 2026-11-26, extended 2026-12-04
 
 ## Role and Boundaries
 
@@ -50,6 +50,8 @@ Diagnose first: size and sector of the organization, who will use the AI, which 
 | Worry about wrong answers, conflicting documents, security | ch06 | ch03, `coding-with-agents` ch07-ch08 |
 | Compare models or tools, decide cloud or open-weight | ch07 | ch05, `coding-with-agents` ch06 |
 | Build the agent or automation | `coding-with-agents` ch09-ch10 | ch04 |
+| Plan the method, write a pilot brief, set thresholds and checkpoints | ch08 | ch05, ch01 |
+| Write a usage rule or policy, check plan data terms, anonymise, label AI media, AI literacy duties (dated EU snapshot) | ch09 | ch03, ch06, `business-law-basics-italy` |
 | Quick lookup | [cheatsheet.md](cheatsheet.md), [glossary.md](glossary.md) | |
 
 ## The Core Principles (recurrence order)
@@ -75,7 +77,9 @@ Diagnose first: size and sector of the organization, who will use the AI, which 
 | [ch04](chapters/ch04-customer-and-sales-assistants-on-messaging-channels.md) | Customer, Sales and Staff Assistants on Messaging Channels | lead reactivation, qualification scoring, staff reporting, quotes by email, layered sources with approval, platform rules |
 | [ch05](chapters/ch05-case-studies-and-measuring-return.md) | Case Studies and Measuring Return | reading a case, case shapes, training vs custom, pilot measurement, numbers not to copy |
 | [ch06](chapters/ch06-risks-reliability-security-and-unfiltered-models.md) | Risks | reliability compounding, contradictory sources, injection and access, cost loops, generated-app security, unfiltered models, regulation |
-| [ch07](chapters/ch07-evaluating-tools-and-models-without-hype.md) | Evaluating Tools and Models Without Hype | same-prompt tests, benchmarks, model per task, cost per task, lock-in, prototype vs production, reading hype |
+| [ch07](chapters/ch07-evaluating-tools-and-models-without-hype.md) | Evaluating Tools and Models Without Hype | same-prompt tests, benchmarks, model per task, cost per task, lock-in, prototype vs production, reading hype, tools from tasks |
+| [ch08](chapters/ch08-adoption-method-pilots-and-governance.md) | Adoption Method, Pilot Design and Governance | four-step cycle, capability frontier, data readiness, pilot brief, 7/30/90 checkpoints, gated rollout, approvals in the system, maintenance calendar |
+| [ch09](chapters/ch09-usage-rules-data-handling-and-eu-ai-snapshot.md) | Usage Rules, Data Handling, EU AI Snapshot | plan data terms, anonymisation, persistent instructions, integrations, usage policy, AI literacy and transparency (dated 2026-12-04), seven-step check |
 
 ## Topic Index
 
@@ -88,7 +92,9 @@ Diagnose first: size and sector of the organization, who will use the AI, which 
 - **Key users, champions, workshops** -> ch02
 - **Order of adoption, quick wins, workflow vs agent** -> ch01
 - **Prompt injection, access, spend caps** -> ch06
-- **Regulation, training duties, funding** -> ch02, ch06
+- **Regulation, training duties, funding** -> ch02, ch06, ch09 (dated EU snapshot)
+- **Pilot brief, thresholds, checkpoints, maintenance calendar** -> ch08
+- **Usage policy, plan data terms, AI-media labelling, training register** -> ch09
 - **Unfiltered models, security testing of your own apps** -> ch06
 - **Vendor lock-in, portability** -> ch03, ch07
 
@@ -99,6 +105,7 @@ Diagnose first: size and sector of the organization, who will use the AI, which 
 - `software-architecture`: boundaries, storage and integration around the assistant.
 - `pricing-and-sales-negotiation`: selling and pricing adoption work.
 - `marketing-mba`: market, offer and funnel decisions the assistant serves.
+- `business-law-basics-italy`: general contract and data-protection law; `ai-prompting-and-agents-practice`: prompts, success criteria and test cases; `ai-assisted-content-and-automation`: content pipelines, labelling and approval gates.
 - `workshop-facilitation`, `scientific-thinking`, `llm-wiki`: running sessions, judging evidence, building a wiki-style knowledge base.
 
 ## Scope & Limits

@@ -76,6 +76,23 @@ Because length and markup claims conflict, test them on your own pages rather th
 - Topics with no commercial or reputational link to the business: informational traffic there is being absorbed by answer surfaces and rarely converts; do not spend effort chasing it.
 - Small sites with few resources: a full cluster is not required; start with the five to ten prompts that matter commercially.
 
+## Passage-level retrieval and sub-query coverage: additions
+
+**Principle.** Answers are retrieved from passages, so each paragraph should make sense on its own. Search systems understand synonyms and intent, so special phrasing is not needed.
+
+**How it works.** The prompt is split into hidden sub-queries and the results are merged. Visibility therefore depends on covering related angles, comparisons, implicit questions and purchase stages, not only the main query.
+
+**Moves.**
+- Self-contained paragraphs with an explicit subject and one idea each; add the year and the source to data points; keep terminology consistent across the page.
+- Map the recurring patterns across the angles around a product or topic. Cover comparisons, problems and first-hand use, not only the head term. Treat individual sub-queries as weak keyword targets.
+- Write headings and sections as full questions a real buyer would ask, in their wording (summaries appear more often on long, full-sentence queries, see [chapter 15](ch15-platform-guidance-eligibility-and-honest-expectations.md)).
+
+**Evidence.** platform-statement for the fan-out technique; general for the paragraph advice (the writer's inference from how retrieval works, not a specification; the retrieval principle is described in the foundational research on retrieval-augmented generation).
+
+**Trade-off.** Covering many angles thins depth; keep depth on few themes first (see above).
+
+**Does not hold when.** Counts of sub-searches quoted in case studies are illustrations, not averages; platform documents describe the technique but not its volume.
+
 ## Handoffs
 
 - Brand voice, message and positioning: `brand-strategy-storytelling`, `marketing-mba`.

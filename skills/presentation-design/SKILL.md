@@ -1,6 +1,6 @@
 ---
 name: presentation-design
-description: "Complete guidelines for designing effective, beautiful presentations: message-first process (audience, goal, script, storyboard, slide count), deck structure and slide types (cover, index, break, focus, content, back cover with CTA), layout (margins, grids, alignment, proximity, hierarchy, focus by dimming), a type scale for 1920×1080 slides, message titles, bullets and their alternatives, color palettes and roles, images, icons, backgrounds, shadows, text-on-photo, charts, tables, numbers, timelines, animation timings, multimedia learning rules, contexts (school, thesis, corporate, pitch deck, product launch, portfolio, training, talks, webinars), a before→after redesign method, templates, brand and AI. Use this skill whenever you create, generate, review, redesign or critique a presentation, slide deck, pitch deck, PowerPoint, Keynote, Google Slides or Canva deck (including generating .pptx with code or DeckCraft), or advise on slides, even if the user only says 'make me a ppt'."
+description: "Guidelines for designing effective presentations: message-first process (audience, goal, script, storyboard), deck structure and slide types, layout, a type scale for 1920×1080 slides, message titles, color roles, images, charts, tables, timelines, animation timings, multimedia learning, contexts (school, thesis, corporate, pitch, sales deck, results report, launch, portfolio, training, webinar), redesign method, templates and brand, agent-generated decks (sources, data files, checks), accessible and exportable files. Use whenever you create, generate, review, redesign or critique a slide deck, pitch deck, PowerPoint, Keynote, Google Slides or Canva deck (including .pptx by code or DeckCraft), even if the user only says 'make me a ppt'. Scope: slide design; delivery and persuasion go to public-speaking-persuasion, software clicks to slide-software-techniques."
 allowed-tools:
   - Read
   - Grep
@@ -8,7 +8,7 @@ argument-hint: [task, topic, or chapter number]
 ---
 
 # Presentation Design
-**Chapters**: 13 | **Corpus**: ~300 theoretical transcripts on presentation design, distilled | **Generated**: 2026-11-05
+**Chapters**: 15 | **Corpus**: ~300 theoretical transcripts on presentation design, distilled | **Generated**: 2026-11-05
 
 The *what and why* of good slides. For click-level how-to in PowerPoint, Keynote, Google Slides, Canva or Figma Slides, use the companion skill `slide-software-techniques`.
 
@@ -102,11 +102,20 @@ When generating files programmatically (python-pptx, DeckCraft, etc.), encode th
 | [ch11](chapters/ch11-templates-brand-ai-resources.md) | Templates, Brand, AI and Resources | when to use templates, recoloring by roles, corporate template build, brand rules, AI tools, asset sites |
 | [ch12](chapters/ch12-presenting-design-work-to-clients.md) | Presenting Design Work to Clients | walk-through sequence, direction round, 3 options x 5 slides, targeted questions, reference-based pitch language |
 | [ch13](chapters/ch13-words-pictures-multimedia-learning.md) | Words, Pictures & Multimedia Learning | select-organize-integrate, extraneous/essential/generative load, coherence, signalling, redundancy, contiguity, segmenting, pre-training, modality, personalization |
+| [ch14](chapters/ch14-generated-decks-with-agents.md) | Generated Decks with an Agent | brand rules as files, staged generation, source sentence per claim, figures from a data file, rebuild from source, per-type "verified", machine vs human checks, dated versions |
+| [ch15](chapters/ch15-accessible-exportable-and-checked-decks.md) | Accessible, Exportable and Checked Decks | layouts and placeholders, minimum size and contrast, real lists and reading order, simple tables, status beyond colour, export checks, links and QR, sent-version record |
+
+Also extended: ch01 (message tests, slides only for what words render poorly, outline and storyboard pacing, time slot and slide count, room and online prep), ch02 (closing slide during questions), ch07 (one-point charts, table use, milestone slides), ch08 (animation test question and live-event risk), ch09 (sales deck, pitch checks, results report).
 
 ## Topic Index
 
+- **Accessibility of slides (contrast, reading order, tables, alt text)** → ch15
 - **Agenda / index slide** → ch02, ch10
 - **AI for slides** → ch11
+- **Agent-generated decks (sources, data file, checks, versions)** → ch14
+- **Export to PDF, footers, links, QR codes** → ch15
+- **Results report, sales deck** → ch09
+- **Milestone / roadmap slide** → ch07
 - **Alignment, margins, guides, grid** → ch03
 - **Animation, transitions, morph** → ch08 (how-to: `slide-software-techniques`)
 - **Back cover / closing / "thank you"** → ch02

@@ -319,3 +319,141 @@ ROI = €_generated_from_the_channel / hours_invested
 | Ratio | About 98/2 or 90/10 teach/sell: practitioner heuristics, test them |
 | Review | One objective per piece; label past posts and compare best vs worst per group |
 | Earnings stats | Mean far above median; own assets outside the algorithm |
+
+## Social Plan Order (Ch 19)
+| Step | Rule |
+|---|---|
+| 1 Goal | One or two measurable targets; the KPI follows the goal |
+| 2 Audit | 90-day content review; profile inventory; same grid for each competitor |
+| 3 Pillars | Three to five, each tied to a goal; micro-topics from audience questions |
+| 4 Test | New strand: fixed window (about four weeks), one metric chosen first, then keep, change or drop |
+| 5 Calendar | Theme x channel; scheduling, content and workflow fields; free slots for current events; set 4-6 weeks ahead |
+| 6 Rhythm | A frequency you can keep for months; reduce volume, not quality, when it slips |
+| 7 Review | Weekly one line per piece; monthly mix; quarterly gaps; log posting times about a month |
+
+## Decision Rules for Platform Signals (Ch 20)
+| Situation | Rule |
+|---|---|
+| Views high, watch time low | Hook works, content weak |
+| Watch time high, shares low | Give a reason to send it to someone |
+| Posts reduced after reuse | Check watermark, resolution, sound, text weight, originality |
+| Comment prompts | Promise of the content in line one; never "comment to receive" when nothing is sent |
+| Search | Keywords in caption, bio and name; hashtags are a weak lever |
+| Format claims | Vendor correlations: test one format at a time on your own account |
+| Platform statements | Categories, never weights; re-check wording; third-party multipliers unverified |
+
+## Format and Repurposing Checks (Ch 21)
+- Format test: could I make twenty videos with this recipe? Is the distinctive element noticed without explanation?
+- Template: hook, context, development with visual changes, one proof, one call to action
+- Carousel: slide 1 promise, one idea per slide, each slide stands alone, last slide asks for save or send
+- Repurposing: name the act (repurpose, crosspost or repost); new angle, hook and call to action per channel; derivatives on different days; count channels you can maintain
+- Same topic, different wrapper per platform; clean export, no other app's watermark
+
+## Stories and Community Checks (Ch 22, Ch 23)
+- Stories: judged by replies and returning viewers; fixed small number of sequences, change one variable; one message per frame; three jobs (relationship, value, sales); five containers
+- Stickers: one interactive sticker per sequence; answer every reply; no named personal questions
+- Reply routine: fixed windows; triage by type; three tiers (anyone, second opinion, never public); questions become content, criticism gets facts, noise is ignored
+- Forums: rules first, answer first, declare affiliation, link only if asked, thread-specific replies, no multiple accounts
+
+## Channel Choice and Local Social Checks (Ch 24)
+| Question | Rule |
+|---|---|
+| Where to be? | Score channels 1 to 5 on audience presence, format fit, time, contact capture, competition; keep top two |
+| Before opening a channel | Owner and weekly time budget, or do not open it |
+| Local customer weak spot | Discovery, verification or contact: fix the weakest first |
+| Local post label | Found, chosen or remembered; one action per post |
+| Profile first lines | Who, what, how to contact; searchable name; link in its dedicated field |
+| Customer content | Consent first; fair selection of reviews; catalogue identical to the website |
+| Employee posts | Voluntary, own voice, short rules on what not to publish |
+
+## Plan Review, Seasonal and B2B Checks (Ch 25)
+- Order: objectives, audience, competitors, pillars, calendar, measurement; every finding gets a written decision
+- Pillar test: about twenty ideas each; three to five pillars; micro-topics are audience questions; about 80-20 useful to promotional is a guideline, not a standard
+- Calendar: one row per piece, fixed top row with goal and pillar mix, one approver, one revision round; check which formats can be scheduled
+- Frequency and best times: ranges from disagreeing sources; keep what you can sustain; log your own results; never fill slots with filler
+- Seasonal: one main goal, backward from launch, one concept cut per channel, free slots, evergreen base, two-stage approval; agree what silence means
+- B2B: content by stage (comment and education, comparisons and use cases, cases and demonstrations) and by role; measure qualified leads and revenue, not followers
+
+## Hook and Video Craft Checks (Ch 26)
+- Three decisions first: topic, repeatable format, sustainable rhythm; judge a format after a long trial
+- Idea flow: collect, filter by the viewer, develop, package; rank ideas by hook clarity, ease of filming, fit with one goal
+- Hook line in one sentence before cutting; relaunch where retention drops; keep the promise
+- Study structure of about twenty videos; film original footage; licensed music only
+- Review retention at about 48 hours and 7 days against a short brief with one guiding metric
+
+## Professional Network and Listening Checks (Ch 27)
+- Post: tension line, concrete fact with number or place, one-sentence lesson, specific question
+- Format ranking and link placement: sources disagree; test one variable on your own account
+- Comments add a figure, a counterexample or a question; never one line under many posts
+- Listening: keywords with variants, public posts only, sentiment is a first sort, re-read every theme by hand
+- Trend seen for about two weeks in one sector is a fad; test one that recurs across brands
+- Platform statements added (Ch 20 section 10): skip is a negative signal; long videos not penalised; metric per platform; ignore "update" blogs
+
+## Professional Network Practice Checks (Ch 28)
+- Headline promises an action and a result; the body must hold a case, a number or steps
+- Reshare: one line on the content, then your position and reason; credit the author; disagree with ideas, not people
+- Tags: one to three, only involved people, one line why; ask first when sensitive
+- Republish only with a new hook, example or data, months apart; never an identical post
+- First hours: be present, reply specifically, review after about a week; no official window is documented
+- Criticism: answer once on the merits; trolls get no reply; backlash gets a short holding reply, severity rating and paused scheduled posts
+- Editing and news-section placement are unproven levers: fix errors, add updates in a comment
+
+## Short-Video Feed Checks (Ch 29)
+| Situation | Rule |
+|---|---|
+| New account, no reach | Relevance not follower count; one clear topic; same key terms in speech, text and caption |
+| Reach outside the niche | Variety is inserted on purpose; not proof of account strength |
+| Video not recommended | Check eligibility, watermark, resolution, sound, duplicates, guidelines |
+| Hashtags | Few, relevant, in the caption; count is disputed: test it |
+| Hook fails | Long intro or unkept promise; deliver within the first seconds |
+| Ideas run dry | Audience questions, in-app search, close creators, one archive with the reason each works |
+| Trend | Four checks: safe, in voice, personalisable, current; keep a dated list |
+| Result review | 30 to 90 days; read the retention curve; one variable at a time |
+| Spike | Ask which mechanism, change one variable, keep cadence |
+| Old video slow | Leave it online and check later |
+
+## Creator Account and Live Checks (Ch 30)
+- Three levels apart: account type, payment programmes, live-gift access; the in-app checklist overrides third-party lists
+- Never plan income from a per-view rate, a gifts budget or one programme; use the multi-month average
+- Programmes pay for quality signals; paid, repeated or ad-driven views do not count; original footage and licensed audio only
+- Live: recurring slot and format, questions in advance, moderators, privacy check of the frame, a second channel outside the platform
+- No bots, bought followers or like swaps; label commercial and AI content (verify the current text)
+- Attention needs a product, capacity and an owned channel ready before the spike
+
+## Roles, Workflow and Messaging Checks (Ch 31)
+- One job per platform: discovery, conversation or customer service; one or two channels run well beat many
+- Community management: monitor, engage, moderate, measure; assign it, do not absorb it into content production
+- Calendar tracks only what the team will update; tag pillar, status, format, platform
+- Pre-publication check: objective, first second, revised copy, identity, call to action, verified facts
+- Reactive post needs a named approver, a speed and allowed topics before the event
+- Messaging: stay inside the window opened by the user's action; opt-in; no follow condition for the resource (verify the current text)
+
+## Profile Search and First Impression Checks (Ch 32)
+- Profile = first commercial document: headline names whom you help, summary starts with what you help people do, every element leads to a next step
+- Photo readable at thumbnail size, same on every channel; banner lower-left clear; highlights by topic, outdated sections removed
+- Bio slots: for whom, result, proof or personality, invitation; stranger test (what do I do, for whom?)
+- Keyword in the profile name, short username; first caption line works like a page title
+- Words a video is found by: spoken, on screen, in the caption itself, in the voiceover vocabulary of customers; check automatic captions; few specific hashtags
+- Check the setting for indexing by outside search; business details complete and identical everywhere (verify the current text)
+
+## Posts as Tests and Starting Small (Ch 33)
+- Hypothesis before publishing, judge after the metrics settle (about 24 hours, a practitioner rule); ask at which second viewers left
+- One variable per test; test on non-followers where the platform allows
+- Judge a hit by who it attracted, not reach alone
+- Recipient sentence: "this video is for [person] who is [situation] and wants [result]"; cannot complete it, do not film
+- Five-question card: who, why stop, what stays, next action, metric
+- Niche: intersect what you know, what you enjoy, problems an audience pays to solve; test about ten videos in two or three sub-topics
+- Ideas from customers' questions, comments, search; archive by pillar
+- Start with ten real people and comments on posts your target reads; write down when volume phase ends
+- Batch: one filming day, one editing day, a log of title, platform, date, opening, result
+
+## Format, Brand and Shop Checks (Ch 34, Ch 21 section 9, Ch 22 section 10)
+- Format checks: recognisable in two seconds, twenty videos from one recipe, value for the viewer, distinctive trait; three-episode script in ten minutes
+- Format build: objective and metric, one-person target, promise in one sentence, structure, one distinctive element, test five to ten, then change one variable
+- Goal chooses metric: views and shares, comments and follows, clicks and orders
+- Brand short video: awareness, credibility, conversion; person to person voice; written permission for staff and customers on camera
+- Sound: adopt while growing, check the count first; licensed music only
+- Shop path: use in real life, choosing guide, customer proof with credit, time-limited offer; link to the product page; orders as the metric
+- Votes must change the outcome; credit contributors with permission
+- Carousel from a video: structure first (list or steps), one idea per slide, then design; safe zones for vertical text; check image format rules before each template release
+- Story sequence: method on show, tension arc, one reason to tap a link, sales stories a share of the week, consent for client work

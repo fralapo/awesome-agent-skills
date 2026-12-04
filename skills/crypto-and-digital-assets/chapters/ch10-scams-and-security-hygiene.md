@@ -71,6 +71,14 @@ Do not pay anyone who promises to recover lost funds for an advance fee. Stop se
 - **Trade-off**: the arithmetic reveals the promise, not the intention of the promoter, and it does not check whether a real but smaller return exists.
 - **Does not hold when**: the figure is not compounded (a simple one-time gain on a fixed amount, stated as such and verifiable with statements).
 
+## 10.12 Payment requests in crypto and look-alike tokens (Italy/EU snapshot 2026-12-04)
+- **Principle**: recurring signals are guaranteed profit, unsolicited urgency, romance-led investment proposals, impersonation of officials, and requests to pay in crypto.
+- **How it works**: a legitimate company or authority does not ask for payment in cryptocurrency. Investment sites that show gains but block withdrawals or ask for fees follow 10.2. Crypto payments are generally irreversible, unlike card payments, which offer some protection. Attackers also use look-alike addresses and unexpected tokens attributed to a famous creator (ch15, 15.4).
+- **Moves**: treat any signal as a reason to stop and verify through a channel you opened; compare the complete destination address, not only its ends.
+- **Evidence**: platform-statement (a consumer-protection regulator page, 2022; guidance changes).
+- **Trade-off**: slower payments versus protection.
+- **Does not hold when**: you initiated the payment to a known, registered counterparty. Verify the current text.
+
 ## Common mistakes
 - Believing support staff who contact you first.
 - Trusting a screenshot of "profits".

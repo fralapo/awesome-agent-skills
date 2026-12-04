@@ -433,3 +433,78 @@ With both in place the CTA is optional; people reach the link and act unprompted
 **When**: the editorial plan is guesswork and results look random
 **How**: give each new piece one objective (growth, awareness, community, positioning, sales); label past posts by objective; compare the best and worst within each group; keep what the best share; check engagement, not only reach
 **Trade-off**: needs a few weeks of labelled data; objectives that overlap blur the comparison
+
+## 57. Plan From the Strategy Chain
+**When**: the calendar exists but nobody can say what it serves
+**How**: audit the last 90 days; write one or two measurable goals; pick the KPI and denominator; fix three to five pillars; only then fill the calendar with scheduling, content and workflow fields; leave free slots
+**Trade-off**: slower first month; fewer wasted posts (Ch 19)
+
+## 58. Strand Test
+**When**: deciding whether to keep a new pillar or format
+**How**: set one metric and a window (about four weeks) before starting; produce a small batch; judge the strand by that number, not by one post; keep, change or drop
+**Trade-off**: a window that is too short reads noise as signal (Ch 19)
+
+## 59. One-Grid Competitor Review
+**When**: benchmarking rivals or a creator to copy
+**How**: public data only; same grid per profile (engagement with declared formula, interactions per post, growth, rhythm, mix, best posts, care, personality); study posts above each profile's own average; copy the mechanism, never the content; mark unverified figures
+**Trade-off**: grids flatten context (Ch 19)
+
+## 60. Signal-Aware Post Review
+**When**: a post or video underperformed
+**How**: read watch time, shares per reach and likes per reach for 30 days; check reducers (watermark, resolution, sound, heavy text, reuse, bait wording); check the surface; compare with your own best five by shares
+**Trade-off**: signal weights are unknown; read as hypotheses (Ch 20)
+
+## 61. Five-Block Script and Format Test
+**When**: producing short video at a steady pace
+**How**: write hook, context, development, proof and call to action in one line each; film in short takes; keep a card per video with its result; test the format with "twenty videos from this recipe?" and "distinctive element visible without explanation?"
+**Trade-off**: structure can flatten delivery (Ch 21)
+
+## 62. Repurposing Map
+**When**: one strong idea or episode should feed several channels
+**How**: pick a validated source with several self-contained moments; name the act (repurpose, crosspost, repost); give each channel its own hook, angle and call to action; clean export; spread derivatives over days; count channels you can maintain
+**Trade-off**: adaptation costs time; identical copies cost attention (Ch 21)
+
+## 63. Stories Weekly Routine
+**When**: stories feel random or get skipped
+**How**: batch the idea, frame text and order; one message per frame; three to five reusable layouts; mix relationship, value and sales; one interactive sticker per sequence; answer every reply; change one variable at a time to find frequency
+**Trade-off**: judge by replies and returning viewers, not reach (Ch 22)
+
+## 64. Reply Triage and Guardrails
+**When**: comments and messages pile up or risk a slip
+**How**: fixed windows; sort by type (problem before emoji); three groups (question, criticism, noise); three tiers (anyone, second opinion, never public); approved answers saved; manager approves sensitive replies
+**Trade-off**: reliability over speed (Ch 23)
+
+## 65. Forum Entry Sequence
+**When**: joining a discussion community for a brand
+**How**: read the rules; follow threads; answer without links, in detail, under a declared identity; mention your own product only where it answers the question and say it is yours; link only on request; no coordinated votes, no extra accounts
+**Trade-off**: slow, uncertain return; verify current rules and disclosure requirements (Ch 23)
+
+## 66. Channel Scoring and Owner Check
+**When**: choosing or pruning channels
+**How**: rows of channels, score 1 to 5 on audience presence, format fit, time, contact capture and competition; keep the top two; name an owner and a weekly time budget before opening; same indicators on both
+**Trade-off**: a score hides context; keep one channel alive over several half-dead ones (Ch 24)
+
+## 67. Local Three-Moment Fix
+**When**: a local business gets views but few visits or bookings
+**How**: ask where the customer is weakest (discovery, verification, contact); fix that first: searchable name, key promise first in the bio, identical name and contact everywhere, booking link in its field; label each post found, chosen or remembered
+**Trade-off**: verification work brings no reach (Ch 24)
+
+## 68. Finding-to-Decision Review
+**When**: a monthly or quarterly review produces only observations
+**How**: write for each finding the decision it produces and drop findings with none; two or three high-impact changes with an owner and a deadline; compare the pillar mix of content that drew replies with content that did not
+**Trade-off**: dropped findings lose colour (Ch 25)
+
+## 69. Seasonal Backward Schedule
+**When**: planning a seasonal or launch layer
+**How**: one main goal and few KPIs; count back from launch with one to three days per department; one concept, one cut per channel; two-stage approval with deadlines; free slots; evergreen base running underneath; agree in advance what client silence means
+**Trade-off**: early commitment reduces room to react (Ch 25)
+
+## 70. Hook-First Idea Flow
+**When**: ideas run out or videos flop at the start
+**How**: collect, filter by the viewer, develop the promise, package; write the hook line before cutting; study structure of about twenty videos in the niche; short brief with one guiding metric; review retention at 48 hours and 7 days; place a relaunch at the drop
+**Trade-off**: a sharp hook narrows the audience (Ch 26)
+
+## 71. Comments Into Insight
+**When**: turning public comments or mentions into decisions
+**How**: collect and clean; group by theme with a model, count, quote three per theme, separate complaints, requests and customer language; re-read every group by hand and compare a sample with originals; treat sentiment labels as a first sort
+**Trade-off**: grouping merges distinct complaints; check personal-data rules (Ch 27)

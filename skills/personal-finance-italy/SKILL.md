@@ -1,6 +1,6 @@
 ---
 name: personal-finance-italy
-description: "Concepts and tax mechanics of Italian personal finance, not advice: savings vehicles and bank products (deposits, cards, stamp duty, deposit guarantee), government bonds (BTP families, accrued interest, inflation-linked, taxation 12.5% versus 26%), corporate, bank and structured bonds (callable, step-up, discount), ETF and fund taxation (capital income versus miscellaneous income, accumulation versus distribution), capital losses and carry-forward, tax filings for foreign brokers (RW, RT, RM, F24), pension products and retirement, real estate and mortgages (amortisation, fixed versus variable, rent versus buy, property taxes), inheritance and gifts, PIR and flat regimes, scams and consumer protection, and how to verify a rule. Use when the user asks how an Italian financial instrument or tax works, how to compare two Italian products net of tax, how to read a figure marked as a snapshot, or how to check the rule in force. No recommendations, no forecasts, no personal tax advice."
+description: "Concepts and tax mechanics of Italian personal finance, not advice: bank products and deposit guarantee, government bonds (BTP, accrued interest, 12.5% versus 26%), corporate and structured bonds, ETF and fund taxation, capital losses, foreign-broker filings (RW, RT, RM, F24), pensions, mortgages and property taxes, inheritance, PIR and flat regimes, scams, how to verify a rule, plus household budget and reserve, credit (TAEG) and credit records, return arithmetic and ETF checklist, late-2026 snapshots, fraud and trading-risk checks. Use when asked how an Italian instrument or tax works, how to compare products net of tax, or how to check the rule in force. Theory only, dated Italy/EU snapshots; no recommendations or personal tax advice. Allocation and behaviour go to investing-and-financial-history."
 allowed-tools:
   - Read
   - Grep
@@ -8,7 +8,7 @@ argument-hint: [instrument, tax rule, form, or chapter number]
 ---
 
 # Personal Finance Italy
-**Chapters**: 12 | **Corpus**: ~200 theoretical transcripts on Italian personal finance, plus general knowledge where marked | **Generated**: 2026-11-14
+**Chapters**: 17 | **Corpus**: ~200 theoretical transcripts on Italian personal finance, plus general knowledge where marked | **Generated**: 2026-11-14
 
 ## Role and Boundaries
 
@@ -48,6 +48,11 @@ Diagnose first: which instrument, which person (employee, self-employed, company
 | PIR, flat regime, IRPEF, company versus sole proprietor | [ch10](chapters/ch10-pir-flat-regimes-and-income-structures.md) | ch07, ch12 |
 | Scams, advice conflicts, insurance, gambling, payments | [ch11](chapters/ch11-scams-consumer-protection-and-payments.md) | ch01, ch12 |
 | "Is this rule still valid? Where do I check?" | [ch12](chapters/ch12-how-to-verify-a-rule.md) | every chapter |
+| Budget, net worth, savings rate, emergency fund, irregular income | [ch13](chapters/ch13-household-planning-budget-and-cash-flow.md) | ch01, ch14 |
+| Loan cost (TAEG), instalment size, repayment order, credit records | [ch14](chapters/ch14-credit-debt-and-creditworthiness.md) | ch08, ch13 |
+| Annualised or real return, compounding, ETF structure and checklist | [ch15](chapters/ch15-return-arithmetic-and-fund-selection.md) | ch04, ch02 |
+| Late-2026 snapshots: guarantee cap, deposit tax, pension cap | [ch16](chapters/ch16-savings-bond-and-pension-snapshots-2026.md) | ch01, ch07, ch12 |
+| Authorised intermediary, fraud signals, trading and leverage risk | [ch17](chapters/ch17-intermediary-checks-fraud-signals-and-trading-risk.md) | ch11, ch12 |
 | Quick lookup | [cheatsheet.md](cheatsheet.md), [patterns.md](patterns.md), [glossary.md](glossary.md) | |
 
 ## The Core Principles (recurrence order)
@@ -79,6 +84,11 @@ Diagnose first: which instrument, which person (employee, self-employed, company
 10. [PIR, flat regimes and income structures](chapters/ch10-pir-flat-regimes-and-income-structures.md)
 11. [Scams, consumer protection and payments](chapters/ch11-scams-consumer-protection-and-payments.md)
 12. [How to verify a rule](chapters/ch12-how-to-verify-a-rule.md)
+13. [Household planning, budget and cash flow](chapters/ch13-household-planning-budget-and-cash-flow.md)
+14. [Credit, debt and creditworthiness](chapters/ch14-credit-debt-and-creditworthiness.md)
+15. [Return arithmetic and fund selection](chapters/ch15-return-arithmetic-and-fund-selection.md)
+16. [Savings, bond and pension snapshots (late 2026)](chapters/ch16-savings-bond-and-pension-snapshots-2026.md)
+17. [Intermediary checks, fraud signals and trading risk](chapters/ch17-intermediary-checks-fraud-signals-and-trading-risk.md)
 
 ## Topic Index
 
@@ -104,6 +114,11 @@ Diagnose first: which instrument, which person (employee, self-employed, company
 - **Stamp duty** -> ch01, ch02
 - **White-list share, bond fund tax** -> ch04
 - **Verifying a rule, source hierarchy** -> ch12
+- **Budget, sinking fund, savings rate, net worth, emergency fund** -> ch13
+- **TAN versus TAEG, instalment cap, snowball and avalanche, credit register** -> ch14
+- **Annualised and real return, rule of 72, ETF checklist, ETN creditor risk** -> ch15
+- **Deposit cap and groups, pension deduction cap 2026, deposit stamp duty** -> ch16
+- **Authorisation check, fraud signals, leverage, scalping, disposition effect** -> ch17
 
 ## Related Skills
 

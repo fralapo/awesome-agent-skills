@@ -93,6 +93,21 @@
 - [ ] Structured data validated and of the right type per page
 - [ ] Business profile complete; NAP identical in citations
 
+## Platform guidance and expectations (see [chapter 15](chapters/ch15-platform-guidance-eligibility-and-honest-expectations.md))
+- [ ] Indexed and snippet-eligible before anything AI-specific; no special files or AI-only rewrites expected to help
+- [ ] Crawlers decided per function (search, training, user fetch); no blanket "block all AI bots"; provider tokens re-checked
+- [ ] Real authors and dates, stated method (including automation), stated purpose of the site
+- [ ] Product pages carry descriptive attributes (colour, material, use, selling points), accurate and consistent with the page
+- [ ] Careers or reputation pages truthful and current; monthly assistant check saved with sources
+- [ ] Queries with AI summaries tracked apart from plain results; mention and source goals next to visits
+- [ ] No promise that an assistant will recommend a client; no thin pages made only to influence answers
+
+## Audit run (additions to chapter 11)
+- [ ] 20-30 real buyer prompts by type (problem, comparison, "best X for Y", brand), run on each tool
+- [ ] Share of runs with the site present, recent runs weighted; search-engine AI and chat tools reported apart
+- [ ] Citation (readability, sourcing) and recommendation (positioning) audited as two problems
+- [ ] Competitor gaps scored on overlap, intent match, owned formats and update cadence, then queued as briefs
+
 ## Technical / llms.txt
 - [ ] robots.txt does not block AI crawlers (GPTBot, PerplexityBot, ClaudeBot, Google-Extended)
 - [ ] Critical content does not depend on client-side rendering

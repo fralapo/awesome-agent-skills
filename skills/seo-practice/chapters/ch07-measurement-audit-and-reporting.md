@@ -65,6 +65,25 @@ SEO pays when people search for what you sell or the problems you solve. Check: 
 ## 7.9 Tools, honestly
 Free tools (Search Console, webmaster tools of the other major engine, analytics, trend tools, speed tests, free audit and backlink checks on sites you have verified) cover most small projects. Paid suites help with competitor data, link data and rank tracking; verify cost and plans before proposing them, because plans change. Browser extensions: few, for specific tasks, and cross-check traffic estimates between two tools. Automation scripts for bulk edits need backups and verification; use code to speed repetitive tasks, and keep a human in the approval loop.
 
+## 7.10 Business measures and a layered workflow
+- **Principle**: Agree business-level measures **before starting** (revenue from organic search, share of results against competitors), so the work can be judged by results. A simple return model compares current organic revenue, expected revenue and the monthly cost of the work; every input is an estimate. **Evidence**: practitioner.
+- **Moves**: reduce the method to one question per phase (who holds the results we want, which pages must exist, how we build them, which links we deserve, how we prove it); see [10.1](ch10-templates-catalogues-and-large-sites.md).
+
+## 7.11 Reading the performance report: averages and patterns
+- **Principle**: The average position in a performance report is an average across all queries a page appears for, so a page-level figure can hide what happens per query. Follow the trend of the average over time and check the position for each important query separately. The documented definition uses the highest position per query before averaging; one practitioner reports that page-level averages are of little use. **Evidence**: platform-statement.
+- **Pattern to action**: many impressions with few clicks suggests improving the title or snippet; queries on the second results page suggest strengthening an existing article; uncovered topics need new content. Export page and query data to a sheet, filter for the three patterns and decide by hand which to act on; use the engine's report on AI features and its growing query groups to find new topics. The mapping is a practical reading of guidance, not a rule.
+- **Sources disagree**: 7.2 and the common mistakes list say to optimise click-through only on pages near the top; the card-based reading here names pages with high impressions and low click-through, or average positions roughly 8 to 20, as the first candidates for revising **title and structure**. Both are kept: for page-two pages, the work is structure and content (see 2.4), with the title as part of it; for pages in the top five, the work is the snippet. The band is an editorial choice; test it on your own site.
+- **Brand and non-brand**: segment before concluding anything ([1.12](ch01-search-intent-and-keyword-research.md)).
+
+## 7.12 Evidence in audits and reports
+- **Principle**: Every audit finding carries the URL where it was seen and the data source behind it; every recommendation in a report cites the data that produced it. **Evidence**: practitioner and platform-statement.
+- **Moves**: base the audit on real performance exports (clicks, impressions, click-through, position by query, page, country and device); check the rendered page, not only a plain fetch; include gaps against competitors, the dominant intent, concrete title and description changes, new sections and priorities; save the report with the date. Details of an assisted pipeline: [chapter 9](ch09-assistant-supported-workflows.md).
+
+## 7.13 After a core update, and when results beat the forecast
+- **Update**: do not react before the update has finished and the effect is visible. Confirm completion, wait at least one week, and compare with the week before it started. For a small drop avoid drastic actions; for a large one review the whole site and make sustainable improvements; removing content is a last resort. Recovery can take months; if nothing changes, the platform suggests waiting for the next core update and gives no guarantees. **Evidence**: platform-statement, dated guidance: re-check the current documents.
+- **Layered diagnosis, one variable at a time**: technical (indexing, errors, canonical tags, recent releases), then search intent (has the result page changed?), then content (are competitors more useful?), then authority, then external factors. Change one thing, then measure before changing the next. **Evidence**: general.
+- **When results beat the forecast**, find out why before doing anything else: identify which template, cluster or link produced the gain, do not credit one variable when many changed at once, and keep the log so a good result can be repeated (general).
+
 ## Common Mistakes
 - Reading first-days traffic as organic success.
 - Deciding from one position check or one tool's number.

@@ -18,6 +18,27 @@
 - Diagnose in order: shown, clicked, watched, continued, returned (ch08).
 - Re-read thresholds, menus, limits and prices at the source (ch08).
 
+## Added rules (ch09 to ch11)
+- Short piece: first sentence written first; no greeting or logo; one idea, one closing action (ch09).
+- Plan peak and final line before filming; cut the middle first; open a loop only if you will close it (ch09).
+- A format = fixed elements + variable content; test it by listing about thirty episodes; keep it only if you can repeat it for months (ch09).
+- One job per format: short discovers, long holds; each short points to a long piece (ch09).
+- Design per destination: native frame, no burned-in bars, text clear of interface zones, subtitles on (ch09).
+- No ideal length and no format penalty per platform statements; sustainability beats frequency (ch08.7).
+- Podcast: promise in one sentence before gear; format you can keep a year; 8 to 12 episodes planned; trailer plus a block at launch (ch10).
+- Room before microphone; one track per voice; measure loudness; check on headphones and a phone (ch10).
+- Never change the feed address without a redirect; episode identifiers never change (ch10).
+- Live: announce, test, one audience-influenced moment, second person on chat, cut the replay (ch11).
+- Monetisation rules apply to the whole channel; re-used material needs your own analysis; permission is not enough (ch11).
+
+## Decision: which opening pattern (ch09)
+| Content | Try |
+|---|---|
+| Tutorial | Result or learning line in the first seconds |
+| Story or vlog | Intention or tension, then the obstacle |
+| Claim or opinion | Direct claim to camera or a counter-intuitive statement |
+| Visual result | Strongest image or a preview of the result |
+
 ## Diagnosis in a table
 | Symptom | Likely rung | Look at |
 |---|---|---|

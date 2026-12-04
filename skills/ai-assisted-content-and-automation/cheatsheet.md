@@ -49,6 +49,31 @@ Mass automated messages · scraping against terms · link schemes · forced inde
 ## Reading a Success Story (ch08)
 Self-reported? Promotional? Absolute numbers and sample? Single account? Dated tool or price? -> treat as an order of magnitude to test with your own small pilot.
 
+## Images and Reports (ch09, ch10)
+Concept with reason (three options, a person picks) -> same prompt fields every time. Compare methods on real client material: brand, product, text, artefacts, time, **cost per approved image** (failed attempts included). Real product over an empty scene; text on layers; zoom check; series side by side. Reports: one context per client, no invented numbers, gaps named, rendered pages looked at. Extraction: quoted source sentence per item, "not stated" allowed, check found/missed/invented on hand-annotated cases.
+
+## Unattended Runs (ch10, ch11)
+| Rule | Why |
+|---|---|
+| Read freely, write only through a person | Wrong writes are hard to undo |
+| "If X fails, stop and report" | No improvised workarounds |
+| Status line per run; missing status = failure | A dead schedule looks like a quiet day |
+| Set the time zone; confirm next run | Defaults differ |
+| Webhook: verify signature and timestamp | URL is a secret, replay is possible |
+| Test passes = set-up only; read live run history after one interval | Samples differ from real data |
+| Filters on cleaned text, fallback branch, deliberate backfill | Dirty data breaks matches |
+| Delivery = provider status events, not "send accepted" | Sends can fail later |
+Automate first: frequent, rule-based, cheap if wrong, delay costs money. Standardise first; keep relationship, money, contract, dispute and rare tasks manual.
+
+## Idea and Plan (ch12)
+Own archive or own sentences first. Criteria and scoring grid **before** generating; count clusters, not items; model attacks the finalists; person rewrites. Quality per idea rises, variety falls: measure both. Two-stage approval with the client; no publishing connection until manual approval works.
+
+## Policy and Disclosure (ch12; verify current text)
+AI use is allowed; mass-produced low-value pages are abuse. Page test: real experience, verified facts, something new. Fewer pages, sample read before bulk. Disclose realistic synthetic people or events; not needed for obvious fiction or script help. Replies on money, blame or personal data: a person decides. No invented reviews or testimonials.
+
+## Does AI Belong Here? (ch13)
+Error cost? Fixed rule enough? Identical answer needed? Any yes -> person or deterministic step. Offers and prices from a rules catalogue; limits in code; approvals logged. Predictive model: one decision, control, baseline, held-out test, monitoring.
+
 ## Before Publishing
 - [ ] Facts opened at source
 - [ ] Rights and consent held

@@ -283,3 +283,45 @@ Context in text, one visual reference, one screen per prompt, state prohibitions
 
 ## Ship vs Polish and Audit (ch41)
 Polish only conversion screens with measurable traffic. Audit: state, goal, five lenses (clarity, flow, hierarchy, consistency, density), package, impact-effort 2x2. Closed beta 25-30 users, capacity screen, tracking from day one.
+
+## Contrast and Accessible Markup (ch43; snapshot 2026-12-04, verify the current text)
+Normal text 4.5:1, large text (18 pt, or 14 pt bold) 3:1, non-text parts 3:1; never round (4.499:1 fails). Check the weakest area (gradient, image, blur) and every state. Second cue besides colour. Focus-visible wherever hover exists; HTML in logical order. Fallback font list, rem sizing, unitless line height, ~60ch measure. Informative image = content image with alt; heading levels only for real sections. Breakpoints where the content breaks.
+
+## Microcopy Method (ch44)
+Brief: goal, audience, constraints, states; hard states first. Every text has a function and an outcome. Button names the outcome. Visible label, placeholder only for examples. Error: what happened + how to fix, next to the field, no blame, keep input. Validate on leaving the field; clear on correction. Empty state: status, purpose, next step. Link text names its destination. Help on demand; explain a permission before asking; ask only for needed data.
+
+## Chat, Voice, Prompt (ch45)
+Prompt UI: examples, templates, preview. Bot: say it is a bot, list tasks, clickable options, exit to a human at every step. Voice: rephrase, give examples, close after two errors. Phone menu: short, number after option, human route.
+
+## Design System Foundations (ch46)
+Roles not brand colours; scale from a rule; one base unit; few breakpoints; few aspect ratios. Component = states + properties + when-to-use + maturity tag. Token by meaning. Semver: rename = major, new variant = minor, fix = patch. Deprecate, then remove in a major. Adoption signals: shadow components, partial use.
+
+## Design File and Prototype (ch47)
+Sized containers, groups only collect. Fill needs a parent with a defined size. Test by resizing, long content, removal. One component with properties; no detached copies. Prototype = path, not behaviour: test on real tasks.
+
+## Agent-Built Pages (ch48)
+Sections, then copy, then look. Real copy and two colours/one typeface first. Direction saved as persistent instructions plus a "do not change" list. References described, never copied. Check at three widths. Same criteria for every version; one motion effect.
+
+## Findability (ch49)
+Outsider can say what is sold; count clicks on a phone. Categories in top nav, distinct labels. Subcategories = what type, filters = which features. Cards carry deciding facts. Visible search; review zero-result queries. Reviews attributable and filterable. Redesign: inventory (keep/merge/delete) and tasks before layout.
+
+## Usability Study Details (ch50)
+Objective = a question; method from the question. Mix say/do and why/how many. Existing data first. Tasks are goals, prompts neutral and about past episodes. Rank by severity and number affected; counts not percentages on small samples. Five usability components: learnability, efficiency, memorability, errors, satisfaction; never trust one measure. Plan three rounds.
+
+## Load, Manipulation, Microinteractions (ch51)
+Keep intrinsic effort, cut extraneous (clutter, unfamiliar patterns, work offloaded to the user). Flow test: could the person understand and leave as easily as they came in? Microinteraction = trigger + feedback + purpose (status, error prevention, tone). Buttons keep shape and edge; icons get visible labels.
+
+## Navigation, Motion, Scroll (ch52)
+Top bar: few items. Tab bar: about five, shows location. Hamburger: many, hides location, two taps. About four visible links on mobile. Honour reduced motion; short, unstacked entrance animation; pausable keyboard-operable carousel; keep native scroll.
+
+## Accessibility Principles and Input (ch53; snapshot 2026-12-04, verify the current text)
+Perceivable, operable, understandable, robust. 2.2 adds target 24 by 24 CSS px, focus not hidden by sticky elements, non-drag alternative. Dark pairs recalculated. Overlay on photos, measured after. Pattern by input capability, never hover-only. Breakpoints where content breaks; every variant costs maintenance.
+
+## Hierarchy Checks (ch54)
+Squint test on desktop and mobile with real content. Levers: contrast, scale, grouping. Content hierarchy before visual. One base spacing unit; named elevation levels; type styles named by function. Line length is a range (45-90, 70-80, 45-75): start near 70 and test.
+
+## Artefacts and Fidelity (ch55)
+Flow: steps. Wireframe: priority on screen. Mock-up: look. Prototype: behaviour. Sitemap before style; fixed system versus variable content. Fidelity = interactivity, look, content; start low, neutral style while open. References: copy the sequence and the reason, close them, then draw.
+
+## Shop and Homepage Details (ch56)
+Test themes on real products, product page, search and phone. No widget over add-to-cart. Service pages one click away. Homepage answers where, what, next. Variants as swatches, three or more thumbnails, unit price, multi-select filters with applied summary, bar only up to about ten filters. Guest checkout, autocomplete, validate while typing, disable submit after click.

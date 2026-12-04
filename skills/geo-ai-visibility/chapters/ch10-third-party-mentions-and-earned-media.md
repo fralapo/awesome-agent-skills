@@ -77,6 +77,20 @@ A short list of heavily cited outlets beats many generic placements (consensus).
 - Regulated claims (health, finance, legal): do not seek placements that make claims you cannot substantiate.
 - Do not use competitor names in paid text or hidden text to capture their brand queries.
 
+## Status of the mechanism
+
+**Principle.** AI answers often cite third-party and community sources, so presence where the category is discussed may matter. The mechanism is a hypothesis, not an established result.
+
+**Moves.** Identify where the category is discussed (reference sites, video platforms, discussion forums, review and developer pages) and keep facts consistent across them. Do not seek artificial or inauthentic mentions.
+
+**Evidence.** practitioner. One practitioner states that third-party profiles and discussions help models trust a brand; that is a hypothesis. A search platform states that inauthentic mentions do not help.
+
+Sources disagree: the Core Idea above treats independent sources as the main lever, while the platform statement says only genuine, useful presence counts and the causal link is unproven. Do the off-site work as genuine participation and measure it ([chapter 11](ch11-measuring-ai-visibility.md)).
+
+**Trade-off.** Off-site work is slower and less controllable than on-site changes.
+
+**Does not hold when.** The category has little discussion anywhere; then on-site clarity and the local basics carry more weight.
+
 ## Handoffs
 
 - Positioning, storytelling and message: `brand-strategy-storytelling`, `marketing-mba`.

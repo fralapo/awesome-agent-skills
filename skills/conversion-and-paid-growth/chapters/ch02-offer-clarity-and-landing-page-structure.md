@@ -50,6 +50,27 @@ A cold visitor decides in seconds whether a page is for them. The page must say 
 ## 2.7 What this chapter does not cover
 Visual hierarchy, spacing, type and the look of professionalism belong to `ux-ui-expert` (ch18, ch37, ch42). This chapter covers what the page must say and prove and how it must match the traffic.
 
+## 2.8 Landing page audit and opt-in structures
+- **Principle**: Audit with a short fixed list, not taste; and give an opt-in page one goal.
+- **Moves**:
+  - Audit list: one call to action; a specific number in the headline; an image of what the visitor will receive; one or two form fields; no navigation links that compete with the goal. Read the copy section by section (headline, value above the fold, proof, objections, call to action) and turn findings into prioritised hypotheses; confirm them with behaviour data such as heatmaps and funnel figures, because a reader of the copy, human or tool, cannot see real visitor behaviour.
+  - Four common opt-in structures: a minimal squeeze page (benefit title, visual, three to five points, one email field), a value stack (several resources), a quiz (question as title, what it measures, time to complete) or a webinar registration (date and time with time zone, speaker, honest limits). Pick one, remove navigation, test one variable.
+  - A B2B page is read as evaluating a supplier: show the value proposition at once, the request type (demo, quote, contact), proof (clients, cases, verifiable figures) and linked supporting content. Order of review: promise consistent with the ad, one action, concrete proof, a short form with qualifying questions, fast loading, a measured conversion event.
+- **Evidence**: vendor-benchmark for the list (common guidance without a published method); general for B2B.
+- **Does not hold when**: The audited page is a long consideration page where more fields help qualify; see [ch03](ch03-calls-to-action-forms-trust-and-testing.md).
+
+## 2.9 Cold video traffic and consistency across channels
+- **Principle**: People reached by a video ad are colder than people who search for the product, so the page has to persuade more and ask less. Alignment between ad and page matters more than design or copy.
+- **Moves**: Repeat the ad's promise, visual and offer on the page; if the video names an offer, the button leads to it. Send traffic from a product-focused video to that product's page, not the home page, with price and next step visible at the top. If several creative angles run, make title and proof variants (or separate pages) for each and check that the angle is coherent, not only the look. Add tracking parameters to know which ad produced each lead. Check on a phone: if the offer is not recognised within a few seconds, the visit is paid for and lost. Reuse winning videos on product pages and in email. If clicks are healthy and conversion low, the cause is the page or checkout, not the ad. Price-sensitive viewers act on a plain offer and a reason to act now: use only real limits.
+- **Evidence**: practitioner and general; the claim that alignment beats design is a vendor claim without a published method, so confirm with your own tests.
+- **Does not hold when**: The audience is warm (a subscriber or returning customer); a shorter path is fine.
+
+## 2.10 Ad-source text on the page
+- **Principle**: A page that changes its message by ad source must continue the ad's promise.
+- **Moves**: Map parameter values to text with a lookup table, accept only values from a known list, and test each campaign page with its own parameters. Check on several devices, since each added script adds main-thread work.
+- **Risk**: Inserting raw URL parameter text into the page can allow code injection. *Safe alternative*: an allowlist of known values with fixed text.
+- **Evidence**: general.
+
 ## Common Mistakes
 - Design first, message second.
 - A vague headline ("welcome", "innovative solutions").

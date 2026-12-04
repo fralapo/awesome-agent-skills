@@ -57,6 +57,9 @@ Vague, scattered feedback with no reference to the design is the core problem. A
 Capture level by situation: element for spacing and sizing, area for layout regions, recording for flows. QA of your own product before launch uses the same four categories (bugs, visual inconsistencies versus design, copy, other). Polish expectations rise when the audience is designers.
 Tests that cannot be delegated to a tool: payments and subscriptions, time-based triggers (nightly resets), sensors and anything needing a real device.
 
+## Choosing a Handoff Process
+Choosing a handoff platform is a question of process, not only features. Developers need the built state of each component (not only the static screen), consistent spacing, all states, clear component identity and written behaviour notes; mismatches between design and implementation waste time, so check the implementation against the file (evidence: platform-statement and practitioner accounts). Keeping an exploration space separate from a delivery space can reduce confusion, but a handoff flow that already works should not be changed without a clear reason; if the team has none, prefer the option that removes a step. Tool comparisons age quickly: check current features and terms on the official pages.
+
 ## Mistakes
 - One huge prompt for a whole flow; several references with no written context.
 - Unclean design files fed to a code tool.

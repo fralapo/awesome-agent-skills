@@ -1,6 +1,6 @@
 ---
 name: local-seo-and-service-sites
-description: "Practical theory for getting a local service business (trades, clinics, studios, restaurants, small multi-site brands) found in map results, local search and AI answers: the business listing and data consistency, reviews (earning, answering, displaying), one page per service and area pages without duplicate content, citations and local links, how to structure the website so it mirrors the listing, measuring with grid rank maps and Search Console, and the risky practices to refuse. Use when the user audits, plans, builds, rebuilds, writes for or reports on a local business listing or a service-business website, or asks why a competitor outranks them in the map pack, how many pages a local site needs, how to ask for reviews safely, or what to measure. Labels practitioner consensus versus contested claims and flags unverified figures. Gives no legal, privacy or medical advice."
+description: "Practical theory for getting a local service business (trades, clinics, studios, restaurants, small multi-site brands) found in map results, local search and AI answers: the business listing and data consistency, reviews (earning, answering, displaying), one page per service and area pages without duplicate content, citations and local links, how to structure the website so it mirrors the listing, measuring with grid rank maps and Search Console, local social profiles, small-radius ads and referral, and the risky practices to refuse. Use when the user audits, plans, builds, rebuilds, writes for or reports on a local business listing or a service-business website, or asks why a competitor outranks them in the map pack, how many pages a local site needs, how to ask for reviews safely, or what to measure. Labels practitioner consensus versus contested claims and flags unverified figures. Gives no legal, privacy or medical advice."
 allowed-tools:
   - Read
   - Grep
@@ -8,7 +8,7 @@ argument-hint: [business type, problem, or chapter number]
 ---
 
 # Local SEO and Service-Business Sites
-**Chapters**: 7 | **Corpus**: practitioner notes on local listings, reviews, service and area pages, citations, site structure for service businesses, local rank measurement and risky shortcuts | **Generated**: 2026-11-30
+**Chapters**: 8 | **Corpus**: practitioner notes and platform statements on local listings, reviews, service and area pages, citations, site structure for service businesses, local rank measurement, local social, ads and referral, and risky shortcuts | **Generated**: 2026-11-30 | **Extended**: 2026-12-04
 
 ## Role and Boundaries
 
@@ -52,6 +52,8 @@ Diagnose first: business type (storefront, service-area, multi-site), what the o
 | Local links, directories, mentions | ch04 | ch07 |
 | Report to the owner, define success | ch06 | ch05 |
 | Something is offered that sounds too easy | ch07 | ch02, ch04 |
+| Local social profile, small-radius ads, referral, shop-to-screen touchpoints | ch08 | ch02, ch06 |
+| What platforms state about ranking, descriptions, review policy | ch01 (1.8), ch02 (2.8) | ch07 |
 | General SEO or AI-answer questions | `seo-practice`, `geo-ai-visibility` | |
 | Quick lookup | [cheatsheet.md](cheatsheet.md), [glossary.md](glossary.md) | |
 
@@ -79,6 +81,7 @@ Diagnose first: business type (storefront, service-area, multi-site), what the o
 | [ch05](chapters/ch05-structure-of-a-service-business-site.md) | Structure of a Service-Business Site | home as listing landing, hierarchy, title and H1, first screen, prices, multi-location, schema, content from the owner, AI use, technical checks |
 | [ch06](chapters/ch06-measurement-and-rank-tracking.md) | Measurement and Rank Tracking | grid map, top-3 coverage, two searches, public-view audit, Search Console, call and form tracking, AI answer checks, cadence |
 | [ch07](chapters/ch07-mistakes-and-risky-practices.md) | Mistakes and Risky Practices | practice -> risk -> safe alternative table, contested claims, guarantees, red flags in vendors |
+| [ch08](chapters/ch08-local-presence-beyond-the-listing.md) | Local Presence Beyond the Listing | found-chosen-remembered, social profile as bridge, local video and place tags, referral, small-radius ads judged by bookings, shop and screen, doing less |
 
 ## Topic Index
 
@@ -89,7 +92,10 @@ Diagnose first: business type (storefront, service-area, multi-site), what the o
 - **Grid rank map, top-3 coverage** -> ch06
 - **Home page, title, H1, first screen** -> ch05
 - **Multi-location businesses** -> ch01, ch05
-- **Review requests, gating, incentives, replies** -> ch02, ch07
+- **Review requests, gating, incentives, replies** -> ch02 (2.8-2.9), ch07
+- **Review removal and flagging** -> ch02 (2.8)
+- **Social profiles, location tags, local video, referral, local ads** -> ch08
+- **Platform statements on ranking (relevance, distance, prominence)** -> ch01 (1.8)
 - **Schema (LocalBusiness, Service)** -> ch05
 - **Suspension, verification, naming rules** -> ch01, ch07
 - **AI answers about a local business** -> ch06 and `geo-ai-visibility`

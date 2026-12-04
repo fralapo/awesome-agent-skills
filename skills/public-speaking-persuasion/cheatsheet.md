@@ -85,3 +85,45 @@
 - **Hostile challenge (ch16)**: pause -> common ground -> concede the true part -> principle -> admit errors -> show -> coalition
 - **Feedback (ch16)**: specific compliment -> role -> behaviour not person -> aspiration -> private self-analysis -> opposite lever
 - **7-step talk (ch16)**: who I help -> problem -> my story -> old vs new -> framework -> 3 do / 3 do not -> call to action
+
+## Rehearsal, Q&A, Video and Spoken English (ch17-ch21)
+
+### Rehearse and review (ch17)
+- Short recorded sessions over weeks; listen back for pace, pauses, fillers only
+- Memorise the opening line and the structure, not every sentence; mark emphasis and pauses
+- Three lines: why I speak, for whom, what they do next
+- Pre-speech routine: short, fixed, tested in two rehearsals, dropped if it does not help
+- Debrief: 3 went well + 3 to improve within hours; feelings first, then structure/timing/result; feedback now and 1-2 weeks later; one improvement with a date
+
+### Delivery cues (ch18)
+| Cue | Rule |
+|---|---|
+| Pause | One deliberate pause after each key point beats a filler |
+| Fillers | Count them; act only when they cluster |
+| Rising ending | Reads as doubt on statements; end falling (context matters) |
+| Gaze | One person per thought, move at a natural pause |
+| Blank mind | Pause, ask the audience a question, continue |
+| Small error | Fix in one sentence, no apology |
+| Close | One idea, why it matters, one action, memorable last line, thank; never end on "questions?" alone |
+| Myths | Percentage split of words/voice/body is not a law; clothing effect not replicated |
+
+### Tough questions (ch19)
+- Anticipate -> pause 2-3 s -> restate -> answer (point, reason, example, point) -> stop
+- "I don't know" + when and how you will come back
+- Cannot share: give a legitimate reason or the principle, never invent
+- Large room: repeat the question; short answers; separate criticism from attack
+- Guest: examples not answers, three or four key points, end on the message. Host: listen, one open question at a time, ask and stop
+- Ear scripts: short sentences, round numbers, signposts, one call to action
+
+### Video and audio (ch20)
+- Lens = eyes at key moments; light front or side; camera at eye level; headset; notifications off; backup connection
+- Pause with a visual signal (steady look, still face); allow for audio delay
+- Silent audience: one-step reply in chat -> quick rating -> call three names -> then open question
+- Audio-only: carry tone and sentence endings in the voice; say what you are doing
+
+### Spoken English for work (ch21)
+- Goal: understood the first time; short sentences; one idea each
+- High-impact sounds: voiced "th", short/long vowels, final consonants without added vowel, clusters, aspiration
+- Rhythm: reduce unstressed vowels, stress content words; learn stress with each word
+- Prepare phrase sets per function: open, ask to repeat, confirm, take the floor, clarify, buy time, close
+- Repair: "Let me rephrase that"; describe the word you cannot recall

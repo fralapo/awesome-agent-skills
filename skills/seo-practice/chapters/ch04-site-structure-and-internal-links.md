@@ -50,6 +50,21 @@ Arrange pages so that engines can **find them**, understand **what each one is f
 ## 4.7 Platform and builder notes
 The checks are identical across content management systems and hosted site builders; only the interface changes. Check what the platform allows: control over the crawl file, redirects, canonical tags, structured data, JavaScript rendering, and per-page SEO fields. Limits on these affect long-term SEO. Always check the current documentation and interface, as screens change. Use a free development site only for practice or portfolio, never for client sites.
 
+## 4.8 Internal links: placement, wording and checks
+- **Principle**: Internal links spread value between pages and help crawlers find them, so placement and wording matter. **Evidence**: general (the per-link value arithmetic in vendor guides is a simplification, not a measured fact) and primary-source for descriptive anchors.
+- **Moves**: start with a few contextual links per article, since each link dilutes the others; prefer links inside the body to footer or sidebar links; use descriptive, varied anchors that name the target; avoid identical anchors for different pages; link each article to the category or product it supports; find **orphan pages** and link to them from pages that already get traffic; monitor orphans and click depth first.
+- **Balance**: 4.3 suggests a few links in to every new page, while vendor guidance stresses that links dilute one another. Add the links a reader needs; do not scatter them.
+- **Does not hold when**: the site is a dozen pages; navigation already covers every page.
+- Click depth, crawlable pagination and links on large sites: [chapter 10](ch10-templates-catalogues-and-large-sites.md).
+
+## 4.9 Local additions
+- **Principle**: There is no way to request or pay for a better local placement; the platform names three levers: relevance, distance (as data) and prominence (links from other sites, number and score of reviews). Spend effort there, not on paid placement offers. **Evidence**: platform-statement; expert-panel rankings of individual signals are opinions and vary by year.
+- **Services**: a separate page for each distinct service works better than one generic page; group synonyms on that page; link service pages to area pages and to each other; add what people in the area want to know (certifications, areas covered, urgency). **Evidence**: practitioner (guides and expert surveys, no control).
+- **Service-area businesses** that travel to clients should declare the service area instead of showing a fake address, should not create separate listings for the same business in several cities, and should build area pages only with real projects completed there; service-area limits are product rules, so verify the current text (platform-statement).
+- **Restaurants**: publish the menu as readable text, not only an image or PDF; keep holiday hours current, because open status at the moment of search is reported by an expert survey as a strong factor in map results (general).
+- **Structured data** for local business requires name and address and recommends further fields (opening hours, telephone, coordinates); use the most specific subtype and avoid area pages that differ only by city name. Structured data is not required to appear in results.
+- Listing fields, categories, posts, competitor grids: `local-seo-and-service-sites`.
+
 ## Common Mistakes
 - Many pages, one intent; no clear primary page.
 - Orphan pages and pages 5+ clicks deep.

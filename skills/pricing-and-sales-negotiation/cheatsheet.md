@@ -62,6 +62,37 @@ Price first and no buying intent in 30-60 days · not the decider · commodity m
 ## Hand-offs
 Time tracking, CRM, invoices → `freelance-designer-ops` · delivery and persuasion craft → `public-speaking-persuasion` · segmentation, pricing strategy, BATNA → `marketing-mba` · concept → `creative-director` · contracts, tax → professionals.
 
+## Margin Arithmetic (Ch13; illustrations, use your own costs)
+| Check | Rule |
+|---|---|
+| Minimum rate | (income + costs + reserves) ÷ realistically billable hours; a floor, not a market price |
+| Discount | Contribution = price − variable cost; units needed = old contribution ÷ new contribution (price 100, cost 60, 20% off: sales must double) |
+| Gross margin | Not enough: subtract unpaid revisions, account time, fees, subcontractors |
+| Price rise | Max tolerable volume loss = increase ÷ (margin share + increase) (10% on a 40% margin: 20%) |
+| Discounts | Planned, purposeful, conditional, dated; check the most generous combination |
+| Rise rollout | Value first, new clients first, notice to existing, watch about three months |
+
+## Willingness to Pay and Tests (Ch14)
+Ask four questions in the same order (too expensive / expensive but considered / bargain / too cheap to trust), read the crossings as an interval, then confirm with behaviour. One price per person, random groups, new clients first. Anchoring and decoys: replication mixed, so test; only real reference prices.
+
+## Subscription, Usage and Tiers (Ch15)
+Metric grows with value, is understood and predictable. Show consumption before the limit. Per-client margin, not only gross. Free entry: cost per free user, a limit that still shows value, a path to paid. Three to five tiers, each includes the previous one, no giant jumps. Upgrade after a result.
+
+## Deal Progress in a Business Sale (Ch16)
+| Item | Rule |
+|---|---|
+| Opportunity | Real problem + decider + time horizon; "what if nothing is solved in three months?" |
+| Questions | Situation, problem, implication, need-payoff, in flexible order |
+| Pain test | Own words, measurable, named person |
+| Champion | Proven by access, non-public information, action between meetings; else "unconfirmed" |
+| Urgency | A real event or the buyer's own monthly cost; never "decide now" |
+| Next step | Date and owner at the end of every meeting; short shared plan |
+| Price | After quantified problem, a decider and known criteria; honest range if pressed |
+| Free work | Capped (about an hour); brief confirmed before any design |
+
+## Rights and Multi-Issue Deals (Ch17)
+Trade fee, deliverables, rights, duration, timing, revisions and payment together. Itemise scope and rights, not hours. Time-limit rights and name channels. Dispute: agreed scope + two costed options. Large-first request only if the large offer is real.
+
 ## Price Filter, Client Mix and Late Payers (Ch03, Ch05, Ch11, Ch12)
 | Item | Rule of thumb (illustrative, test it) |
 |---|---|
@@ -72,3 +103,44 @@ Time tracking, CRM, invoices → `freelance-designer-ops` · delivery and persua
 | Late payer | Hardship vs habit; instalments, advance payment, pause on non-payment; match supplier terms to receivable terms |
 | Post-sale question | "What almost stopped you from buying?" |
 | Scarcity | Capped intake with selection works only if the cap is real |
+
+## Calls and Discovery Craft (Ch18, Ch19)
+| Item | Rule |
+|---|---|
+| Opening | Name, company, one specific reason, one question, meeting with two date options; the goal is the meeting, not the sale |
+| Opening objections | Acknowledge, ask, restate value in their time; ask once or twice, then propose a later contact |
+| Gatekeeper | Honest request for help; never imply a connection you do not have |
+| Warm vs cold | Referrals and criteria-matched warm lists first; check channel rules |
+| Talk share | Lead with questions; one vendor's data (correlation only) associate the seller talking well under half with better outcomes; track your own |
+| Depth | Three or four problems, surface to impact; short-term and long-term goals; ask "what changed?" at each follow-up |
+| Executives | Few, sharp questions; gather detail from managers first |
+| Hold back | Share what and why; keep the detailed how until scope is agreed |
+| Lost deal | Facts in one column, hypotheses in another; ask the buyer |
+
+## Value Story, Objections, Closing, Proof (Ch20)
+| Item | Rule |
+|---|---|
+| Value positions | More for less, same for less, more for the same, more for more: claim one credibly |
+| Chain | Feature, benefit, measurable result, comparable case |
+| Objection types | Budget, authority, need, timing: name the type, then explore before answering |
+| Log | Count objections by type each month; recurring in discovery means qualification, after the proposal means offer or price |
+| Close | Ask for a dated next step; check problem, value, decision path first; urgency only if real |
+| Follow-up | Concise summary, next steps, promised information; a specific new reason, not "just checking in" |
+| Case study | Start figures, actions, timeframe, measure, similarity; agree measures at the start of the job |
+
+## Pricing Strategy and Payment Models (Ch21, Ch22)
+| Item | Rule |
+|---|---|
+| Floor and ceiling | Cost = floor, perceived value = ceiling |
+| Launch | Skimming: clearly superior offer, inelastic demand, lower tier for later segments. Penetration: long-term list price plus dated intro discount. Aligned: needs a visible reason |
+| Elasticity | % change in quantity ÷ % change in price; above 1 a rise lowers revenue, below 1 it raises it; check margin too |
+| Sensitivity | Lower with satisfied customers and brand building; higher with frequent promotions |
+| Value map | Money value, psychological value, distinctness, switching risk |
+| Payment model | By how value is consumed: handover = one-off, instalments = recurring; lifetime test on revenue per customer |
+| Annual / lifetime | Annual postpones churn to renewal; lifetime gives up recurring revenue: keep small, limits in contract |
+| Plans | Two to four, one customer type each; review expansion, distribution, time to upgrade, churn per plan |
+| Price rise | Value first, notice (a platform guide suggests about 30 to 60 days), optional lock for loyal clients |
+| Reduction | Consumer goods, Italy/EU: reference is the lowest price of the previous 30 days; verify the current text |
+
+## Sales Numbers (Ch23)
+Win rate = won ÷ opportunities. Cycle length = total days ÷ deals. Velocity = (opportunities × win rate × average value) ÷ cycle length. Diagnose the stage with the biggest loss, change one thing, measure a few weeks. Before scaling: works without me, stages measured, one repeatable channel.

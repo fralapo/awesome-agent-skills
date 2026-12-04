@@ -33,6 +33,15 @@ No single design process is universally correct — but having a repeatable proc
 3. Sketch multiple rough directions before committing to one in a design tool — cheap exploration prevents expensive rework.
 4. Budget for multiple testing/iteration rounds in Deliver — validating and refining a solution is rarely a single pass.
 
+## Five-Phase Human-Centred Cycle (alternative view)
+**Principle.** A human-centred method moves through five phases: empathise, define, ideate, prototype, test. The process is not linear: phases repeat or overlap, and what testing reveals sends you back.
+**Moves.**
+- Empathise by setting aside assumptions about the audience; define the problem as a need of the people, not a wish of the client; generate several different options; build cheap prototypes to find limits; test with real people.
+- Plan at least one loop back after testing, and keep prototypes cheap so that going back costs little.
+**Evidence.** general.
+**Trade-off.** Many professionals do not follow the phases literally; use the method as a reminder not to start from the solution.
+**Does not hold when.** The solution is already fixed by contract: then use it as a test checklist.
+
 ## Connects To
 - **Ch3**: Double Diamond's diverge/converge rhythm is the same pattern named there as part of design thinking's abductive process (and the reminder that real projects often run through it more than twice — "triple/quadruple diamonds").
 - **Ch12**: the UX Iceberg's bottom-up ordering (strategy → structure → visuals) maps onto Discover/Define happening before Develop/Deliver.

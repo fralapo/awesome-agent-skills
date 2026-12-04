@@ -54,6 +54,20 @@ In a shop, three things come before traffic: **conversion rate, average order va
 ## 7.9 Platform choice and business model
 - **Position**: Choose the platform by budget, in-house skills, expected volume, need for content and search control, and integrations; "the agency knows it" is not a reason. Ensure you own the data and have access. Have at least one paid and one organic channel, and cover both new and returning customers. A large brand's tactics do not automatically scale down.
 
+## 7.10 Checkout fields and accounts
+- **Principle**: Long checkout forms and forced account creation add friction; each field not needed for delivery or payment lowers completion.
+- **Moves**: Keep only fields needed for delivery and payment; offer guest checkout and invite account creation after purchase; hide optional fields such as coupon codes; make billing the same as shipping by default. A vendor study reports checkout forms averaging well above what delivery and payment need (snapshot 2026-12-04; orientation only).
+- **Evidence**: vendor-benchmark.
+
+## 7.11 Browsing context and local payment methods
+- **Principle**: Conversion can differ by context: a checkout opened inside an in-app browser may lack the autofill and wallet payments a standard browser offers.
+- **Moves**: Test checkout in the browsers and apps your audience actually uses; confirm autofill and wallets work in each; compare conversion by context. When a funnel leaks, compare add-to-cart and checkout rates to see whether the cause is price, offer or an ad-site mismatch, and check that payment methods used locally are available.
+- **Evidence**: practitioner; the source has a commercial interest, so treat any figure as anecdotal.
+
+## 7.12 Depth for top products
+- For the top products write deeper unique content and place reviews and photos near the purchase decision. One guide suggests descriptions up to about a thousand words for the top tens of products: an indication, not a threshold.
+- **Evidence**: practitioner.
+
 ## Common Mistakes
 - Mandatory registration; final price only after the address.
 - Thin or manufacturer-copied product text.

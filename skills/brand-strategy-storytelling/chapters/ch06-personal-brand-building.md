@@ -98,3 +98,36 @@ Build in this order: (1) role title and years of experience; (2) industries work
 - [ ] Headline built from searchable terms, with no personal tags?
 
 Hand-offs: platform mechanics and funnels → `social-algorithm`; oral delivery of the story → `public-speaking-persuasion`.
+
+## Additions: uniqueness, boundaries, honest self-promotion and fragility
+
+### Uniqueness is what a competitor cannot easily copy
+- **Principle**: Uniqueness is an experience, a point of access, a voice or a place, not simply being different. Personal experience differentiates a channel from competitors.
+- **How it works**: The overlap of what you can do, what you have access to (places, people, processes) and the ways you speak is hard to copy. Community forms when people recognise both the theme and the person.
+- **Moves**: Make three lists (can do, access to, ways of speaking) and look for the overlap. Tell real experiences and show the process so viewers can trust the result. A repeated verbal habit works while it feels natural and becomes noticeable when it feels forced.
+- **Evidence**: general (derived from practice and a few illustrative cases); practitioner (one testimony for the experience point). Not a measured effect.
+- **Trade-off**: A rare overlap is defensible but may be a small audience (ch03 niche tests).
+- **Does not hold when**: the "access" cannot be shown or is not yours to show.
+
+### Decide what you show and what stays out
+- **Principle**: Decide in advance which parts of personal life you show and which stay out, calmly rather than under publishing pressure.
+- **Moves**: Choose the chapters that serve the positioning (values, professional path, method, a slice of daily life) and write the boundary in a few lines to reread when unsure. A restricted audience list can carry more intimate content for existing clients. Protect people who did not choose to appear, such as children or clients.
+- **Evidence**: general.
+- **Regulated**: images and data of other people, especially minors and clients, are regulated. Dated theory, Italy/EU, snapshot 2026-12-04: verify the current text; use written permission or anonymise a case.
+
+### Self-promotion that does not read as bragging
+- **Principle**: A result shown without the path or the reason reads as bragging.
+- **Moves**: Frame each piece around what you learned and how it helps the viewer; include doubt, error and correction, which make the rest credible. For a result use the sequence: what I did, what went wrong, what I would do today; end with a question that invites a reply. Show the working method as it happens (a draft taking shape, a decision explained, a result with the client's permission); a short recurring example answering the most frequent question shows competence without selling.
+- **Evidence**: practitioner (guides and one single-account test pointing the same way; not a proven rule).
+- **Risk**: Showing client work or data without consent; use written permission or anonymise.
+
+### Positioning as a short sequence
+- **Principle**: A positioning sequence can be built from five frames, each doing one job: the problem in the client's own words; who you work for; your method in one sentence; proof (a work, a result); one task (a question, an invitation to write).
+- **Moves**: Publish it as a fixed weekly slot with the same structure and watch the replies. Without a real example in the proof frame, positioning stays a statement; get the client's consent before showing a result.
+- **Evidence**: general.
+
+### The fragility of a one-person brand
+- **Principle**: A brand built on one person's point of view is distinctive but fragile: controversy about the person becomes controversy about the brand.
+- **Moves**: Share a clear opinion on one theme, behind-the-scenes work, mistakes and lessons, answers to followers' questions. Document a repeatable format and bring a second voice or a team story in early. Reputation builds from repeated useful participation, not from one viral post: choose one audience and one thesis, make each post a proof of that thesis and keep publishing regular proofs over several weeks (practitioner; check with your own results). For a personal brand, positioning comes before publishing because the person is the product (vendor-benchmark).
+- **Evidence**: practitioner; individual cases were not verified, the point is a general risk observation.
+- **Risk**: Relying on one face with no backup: if that person is absent or criticised, the whole account is exposed. Safe alternative: document the format and a second voice early. See also ch11 section 11.4.

@@ -88,4 +88,14 @@
 
 **Sub-query map** — using the synthetic sub-queries of a fan-out as a map of themes to cover, rather than as a keyword list (Ch9).
 
+**Crawler by function** — the split of a service's crawlers into search indexing, model training and user-triggered fetches, each controllable separately; blocking the search one removes the site from that service's AI answers (Ch15).
+
+**Cited vs recommended** — two separate problems: being used as a source (technical readability and sourcing) and being proposed as the answer (clarity of who the brand is for and what it replaces) (Ch11, Ch15).
+
+**Eligibility (snippet)** — the precondition for being cited in an AI summary: the page is indexed and allowed to show a snippet (Ch15).
+
+**Gap score (competitive)** — a working score per competing domain from query overlap, intent match, formats owned and publishing cadence, used to queue briefs (Ch11).
+
+**Run share** — the share of repeated runs of a prompt in which the site is cited or mentioned, with recent runs weighted more; the unit that replaces a single screenshot (Ch11).
+
 **Training bot vs citation bot** — in server logs, crawlers that collect material for model training versus fetchers that retrieve pages to answer a live query; repeated visits by the second kind suggest a page is used (Ch11).

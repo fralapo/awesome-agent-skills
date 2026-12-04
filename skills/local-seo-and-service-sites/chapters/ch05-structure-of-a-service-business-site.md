@@ -47,6 +47,11 @@ Decide the page map first (a sheet with URL, type, keyword, H1, internal links),
 ## 5.10 A 30-day order (position)
 Listing and landing page first (hours, not weeks); then structure and sitemap; then service pages and the owner interview; then links, mentions and indexing checks; then technical review. Re-read the map after about two weeks, then add neighbourhood pages. Real results are commonly said to take months; any specific timeline is **Unverified**.
 
+## 5.11 Four questions a local page answers at once
+- **Principle**: A local page answers where the business is, when it is open, how to contact it and what it offers, without scrolling for any of them.
+- **Moves**: Address and opening hours in a prominent position; a call button that works on phones; a map; a gallery of work; reviews when available; online booking only if the business takes appointments. Which sections are needed depends on the business type.
+- **Evidence**: general (broadly accepted practice, not a measured result).
+
 ## Common Mistakes
 - Title "Home" or the brand name only.
 - One page for all services; services unreachable by links.

@@ -1,6 +1,6 @@
 ---
 name: crypto-and-digital-assets
-description: "Conceptual knowledge of crypto-assets, not advice and not forecasts: blockchain, UTXO and account models, Bitcoin issuance, halving, mining and security, wallets and custody (seed phrase, recovery testing, custodial versus self-custody), Lightning, exchange and lender failures as case cards, notes and funds versus holding the asset, digital money as claim versus bearer value, convenience spreads, DeFi (stablecoin pegs, automated market makers, liquidation, staking, impermanent loss), derivatives and on-chain descriptors with cycle claims as testable hypotheses, valuation without cash flows, token launches and memecoin control mechanics, risk for volatile assets, tax concepts (dated Italy snapshot), and scams with compounding checks. Use when the user asks how a crypto mechanism works, what a risk is, how to test a claim, how custody options compare, how a failure happened, or what a token launch or market metric measures. No recommendations, no price forecasts."
+description: "Conceptual knowledge of crypto-assets, not advice and not forecasts: blockchain, UTXO and account models, consensus and forks, Bitcoin issuance and mining, wallets and custody, Lightning, exchange and lender failures as case cards, notes and funds versus the asset, digital money as claim versus bearer value, DeFi (stablecoin pegs, market makers, liquidation, staking), smart contracts, oracles, dapps, DAOs and degrees of decentralisation, NFTs and token-based games or loyalty programmes, derivatives and on-chain metrics with cycle claims as hypotheses, valuation without cash flows, token launch controls, risk sizing, tax concepts (dated Italy/EU snapshot 2026-12-04) and scams. Use when asked how a crypto or web3 mechanism works, what a risk is, how to test a claim, how custody compares, or how a failure or launch happened. No recommendations, no price forecasts; Italian filing detail goes to personal-finance-italy."
 allowed-tools:
   - Read
   - Grep
@@ -8,7 +8,7 @@ argument-hint: [mechanism, risk, claim to test, case, token launch, or chapter n
 ---
 
 # Crypto-Assets and Digital Assets
-**Chapters**: 13 | **Corpus**: a synthesis of theoretical material on crypto-assets and digital finance | **Generated**: 2026-11-14
+**Chapters**: 15 | **Corpus**: a synthesis of theoretical material on crypto-assets and digital finance | **Generated**: 2026-11-14 | **Extended**: 2026-12-04
 
 ## Role and Boundaries
 
@@ -50,6 +50,9 @@ Diagnose first: is the question a mechanism, a risk comparison, a claim to test,
 | Funding, open interest, liquidation cascades, on-chain holder and realised-price metrics, fund flows, cycle hypotheses, sizing volatile assets | [ch11](chapters/ch11-derivatives-on-chain-descriptors-and-cycle-hypotheses.md) | ch08, ch05 |
 | Digital money: claim versus bearer value, offline cash, central-bank digital currencies, convenience spreads | [ch12](chapters/ch12-digital-money-claims-and-convenience-costs.md) | ch01, ch07 |
 | Token launches, mint and freeze controls, pool depth, insiders and snipers, creator fees, unlocks | [ch13](chapters/ch13-token-launches-memecoins-and-insider-advantage.md) | ch07, ch10 |
+| Smart contracts, oracles, dapps, DAOs, "is it really decentralised?", TVL, signing risks | [ch14](chapters/ch14-smart-contracts-oracles-daos-and-degrees-of-decentralisation.md) | ch07, ch10 |
+| NFTs, checking a contract address, play-to-earn, token-based loyalty or phygital projects | [ch15](chapters/ch15-nfts-tokenised-items-and-token-based-rewards.md) | ch14, ch10 |
+| Proof of work vs stake, node roles, forks | [ch01](chapters/ch01-blockchain-ledgers-and-utxo.md) section 1.9 | ch02 |
 | Quick lookup | [cheatsheet.md](cheatsheet.md), [patterns.md](patterns.md), [glossary.md](glossary.md) | |
 
 ## The Core Principles (recurrence order)
@@ -69,6 +72,8 @@ Diagnose first: is the question a mechanism, a risk comparison, a claim to test,
 13. **Leverage shows up in funding, open interest and liquidations.** Read each with its definition, venue and lag.
 14. **Speculation has no anchor: size it, do not value it.** Without cash flows, the loss budget is the tool.
 15. **Launch mechanics decide who pays first.** Supply controls, pool depth and fees come before the story.
+16. **Decentralisation is a degree.** Ask who holds the keys, who can change the rules and what outside data the code trusts.
+17. **Remove the token and see what is left.** For games, rewards and collectibles, the benefit must stand without the token.
 
 ## Chapter Index
 
@@ -85,6 +90,8 @@ Diagnose first: is the question a mechanism, a risk comparison, a claim to test,
 11. [Derivatives and on-chain descriptors, and cycles as hypotheses](chapters/ch11-derivatives-on-chain-descriptors-and-cycle-hypotheses.md)
 12. [Digital money, claims on issuers and convenience costs](chapters/ch12-digital-money-claims-and-convenience-costs.md)
 13. [Token launches, memecoins and insider advantage](chapters/ch13-token-launches-memecoins-and-insider-advantage.md)
+14. [Smart contracts, oracles, dapps, DAOs and degrees of decentralisation](chapters/ch14-smart-contracts-oracles-daos-and-degrees-of-decentralisation.md)
+15. [NFTs, tokenised items and token-based rewards](chapters/ch15-nfts-tokenised-items-and-token-based-rewards.md)
 
 ## Topic Index
 
@@ -126,6 +133,18 @@ Diagnose first: is the question a mechanism, a risk comparison, a claim to test,
 - **Staking, slashing** -> ch07
 - **Token unlocks, concentration of supply** -> ch13
 - **UTXO, change, clustering** -> ch01
+- **Consensus designs, Sybil resistance, node roles, hard and soft forks** -> ch01 (1.9)
+- **Smart-contract limits, atomic swaps, upgrade keys** -> ch14
+- **Oracle, single point of failure** -> ch14
+- **Dapp front end versus contract, censorship resistance** -> ch14
+- **DAO membership, voting power, multisig treasury** -> ch14
+- **TVL, centralised versus decentralised venue risk map, approvals, ordering attacks** -> ch14
+- **Web3 and metaverse as labels, degrees of decentralisation** -> ch14
+- **NFT, contract address and token ID, fake provenance, credentials** -> ch15
+- **Play-to-earn, token-in-game test, portability of items** -> ch15
+- **Loyalty and phygital projects, benefit before technology** -> ch15
+- **Stablecoin backing types** -> ch07 (7.10)
+- **Payment requests in crypto, look-alike transfers** -> ch10 (10.12)
 
 ## Related Skills
 
@@ -137,4 +156,4 @@ Diagnose first: is the question a mechanism, a risk comparison, a claim to test,
 
 ## Scope & Limits
 
-Practical theory covering ledger design, issuance, custody, digital money, off-chain payments, counterparty failures, wrappers, DeFi, token launch mechanics, statistical testing of price claims, tax logic and scams. Token launches are described generically; no project is assessed. Not covered: specific products or venues, trading signals, price targets, portfolio construction for a person, legal advice, jurisdiction-specific rules beyond the dated Italy snapshot. Numbers come from worked examples and dated samples and are illustrative. The skill gives no legal, tax or investment guarantee.
+Practical theory covering ledger design, issuance, custody, digital money, off-chain payments, counterparty failures, wrappers, DeFi, smart contracts and DAOs, NFTs and token-based programmes, token launch mechanics, statistical testing of price claims, tax logic and scams. Token launches are described generically; no project is assessed. Not covered: specific products or venues, trading signals, price targets, portfolio construction for a person, legal advice, jurisdiction-specific rules beyond the dated Italy snapshot. Numbers come from worked examples and dated samples and are illustrative. The skill gives no legal, tax or investment guarantee.

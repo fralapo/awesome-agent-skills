@@ -1,19 +1,36 @@
 ---
 name: social-algorithm
-description: "Organic personal-brand growth and Instagram algorithm dynamics: indirect selling, interest-based distribution and the interaction loop, the three pillar metrics and a performance diagnostic matrix, hooks, Stories, reposts, bio anatomy and profile-funnel components, six acquisition funnels without ads, content by awareness level and audience stage, late-era ranking priorities and long-form integration, awareness levels, delegation and content systems, dynamic video techniques, scaling principles, plus YouTube positioning, on-camera energy and content-first channels, revenue predictability and funnel tracking, paid live events, a phased playbook for accounts starting from zero, and creator revenue layers with interest-graph distribution. Use when the user plans Instagram or YouTube content, asks why a post or reel underperformed, wants clients from social without advertising, writes hooks, a bio or a funnel, builds a personal brand, or sets up a content routine, even if they never say 'algorithm'."
+description: "Organic social growth: personal-brand system and Instagram and platform algorithm dynamics. Covers indirect selling, interest-based distribution, pillar metrics, hooks, Stories, bio and profile funnels, acquisition without ads, delegation, dynamic video, YouTube positioning, revenue predictability, starting from zero, strategy chain, audits, pillars, calendars, ranking statements, formats, repurposing, community, forums, channel choice, local and B2B social, listening, professional-network and short-video practice, creator accounts, lives, messaging windows, profile search words, posts as tests, brand short video, shop content path. Use when the user plans social content or a calendar, asks why a post underperformed, wants clients from social without ads, writes hooks or a bio, repurposes content, or sets a routine, even without the word 'algorithm'. Scope: organic social; paid delivery, creator campaigns, channel-specific video tactics and brand voice go to other skills."
 allowed-tools:
   - Read
   - Grep
-argument-hint: [topic, framework name, or ch01-ch18]
+argument-hint: [topic, framework name, or ch01-ch34]
 ---
 
 # Social Algorithm & Personal Brand — Organic System
-**Chapters**: 18
+**Chapters**: 34
 
 ## How to Use This Skill
 - **No args** → read the Core Frameworks below
 - **Topic** → "explain indirect selling", "how to write a video script", "algorithm metrics" → load the relevant chapter
-- **Chapter** → "ch01" or "ch18" → load that specific chapter
+- **Chapter** → "ch01" or "ch34" → load that specific chapter
+- **Profile photo / banner / highlights / bio formula / profile name and username keywords / words a video is found by / indexing by outside search** → ch32
+- **Post as a test / recipient sentence / niche by intersection / ideas from outside / ten people and comments first / volume-to-quality switch / batching** → ch33
+- **Format worth keeping (four checks) / brand short video stages and voice / sound timing / online shop content path / seasonal need sheet / honest community votes** → ch34
+- **Story method, tension arc, link sticker, sales and B2B story sequences** → ch22 section 10; **carousel from video, fixed template, safe zones, export rules** → ch21 section 9
+- **Reshare / tag / republish a post / first hours / backlash / editing a post (professional network)** → ch28
+- **Short-video feed: classification, eligibility, hashtags and search words, series, trends, judging results over weeks** → ch29
+- **Account type / payment programmes / live sessions / bots / labelling / attention into a business** → ch30
+- **One role per platform / community management / calendar upkeep and checklist / messaging window and keyword automation / shop roles** → ch31
+- **Which channels / local business / customer content and reviews / employee voice** → ch24
+- **Plan review / seasonal calendar / approval flow / frequency and timing as tests / B2B content** → ch25
+- **Idea flow / hook / packaging / retention review / studying other videos** → ch26
+- **Text posts on a professional network / social listening / comments into insight / trends as hypotheses** → ch27
+- **Strategy chain / profile and competitor audit / content pillars / editorial calendar / posting rhythm / trends at three speeds** → ch19
+- **What platforms say about ranking / signals by surface / engagement bait / hashtags vs keywords / format roles** → ch20
+- **Formats / script template / carousels / repurposing vs crossposting** → ch21
+- **Stories / story order / stickers / story sequences** → ch22
+- **Replies, negative comments, community rituals, forum conduct** → ch23
 - **Why a personal brand / AI-era case / documentation mindset** → ch09
 - **Algorithm lookup** → algorithm knowledge base (era evolution, diagnostic matrix, hook patterns, repost strategy) → ch07
 - **The Loop / movement / content differentiation** → ch10
@@ -215,6 +232,27 @@ Platforms move from young and light to professional and paid; reach that was fre
 ### Starting From Zero (Ch 15)
 Order: offer and positioning, movement (4-6 directional pieces a week), proactive conversations, then sales structure; first clients typically in 3-4 months when phases are done properly.
 
+### Strategy Chain, Pillars and Editorial Plan (Ch 19)
+A social plan is a chain: business goal, audience, channels, content, measures. Audit profiles as an inventory first; compare competitors on one identical grid and copy the mechanism, not the content. Three to five pillars, each tied to a goal, split into micro-themes; test a new strand for a fixed window against one metric. The calendar crosses theme and channel, keeps free slots, and is built around a rhythm the team can sustain. Trends come at three speeds (years, months, days); a trend serves the objective.
+
+### What Platforms Say About Ranking (Ch 20)
+Platforms publish signal categories, not weights: predicted viewer response (watch, finish, share, comment, follow, skip), the video's own attributes and context. Different surfaces of one platform follow different signals. Reported reducers: watermarks, low resolution, reposts, engagement bait, pods. Hashtags are weak; keywords in captions and profile serve search. Formats play roles (short video for reach, carousels for saves); vendor correlations are hypotheses to test.
+
+### Formats, Carousels and Repurposing (Ch 21)
+A format is a macro format plus one distinctive element; a five-block script template keeps production fast. Carousel: one idea per slide, promise first. Repurposing adapts the core idea with a new angle per channel; crossposting and reposting are different acts with their own errors; count the channels you can maintain.
+
+### Stories and Community (Ch 22, Ch 23)
+Stories serve followers: judge them by replies, prepare them, give recurring segments names, use stickers as small tasks. Community means visible exchange: reply in fixed windows, triage by type, set three guardrail tiers, never feed trolls. In forums: learn the rules, answer first, declare affiliation, no links from new accounts.
+
+### Channels, Plan Review, Craft and Listening (Ch 24 to Ch 27)
+Score channels on the same criteria, keep one main and one support channel, give every channel an owner and a time budget. Local customers move through discovery, verification and contact; customer content needs consent. Read plans by objective, pillar mix and promotional share, turn each finding into a decision, treat frequency and timing as ranges to test, run seasonal work backwards from the launch with two-stage approval. B2B content follows buying stage and role and is measured by business results. Write the hook line before cutting, study structure not content, review retention at fixed points. On a professional network lead with a concrete experience; listening informs decisions, and automated sentiment needs a human check.
+
+### Profile Search, Posts as Tests and Brand Short Video (Ch 32 to Ch 34)
+The profile is the first commercial document and the first lines of a caption are its title: put the searched words in the name, bio, speech and on-screen text. Write a hypothesis and a recipient sentence before publishing, judge a post by who it attracted, find a niche by intersection and start with ten reachable people. A format is kept if it is recognisable, repeatable, valuable and distinctive; a shop maps content to the purchase path and measures orders; community votes must be honoured.
+
+### Professional Network Practice, Short-Video Feeds, Creator Accounts and Channel Roles (Ch 28 to Ch 31)
+Share with a position, tag only involved people, republish with a new hook, reply early and personally, answer criticism once on the merits, treat editing and news placement as unproven levers. On short-video feeds relevance, not follower count, opens distribution; a consistent topic and the same words in speech, text and caption help classification; keep content eligible; judge results over weeks, ask which mechanism produced a spike. Choose the account type by goal, never plan income from a per-view rate or gifts, keep lives as a recurring appointment, avoid artificial engagement, label commercial and AI content (verify the current text). Give each platform one role, split social management from community management, keep the calendar to what the team updates, prepare approval for reactive posts, stay inside messaging windows.
+
 ---
 
 ## Chapter Index
@@ -239,6 +277,22 @@ Order: offer and positioning, movement (4-6 directional pieces a week), proactiv
 | [ch16](references/ch16-essay-video-series-and-audience-signals.md) | The Essay-Video Series & Reading Audience Comments | Series structure (thesis, carrying metaphor, honest evidence, moves, closing question), comments as research, genre ethics |
 | [ch17](references/ch17-creator-revenue-layers-and-platform-distribution.md) | Creator Revenue Layers and Platform Distribution Models | Revenue layers and RPM orders of magnitude, interest graph versus social graph, growth mechanics, channel business-plan questions |
 | [ch18](references/ch18-platform-life-cycle-content-volume-and-editorial-review.md) | Platform Life Cycle, Content Volume and Editorial Review | Platform life cycle, rented attention, lookalikes, quantity-first publishing, own format, objective-per-piece review, mean vs median, owned assets |
+| [ch19](references/ch19-strategy-chain-audit-pillars-and-editorial-plan.md) | The Strategy Chain, Audit, Content Pillars and the Editorial Plan | Goal-to-measure chain, KPI by goal, profile and competitor audit, pillars and micro-topics, calendar fields and cadence, rhythm, trends at three speeds, launch plan, creator and B2B contexts |
+| [ch20](references/ch20-ranking-signals-by-surface-and-platform-statements.md) | Ranking Signals by Surface, and What Platforms Say | Predicted-response feeds, surfaces, named signals, reducers and originality, engagement bait and pods, keywords vs hashtags, format roles, visual discovery metrics, publishing interfaces |
+| [ch21](references/ch21-formats-templates-carousels-and-repurposing.md) | Formats, Templates, Carousels and Repurposing | Content type by objective, macro format plus distinctive element, five-block template, replicate structure, idea flow, carousels, repurposing vs crossposting vs reposting, wrapper per platform |
+| [ch22](references/ch22-stories-and-ephemeral-formats.md) | Stories and Ephemeral Formats | Relationship role, story ordering signals, frequency test, preparation, three jobs, five containers, segments, sticker tasks |
+| [ch23](references/ch23-community-replies-and-discussion-forums.md) | Community, Replies and Discussion Forums | Reading exchange, reply routine and triage, guardrail tiers, negative comments, rituals and co-creation, community world, gamification, forum conduct, four kinds of negative comment, message sessions, goal-led community, broadcast channels |
+| [ch24](references/ch24-channel-choice-local-business-and-employee-voice.md) | Channel Choice, Local Business Social, Customer Content and Employee Voice | Channel scoring grid, abandoned profile, discovery-verification-contact, local content path, link-in-bio, reviews and catalogues, employee voice |
+| [ch25](references/ch25-plan-review-seasonal-calendars-and-b2b-content.md) | Plan Review, Seasonal Calendars, Approval Flow and B2B Content | Results document, decision per finding, audit cycle, competitor groups, pillar families and twenty-idea test, calendar table, frequency and timing ranges, seasonal layer, two-stage approval, B2B stages and roles |
+| [ch26](references/ch26-idea-flow-hooks-and-short-video-craft.md) | Idea Flow, Hooks, Packaging and Short-Video Craft | Three decisions before filming, collect-filter-develop-package, hook line first, structure over wording, relaunch, brief, retention review at 48 hours and 7 days |
+| [ch27](references/ch27-professional-network-posts-and-social-listening.md) | Text Posts on a Professional Network, and Social Listening | Experience posts, four-part post, dwell time, format and link disagreements, comment substance, monitoring vs listening, comment grouping, trends as hypotheses |
+| [ch28](references/ch28-professional-network-practice-sharing-tagging-republishing-and-criticism.md) | Professional Network Practice | Proven promise, share with a position, tagging, republishing, personal pillars vs company page, pattern library, first hours, backlash, editing and news sections |
+| [ch29](references/ch29-short-video-feed-practice-classification-eligibility-series-and-review.md) | Short-Video Feed Practice | Relevance over followers, two feeds, signals and classification, eligibility, search words and hashtags, hook failure, native language, series, idea archive, trend checks, review windows, spikes |
+| [ch30](references/ch30-creator-accounts-payment-programmes-live-sessions-and-attention-to-business.md) | Creator Accounts, Payment Programmes, Live Sessions | Account type by goal, three levels, eligibility, revenue routes, qualifying views, live appointment, moderation, artificial engagement, labelling, three-reading audit, attention into a business |
+| [ch31](references/ch31-channel-roles-community-management-workflow-and-messaging-windows.md) | Channel Roles, Community Management, Workflow, Messaging Windows | One role per platform, four parts of community management, value-to-request balance, production cycle and checklist, reactive readiness, shop roles, messaging window and keyword automation |
+| [ch32](references/ch32-profile-as-search-surface-and-first-commercial-document.md) | The Profile as a Search Surface and First Commercial Document | First commercial document, photo and banner, highlights, bio formula and stranger test, name vs username keywords, professional-network search, local info, external indexing, spoken and on-screen words, hashtags |
+| [ch33](references/ch33-posts-as-tests-recipient-sentence-and-starting-small.md) | Posts as Tests, the Recipient Sentence, Niche Choice, Starting Small | Hypothesis and wait, test on non-followers, hit judged by who it attracted, recipient sentence, five-question card, niche intersection, idea archive, ten people, comments first, written volume switch, batching |
+| [ch34](references/ch34-brand-short-video-format-checks-shop-path-and-community-integrity.md) | Brand Short Video, Format Checks, Shop Path, Community Integrity | Four format checks, format as work steps, content-centred, goal to metric, three brand stages and human voice, sound timing, story around the work, shop purchase path, seasonal need sheet, followers vs community, honest votes |
 
 ## Topic Index
 
@@ -372,11 +426,71 @@ Order: offer and positioning, movement (4-6 directional pieces a week), proactiv
 - **Starting from zero / first clients in 3-4 months** → ch15
 - **Time, wasted time, comparison (three blocks)** → ch09
 - **Attention vs trust / aggression vs memorability** → ch09
+- **Social strategy chain (goal to measure) / KPI follows the goal** → ch19
+- **Profile audit / competitor grid / mechanism not content** → ch19
+- **Content pillars / micro-topics / test window / strand** → ch19, ch04
+- **Editorial calendar fields / cadence / free slots / rubric** → ch19
+- **Posting frequency / rhythm you can keep / posting time as hypothesis** → ch19, ch18
+- **Trends at three speeds** → ch19
+- **Launch plan for a new channel** → ch19
+- **B2B and creator contexts for social** → ch19
+- **Recommendation signals / predicted response / surfaces** → ch20
+- **Watermarks, reposts, originality (reduced reach)** → ch20
+- **Engagement bait / pods / automated comments** → ch20
+- **Hashtags vs keywords / search vs feed lifespan** → ch20
+- **Format roles (short video vs carousel) / vendor correlations** → ch20
+- **Visual discovery metrics (saves, outbound clicks)** → ch20
+- **Publishing through a platform interface** → ch20
+- **Format = macro format + distinctive element / five-block script template** → ch21
+- **Carousel slide structure** → ch21, ch07
+- **Repurposing vs crossposting vs reposting** → ch21
+- **Replicate structure, not video** → ch21
+- **Story order signals / story frequency test / story containers / stickers** → ch22
+- **Reply routine / triage / guardrail tiers / negative comments** → ch23
+- **Rituals / co-creation / gamification / community around content** → ch23
+- **Forum participation and self-promotion rules** → ch23
+- **Four kinds of negative comment / message sessions** → ch23
+- **Goal-led community / broadcast channels** → ch23
+- **Channel scoring / one main channel / abandoned profile** → ch24
+- **Local discovery, verification, contact / link-in-bio / catalogue consistency** → ch24
+- **Reviews and customer content (consent) / employee voice** → ch24
+- **Plan as results document / decision per finding / audit cycle** → ch25
+- **Pillar families / twenty-idea test / micro-topic questions / idea archive** → ch25
+- **Posting frequency and best-time disagreement / anti-spam risk** → ch25, ch19
+- **Seasonal plan / backward scheduling / two-stage approval / evergreen base** → ch25
+- **B2B funnel stages / buying committee / business metrics** → ch25
+- **Skip as a negative signal / long videos not penalised / metric per platform / hashtag limits** → ch20
+- **Idea flow / hook line first / relaunch / attention seconds / brief / retention review** → ch26
+- **Studying other videos by structure / unlicensed music** → ch26
+- **Professional-network text posts / dwell time / links in comments** → ch27
+- **Social listening / sentiment check / comments into insight / trends as hypotheses** → ch27
+- **Story sequence structure / sector story patterns / foreign audiences** → ch22
+- **Reshare with a position / tagging / republishing / editing a post / news section** → ch28
+- **Personal pillars vs company page / pattern library / first hours / backlash reply** → ch28
+- **Short-video classification / eligibility for recommendation / watermark disagreement** → ch29
+- **Hashtag mix and search words / hook failure / native language / series and followers** → ch29
+- **Idea archive / production sequence / trend four checks / reaction formats / interaction permissions** → ch29
+- **Review window 30 to 90 days / spike mechanism / "viral" is relative / older videos recirculate** → ch29
+- **Account type / creator programmes / qualifying views / originality review** → ch30
+- **Live sessions / moderation / gifts / bots and bought followers / labelling AI and commercial** → ch30
+- **Three-reading profile audit / attention into a business / creator-led product** → ch30
+- **One role per platform / community management vs social management / 80-20 value-request** → ch31
+- **Calendar upkeep / pre-publication checklist / reactive content readiness / shop roles** → ch31
+- **Messaging window / keyword-to-message automation** → ch31
+- **Profile photo, banner, highlights, bio formula, first commercial document** → ch32
+- **Profile name vs username keywords / words a video is found by / external indexing / local business info** → ch32
+- **Post as a test / hypothesis log / recipient sentence / five questions before creating** → ch33
+- **Niche by intersection / ideas from outside / ten people / comments before posts / volume-to-quality switch / batching** → ch33
+- **Four checks for a format (recognisable, repeatable, valuable, distinctive) / format as work steps** → ch34
+- **Brand short video stages and voice / sound timing / story around the work** → ch34
+- **Online shop content path / seasonal need sheet / followers vs community / honest votes** → ch34
+- **Story method / tension arc / link sticker / sales and B2B story sequences** → ch22
+- **Carousel from video / fixed template / safe zones / export rules** → ch21
 
 ## Supporting Files
 
-- [references/glossary.md](references/glossary.md) — ~85 key terms (frameworks, anti-patterns, tools, metrics)
-- [references/patterns.md](references/patterns.md) — 56 operational techniques (indirect selling, delegation, scripting, metrics, funnels, hook patterns, repost strategy)
+- [references/glossary.md](references/glossary.md) — ~127 key terms (frameworks, anti-patterns, tools, metrics)
+- [references/patterns.md](references/patterns.md) — 71 operational techniques (indirect selling, delegation, scripting, metrics, funnels, hook patterns, repost strategy)
 - [references/cheatsheet.md](references/cheatsheet.md) — quick-reference tables (3 pillar metrics, old vs new algorithm, 4 elements, 5 principles, 6 funnels, diagnostic matrix, the Loop)
 
 ---
@@ -387,6 +501,7 @@ A skill on the organic personal brand system and IG algorithm dynamics. **Langua
 
 **Does not cover**:
 - ADV tactics (Meta Ads, Google Ads) — only the complementarity principle
+- Paid delivery and creator or event campaigns (see `paid-media-management`, `influencer-pr-and-events`); channel-specific YouTube tactics (`youtube-channel-growth`); editing craft (`video-editor`); brand voice and positioning (`brand-strategy-storytelling`). Ch 19 to Ch 34 stay at platform-neutral level and rely on platform statements, vendor studies and practitioner rules, labelled as such.
 - Platforms: TikTok / LinkedIn are mentioned but without vertical strategies. YouTube now has a dedicated chapter (ch11) covering on-camera energy, positioning, showcase/sponsor monetization, and constancy — but not YouTube-specific tactics like SEO, thumbnails, or the algorithm itself
 - Legal, fiscal, and accounting aspects of the creator business
 - Tools other than Turbo Scribe + an AI assistant

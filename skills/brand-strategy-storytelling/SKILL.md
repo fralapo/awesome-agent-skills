@@ -1,14 +1,14 @@
 ---
 name: brand-strategy-storytelling
-description: "Brand strategy, positioning and storytelling: what a brand is and how to measure it (brand ladder), client discovery and brand attributes, positioning and niche selection (one owned claim, good-and-different matrix, brand core), brand voice and messaging hierarchy, brand story arcs (normal-explosion-new normal, emotion audit), personal brand building, audience trust, portfolio and case-study storytelling, and copy that sells (diagnose before writing, ADAP). Use whenever someone asks to position a brand, person or small studio, pick a niche or persona, write a brand story, positioning statement or tagline, find a brand voice, structure a case study or portfolio, build a personal brand, review landing-page or sales copy, or explain why a brand feels generic. Not for pricing and negotiation, visual identity, ad concepts or Instagram mechanics, which it hands off."
+description: "Brand strategy, positioning and storytelling: what a brand is and how to measure it, client discovery, positioning statements and niche choice, brand frameworks (value proposition, mission, prism, archetypes, equity, architecture), voice and messaging, distinctive assets and guidelines, story arcs and story jobs, personal brand, employer brand, audience trust, case studies and portfolios, copy that sells, brand audits, provable claims and naming. Use whenever someone asks to position a brand, person or small studio, write a brand story, positioning statement, value proposition or tagline, set a voice or guideline, audit a brand or its consistency, check a sustainability or origin claim, review landing-page copy, or explain why a brand feels generic. Not for pricing, visual identity, ad concepts, platform mechanics or email craft, which it hands off."
 allowed-tools:
   - Read
   - Grep
-argument-hint: [task, topic, or chapter number — e.g. "positioning statement", "case study", "brand voice", "ch06"]
+argument-hint: [task, topic, or chapter number — e.g. "positioning statement", "brand guidelines", "employer brand", "ch10"]
 ---
 
 # Brand Strategy & Storytelling
-**Chapters**: 9 | **Corpus**: theoretical notes on branding, positioning, personal branding, storytelling and copywriting, distilled and de-duplicated | **Generated**: 2026-11-06
+**Chapters**: 18 | **Corpus**: theoretical notes on branding, positioning, personal branding, storytelling and copywriting, distilled and de-duplicated | **Generated**: 2026-11-06 | **Extended**: 2026-12-04
 
 This skill holds only what the neighbouring skills do not already teach, or teach less deeply. Where a neighbour owns the topic, this file points to it instead of repeating it.
 
@@ -49,6 +49,15 @@ The brand strategist **decides what the brand stands for, to whom, and how it sa
 | Building an audience and trust over time, content as experiment, true fans | [ch07](chapters/ch07-audience-trust-and-content-engine.md) |
 | Case studies, portfolios, process-heavy case structure, real proof, submissions, outreach messages | [ch08](chapters/ch08-portfolio-and-case-study-storytelling.md) |
 | Landing pages, sales pieces, cold emails, carousels as persuasion, writing practice | [ch09](chapters/ch09-copy-that-sells.md) |
+| Positioning statement templates, value proposition, USP, mission and vision, identity prism, archetypes, brand pyramid, equity, architecture, brand opener | [ch10](chapters/ch10-brand-frameworks-and-platform-documents.md) |
+| Distinctive assets, recognisable style, voice and tone scales, brand guidelines, governance, gradual change, rebrand checklist | [ch11](chapters/ch11-distinctive-assets-voice-guidelines-and-consistency.md) |
+| Employer brand, EVP, turning values into checkable promises, about and corporate pages, selling services nobody can inspect | [ch12](chapters/ch12-employer-brand-and-proof-of-values.md) |
+| Which story to tell (origin, vision, values, proof), the enemy, honest proof, subtracting a story, short-form arcs | [ch13](chapters/ch13-story-jobs-enemies-and-short-form-narrative.md) |
+| Story types in balance, core narrative, storydoing, five whys, story failure checklist, results story, founder as face, storytelling canvas | [ch14](chapters/ch14-story-systems-and-storydoing.md) |
+| Claim-to-evidence, greenwashing, origin and certification claims, naming types and clearance, trademark versus brand, employee advocacy | [ch15](chapters/ch15-provable-claims-greenwashing-names-and-trademark.md) |
+| Auditing an existing brand, identity versus image, brand manual size, personality and values, purpose versus mission, brand community | [ch16](chapters/ch16-brand-audit-identity-image-purpose-and-community.md) |
+| Finding a voice from real texts, anti-tone words, forced-tone test, voice package, tone into visual criteria, blind check | [ch17](chapters/ch17-voice-packages-tone-tests-and-visual-translation.md) |
+| Testing perceived positioning, premium earned, value proposition method, freelancer promise, brand versus personal brand sentence | [ch18](chapters/ch18-positioning-in-practice-value-proposition-and-personal-brand-sentence.md) |
 | Scoring a draft story, headline or claim quickly | cheatsheet, then the matching chapter checklist |
 
 ## Core Principles
@@ -78,6 +87,17 @@ The brand strategist **decides what the brand stands for, to whom, and how it sa
 | [ch07](chapters/ch07-audience-trust-and-content-engine.md) | Audience, Trust & Content Engine | Smallest viable audience, true fans, gift economy, touchpoints, iteration loop, 30-30-30, audience first, customer vs fan, teach-vs-sell ratio |
 | [ch08](chapters/ch08-portfolio-and-case-study-storytelling.md) | Portfolio & Case-Study Storytelling | Inverted pyramid, three audiences, case-study anatomy, process-heavy case structure, imagination-gap proof, asset return, submission checklist, outreach formula |
 | [ch09](chapters/ch09-copy-that-sells.md) | Copy That Sells | Diagnose first, four dissection questions, ADAP, promise formula, problem-before-solution, A/A test |
+| [ch10](chapters/ch10-brand-frameworks-and-platform-documents.md) | Brand Frameworks and Platform Documents | Positioning statement with alternative, true-today rule, substitution test, jobs-to-be-done spine, prism, archetypes, pyramid, equity levels, architecture, brand opener, coherence grid |
+| [ch11](chapters/ch11-distinctive-assets-voice-guidelines-and-consistency.md) | Distinctive Assets, Voice Guidelines and Consistency | Logo-hidden test, voice vs tone scales, edge-of-brand failures, short guidelines with hard cases, gradual change, rebrand sheet |
+| [ch12](chapters/ch12-employer-brand-and-proof-of-values.md) | Employer Brand, Proof of Values and Trust Pages | Employer promise gap, EVP pillars with proof, value with dated story, stated limit, about page, uninspectable service |
+| [ch13](chapters/ch13-story-jobs-enemies-and-short-form-narrative.md) | Story Jobs, Enemies, Honest Proof and Short-Form Narrative | Four story jobs, customer hero with real proof, shared enemy, subtraction, emotional arcs, result-first vs chronological |
+| [ch14](chapters/ch14-story-systems-and-storydoing.md) | Story Systems, Storydoing and Story Checks | Five story types, core narrative with recurring elements, storydoing, five whys, failure checklist, results story, taboo, canvas |
+| [ch15](chapters/ch15-provable-claims-greenwashing-names-and-trademark.md) | Provable Claims, Greenwashing, Names and Trademark Basics | Claim-evidence file, four-question claim audit, greenwashing patterns, name types and filters, trademark versus brand, employee advocacy |
+| [ch16](chapters/ch16-brand-audit-identity-image-purpose-and-community.md) | Brand Audit, Identity versus Image, Purpose and Community | Identity versus image, three-coherence audit, decision chain, personality from behaviour, purpose-mission-vision split, community |
+| [ch17](chapters/ch17-voice-packages-tone-tests-and-visual-translation.md) | Voice Packages, Tone Tests and Visual Translation | Voice-tone-style layers, real-text voice, anti-tone words, four-tone aloud test, voice package, payoff, blind check |
+| [ch18](chapters/ch18-positioning-in-practice-value-proposition-and-personal-brand-sentence.md) | Positioning in Practice and Value Proposition Method | Perceived-difference test, product-message-brand consistency, premium earned, value proposition steps, personal brand sentence |
+
+Personal-brand additions (uniqueness, boundaries, honest self-promotion, one-person fragility) are the last section of ch06.
 
 ## Cross-Skill Map
 
@@ -88,7 +108,11 @@ The brand strategist **decides what the brand stands for, to whom, and how it sa
 - Why a personal brand now, indirect selling, bio anatomy, algorithm → `social-algorithm`.
 - Niche service awareness and freelance operations → `freelance-designer-ops`.
 - UX case-study ingredients → `ux-ui-expert` ch23.
+- Landing-page, email and press-release writing craft → `copywriting-and-email-marketing`; interviews, journeys and customer language → `customer-research-and-journey`.
+- Creator briefs, platform ad formats, awareness metrics → `social-algorithm`, `marketing-mba`.
+- Creative concepts, shock and surprise techniques, creative process phases → `creative-director`; moodboards, style tiles, print-to-screen adaptation → `art-director`; brand kits and logo files → `graphic-designer`.
+- Bios, profile photos, short-video pillars → `social-algorithm`; media relations and press outreach → `copywriting-and-email-marketing`; price changes and price-position links → `pricing-and-sales-negotiation`.
 
 ## Scope and Limits
 
-Pure theory. The numbers quoted (conversion benchmarks, touchpoint counts, budget splits) are rough rules of thumb from practice, not research findings; treat them as starting points and test locally. Pricing guidance is deliberately absent: see `pricing-and-sales-negotiation`.
+Pure theory. Sections on trademarks, testimonials, employment claims, images of people and music licences are dated theory for Italy/EU, snapshot 2026-12-04: verify the current text before relying on them; none is legal advice. The numbers quoted (conversion benchmarks, touchpoint counts, budget splits) are rough rules of thumb from practice, not research findings; treat them as starting points and test locally. Pricing guidance is deliberately absent: see `pricing-and-sales-negotiation`.

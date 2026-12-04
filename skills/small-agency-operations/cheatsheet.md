@@ -39,5 +39,23 @@ Buy or build: what you gain, who runs it, inside your competence, effect on the 
 ## Diagnosis (ch07)
 Owner overloaded -> ch02 · turnover -> ch03 · bad hires -> ch01 · churn or margin -> ch06 · content without leads -> ch05 · events without work -> ch04.
 
+## Client operations (ch08-ch11)
+Before work: signed scope (deliverables, exclusions, rounds, payment stages) -> one contact per side, one channel, response times, one named final approver -> success defined by each stakeholder -> calendar counted back from release.
+
+| Situation | Rule |
+|---|---|
+| Request outside scope | Say it moves the date, send a priced change quote, wait for approval; log it |
+| Small free extra | Name it a gift (shown on the invoice at full value, fully discounted); decide your tolerance once |
+| Extra idea from your own team | Through a change request before mentioning it to the client |
+| Client accounts | Role granted by the client, client owns the account and two-factor step; never a password |
+| Deliverable | Locked, dated, versioned; editable master stays internal; never edit a sent link |
+| Idea approved | Not the same as ready to publish: two statuses |
+| Remote work | Asynchronous by default; synchronous for relationship, delicate feedback, emergencies; written summary after calls |
+| Handing a site to the client | Editor role, backup, written scope, short video, test with their login |
+| Booking flow | Validate, check busy periods, create only if free, one-way sync, one source of truth |
+| Creator or agency content | Cost per usable asset; usage rights priced separately; contract chain written end to end |
+
+Arithmetic: goal / ticket = sales; sales / close rate = proposals; sales x delivery time = hours; if hours do not fit, raise ticket, add capacity or lower the goal. Declare the hourly-cost denominator. Decline or delegate instead of extending the day. Retainers sell defined scope, not open availability. Monthly one-page report: done, effect, next. Law, tax and rights wording (Italy/EU, dated 2026-12-04): verify the current text with a professional.
+
 ## Evidence Labels
 Practitioner consensus · position · contested · unverified. Numbers in these chapters are illustrative.

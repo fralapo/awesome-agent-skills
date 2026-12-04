@@ -54,5 +54,14 @@ One unit of work · baseline (median + spread) · fixed period · costs incl. re
 ## Comparing Tools (ch07)
 5-10 own tasks · written criteria · blind or second judge · cost per completed task · data terms, region, plan · portability · prototype vs production · review date.
 
+## Method and Pilot (ch08)
+Process first, simplest solution first · map -> choose (written criteria) -> pilot (baseline) -> consolidate · test each task alone (frontier) · data: exists / quality / fresh / permitted · one-page brief: problem, current time, users, tool, data, thresholds, duration, owner, stop rules, all fixed before launch · checkpoints day 7 / 30 / 90 · gated rollout, one capability per phase · approval step in the workflow, not the prompt · monthly session, rules rewritten when a tool changes, quarterly review of access, connectors, skills, costs.
+
+## Usage Rules and Data (ch09)
+Per tool: trains on data? retention? location? processing agreement? (differs by plan; re-check at renewal) · anonymise + label figures with year and origin · no secrets in prompts, persistent instructions or shared config · integrations: list read vs write, approval before publishing, test channel first · agent drafts, person publishes · one-page rule: approved tools, forbidden data, human review, citation, reporting channel.
+
+## EU AI Snapshot 2026-12-04 (ch09)
+Literacy (Art. 4): promote role-based training, keep a log (optional); no certificate or AI officer in the guidance read. Transparency (Art. 50): machine-readable marking by providers, deepfake disclosure by deployers, lighter for evidently artistic work; application timing amended, check official source. Seven steps: inventory, prohibited practices, training + log, policy, vendor terms, approval + labelling, named periodic review. Verify the current text; not legal advice.
+
 ## Hand-offs
 Build/test agents -> `coding-with-agents` · concepts -> `ai-ml-concepts` · structure -> `software-architecture` · pricing -> `pricing-and-sales-negotiation` · market -> `marketing-mba` · workshops -> `workshop-facilitation`.

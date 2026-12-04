@@ -71,6 +71,14 @@ In this model, saving for retirement and spending in retirement are **different 
 - **Mechanism**: life expectancy at 70 is around 16-17 years and rises with age survived; heirs lengthen the horizon beyond the owner's. Spending in the next few years can be matched with bonds held to maturity, the remainder bears equity risk if not needed; with very small assets, simplicity and low cost beat any investment account. Bucket and buffer sizing is in ch04, 4.14.
 - **Does not hold when**: spending absorbs all income and assets, or health is very poor.
 
+## 14.11 The "25 times spending" yardstick
+- **Thesis**: a portfolio of about 25 times annual spending supports a first-year withdrawal of about 4%, adjusted afterwards for inflation, in a study of US historical data; it is an order of magnitude, not a guarantee.
+- **Mechanism**: required capital is spending divided by the rate (see 14.3). A more cautious rate of about 3.25-3.5% (roughly 30 times spending) is proposed for early retirement. Arithmetic example: 24,000 a year implies about 600,000 at 4% and about 700,000 at 3.5%.
+- **Evidence**: general. The rule rests on a 1998 US study over 30-year windows, with US data; taxes and Italian conditions are not included. Critics point to spending volatility, and one study found that unexpected expenses could lower the sustainable rate to about 3%.
+- **Trade-off**: simple scaling of a target against false precision about a single rate.
+- **Does not hold when**: the horizon is much longer than 30 years (14.3), spending is uneven, or guaranteed income covers part of the need.
+- **Verify the current text** of the study and of any tax rule before using the numbers.
+
 ## Common mistakes
 - Using an average return to test a withdrawal plan.
 - Applying a 30-year rule to a 50-year horizon.

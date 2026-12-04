@@ -54,6 +54,39 @@ Use several sources and cross-check; no single source is the truth.
 ## 1.7 Output of this chapter
 A spreadsheet with one row per candidate: query, estimated volume (range), what the first page looks like (page type, format, who ranks), any local or country setting used, source of the idea, and a note on intent confidence. Set country and language in every tool before reading data.
 
+## 1.8 Reading the result page in steps
+- **Principle**: The result page shows what the engine has learned that users want, so intent is set by the results, not by your preference. A page that does not fit the dominant format is unlikely to rank. **Evidence**: general.
+- **How it works** (for an informational query, four steps before writing): content type and format; the recurring sub-topics of the top results; the result-page features; the angle (what the top pages emphasise, such as an update year in the title). Cover the core sub-topics every strong page includes, or the page looks incomplete; then add what the top pages lack (your own data, an example, proof of direct experience). Check the update dates of the top pages: old pages leave room for fresh content.
+- **Moves**: group the top results by intent and list the topics that appear in nearly all of them; note the dominant formats; record the date. If positions in the top 50 keep changing for months, intent is ambiguous: proceed cautiously.
+- **Features take clicks**: estimate click-through from the real result page, not from position alone; a first place under an answer box or a knowledge panel earns less than a first place on a clean page (vendor-benchmark; the share of queries with features varies by market and time).
+- **Snippets**: the featured snippet is chosen by the engine and cannot be requested, but page-level controls (no snippet, a maximum snippet length) exist if you want to limit how much is shown (platform-statement; re-check the current document).
+- **Does not hold when**: the volatility check depends on the tracking tool used; confirm by hand.
+
+## 1.9 Autocomplete and letter-by-letter expansion
+- **Principle**: Autocomplete reflects real searches but favours common queries and varies by language, location and trend. It is a clue to demand, not a volume, and not a list of the most frequent queries. **Evidence**: platform-statement.
+- **Moves**: type a seed term followed by each letter from a to z, note what appears and group the results by theme; repeat on each platform, because each has its own context (information, demonstration, purchase). Check promising suggestions with a separate volume estimate.
+- **Does not hold when**: suggestions for a marketplace may be generated differently from a web engine's; apply the same method and check the results.
+
+## 1.10 Trend tools and seasonal lead time
+- **Principle**: Search-interest tools show a **relative share on a 0-100 scale** for the chosen place and period, not absolute volume. Values are sampled and normalised, so numbers from different queries are not directly comparable. **Evidence**: platform-statement.
+- **How it works**: write the question down before opening the tool: is there demand for the problem, and where and when does it grow? List 5-10 related terms (the problem, the occasion, the alternative, the category), compare them by country and across several years to separate seasonality from one-off spikes, look for a term that is rising and not covered by competitors, then confirm it with volume data. Relative interest alone gives direction, not size.
+- **Risk**: a zero is not proof that nobody searches the term; it can mean the sample is too small. **Safe alternative**: pair the interest signal with a volume figure from another source before deciding.
+- **Seasonal content** needs lead time to rank before the peak: publish or update about two to three months before it (vendor-benchmark; treat as a guide, not a forecast). For a frequent cycle keep one updated page instead of a new one; mark the trend peaks on a calendar, subtract production and maturing time, and fix the release date. This applies to organic search content, not social posts.
+
+## 1.11 From seeds to intent groups
+- **Principle**: Keyword research starts from a few seed terms and turns the related ideas into a list grouped by intent. **Evidence**: general.
+- **Moves**: start from 3-5 seed terms, export the related ideas, sort by volume, then group by the intent behind them (informational, comparison, purchase) and assign each group to one page; read the result as a map of the questions asked in the category. Volume alone does not predict conversions: the intent and the page that matches it decide whether the traffic is useful. Build the list first from the questions customers ask, the words they use in comments and, once campaigns run, the real query reports; use their wording, not internal jargon.
+- **Trade-off**: metrics such as volume, difficulty and cost-per-click are defined differently by each tool; check each definition before comparing numbers across tools. Store the exported data locally rather than querying again ([9.2](ch09-assistant-supported-workflows.md)).
+
+## 1.12 Brand and non-brand queries
+- **Principle**: Brand queries come from people who already know the name and are often close to buying. Non-brand queries are how people who do not know you find you. **Evidence**: general (the point comes from a vendor; applying it to online retail is an extension).
+- **Moves**: separate the two in the performance report; map non-brand clusters to categories and to stages of the buying guide, and build comparison and guide pages; treat "best X for Y" queries as comparison intent, not buying intent.
+
+## 1.13 "People also ask" as a source of sub-topics
+- **Principle**: The questions that recur across the queries you already rank for are the priority sub-topics. **Evidence**: vendor-benchmark (frequency figures from a vendor database are not used).
+- **Moves**: export the queries you rank for that trigger question boxes, collect the questions, count how often each recurs and the combined volume, prioritise the most frequent, and answer each under a clear heading in the expected format (paragraph, list, table). Do not force off-topic questions. For AI answers, add real prompts from your audit and the sub-queries of query fan-out.
+- **Does not hold when**: the page is low value; the method is worth the effort mainly on high-value pages.
+
 ## Common Mistakes
 - Choosing a keyword from volume alone, or from a single tool.
 - Guessing intent from the words without opening the results.

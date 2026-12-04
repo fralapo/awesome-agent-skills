@@ -72,6 +72,24 @@ Educational concepts, not investment, tax or legal advice. **Every figure below 
 - Prepaid "tax" or "fee" to release winnings is a fraud signal.
 - Regulated intermediaries appear in official registries.
 
+## Added Rules and Checklists (snapshot 2026-12-04; verify)
+| Question | First move |
+|---|---|
+| Which loan is cheaper? | Compare TAEG and total repayable on the standard pre-contract sheet, not the nominal rate; list costs left outside [ch14] |
+| Is the instalment sustainable? | Instalment / household net income; about 30% is an orientation, test on the low-income case [ch14] |
+| Repay debt or save? | Debt rate is a certain return; keep a minimal reserve first; avalanche cheaper, snowball motivating [ch14] |
+| Budget not balancing? | Raise income, cut variable spend, or redo a fixed cost; saving line set first [ch13] |
+| Emergency fund size? | Convention 3-6 months, or sized from past surprises and cover (sources differ, ch13 13.9) [ch13, ch01] |
+| Periodic annual costs? | Cost / months until due = monthly set-aside [ch13] |
+| Annualised or real return? | (end/start)^(1/n) - 1; real = nominal minus inflation; read drawdown too [ch15] |
+| Net of a tax-inclusive price? | net = gross / (1 + rate); tax = gross - net [ch15] |
+| ETF or ETN? | Fund assets are segregated; ETN/ETC holder is an unsecured creditor of the issuer [ch15] |
+| Comparing two funds on one index? | Total cost, tracking difference, size, replication, distribution policy, currency of holdings [ch15] |
+| Is this seller authorised? | Regulator or insurance-supervisor public register, opened from an address you looked up [ch17] |
+| Pension deduction cap? | 5,164.57 (2025, ch07) versus 5,300 from tax year 2026 (law text read late 2026); check the year [ch16] |
+
+Late-2026 snapshot figures (Italy; verify): deposit guarantee 100,000 per depositor per bank, group banks share the cap; central credit register threshold 30,000; deposit interest 26%, savings-deposit stamp duty 2 per thousand; public-bond interest 12.5%; pension returns 20%, benefit tax 15% falling 0.30 points a year after year 15 to 9% [ch14, ch16].
+
 ## Snapshot Hygiene
 1. Quote year with figure.
 2. Check effective date and transitional rules.

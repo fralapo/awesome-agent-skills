@@ -1,6 +1,6 @@
 ---
 name: behavior-and-decision-science
-description: "Behavioural and decision science for everyday judgment and performance: biases and judgment (experiencing versus remembering self, peak-end, scout versus soldier mindset, future self), decisions under uncertainty (luck versus skill, ruin, life choices), deciding under stress, forming opinions and trusting sources, money, status and positional spending, how emotions are constructed and regulated, stress mindset, memory (encoding, reconstruction, false memory), performance under pressure and flow, habit loops, willpower, boredom and attention, creativity and solitude, listening, argument, conflict and introversion, emotional maturity, love as a skill, Stoic practice, and failure and learning. Use when the user asks why people decide, remember, feel, argue or change as they do, wants to design habits, prepare for pressure, run a hard conversation, evaluate a pop-psychology claim, or learn from failure. Separates experiment from popular opinion and flags contested claims. No clinical or medical advice."
+description: "Behavioural and decision science for everyday judgment and performance: biases and judgment (experiencing versus remembering self, peak-end, scout versus soldier, future self), decisions under uncertainty, deciding under stress, forming opinions and trusting sources, money, status and positional spending, emotions and stress, memory, pressure and flow, habit loops, willpower, boredom, creativity, listening, conflict, emotional maturity, failure and learning, plus persuasion levers, anchoring, loss aversion, neuromarketing claims, repetition and gamification. Use when the user asks why people decide, remember, feel, argue, buy or change as they do, wants to design habits, prepare for pressure, run a hard conversation, test a persuasion or pop-psychology claim, or learn from failure. Separates experiment from popular opinion and flags contested claims. No clinical or medical advice. Offer strategy goes to marketing-mba; interfaces to ux-ui-expert."
 allowed-tools:
   - Read
   - Grep
@@ -8,7 +8,7 @@ argument-hint: [behaviour, decision, conversation, or chapter number]
 ---
 
 # Behavior and Decision Science
-**Chapters**: 15 | **Generated**: 2026-11-14
+**Chapters**: 17 | **Generated**: 2026-11-14 | **Extended**: 2026-12-04
 
 ## Role and Boundaries
 
@@ -21,6 +21,7 @@ This skill **explains and structures how people decide, feel, remember, perform,
 | Persuasion and conversation structure at the level of human mechanisms | Delivery technique for talks and rhetoric -> `public-speaking-persuasion`; negotiation -> `pricing-and-sales-negotiation` |
 | Creativity as a process in general | Role-specific creative and visual direction -> `creative-director`, `art-director`, `graphic-designer`, `ux-ui-expert` |
 | How to think about learning from failure | Facilitating team sessions -> `workshop-facilitation` |
+| Persuasion levers, price psychology and neuromarketing claims as evidence-labelled mechanisms (ch16-17) | Offer, funnel and campaign strategy -> `marketing-mba`; social feed mechanics -> `social-algorithm` |
 
 **Stay in lane.** This skill gives **no clinical, diagnostic, medical, therapeutic or medication advice**. Anxiety disorders, depression, trauma, addiction, eating or sleep disorders, and any distressing symptom belong to a qualified clinician. Where a chapter touches such topics it says so and stops. Figures are dated, context-bound snapshots; "unverified" marks anything not confirmed; "general knowledge" marks background statements.
 
@@ -60,6 +61,8 @@ Diagnose before prescribing: what decision or behaviour, how much is at stake, h
 | A risky or big choice, luck versus skill, "what if it goes badly?", where to live or what work to do, too many options | [ch13](chapters/ch13-decisions-under-uncertainty-and-life-choices.md) | ch01, ch11 |
 | "Is this true?", forming a strong opinion fast, viral or outraged content, trusting a source or a voice | [ch14](chapters/ch14-forming-opinions-and-trusting-sources.md) | ch09, ch04, ch12 |
 | Spending to keep up, wants shaped by peers, owning too much, money as freedom, borrowing | [ch15](chapters/ch15-money-status-and-relative-position.md) | ch01 (1.8-1.9), ch10, ch13 |
+| Persuasion levers (reciprocity, scarcity, social proof), anchoring, price effects, loss aversion, "neuromarketing" claims, colour and shape myths | [ch16](chapters/ch16-persuasion-levers-framing-and-neuromarketing-claims.md) | ch01, ch14 |
+| Repetition and familiarity, first and last items, open loops, stories, product habit loops, gamification | [ch17](chapters/ch17-repetition-order-stories-and-engagement-design.md) | ch16, ch07, ch12 |
 | Quick lookup | [cheatsheet.md](cheatsheet.md), [patterns.md](patterns.md), [glossary.md](glossary.md) | |
 
 ## The Core Principles (recurrence order)
@@ -97,6 +100,8 @@ Diagnose before prescribing: what decision or behaviour, how much is at stake, h
 13. [Decisions under uncertainty and life choices](chapters/ch13-decisions-under-uncertainty-and-life-choices.md)
 14. [Forming opinions and trusting sources](chapters/ch14-forming-opinions-and-trusting-sources.md)
 15. [Money, status and relative position](chapters/ch15-money-status-and-relative-position.md)
+16. [Persuasion levers, framing and neuromarketing claims](chapters/ch16-persuasion-levers-framing-and-neuromarketing-claims.md)
+17. [Repetition, order, stories and engagement design](chapters/ch17-repetition-order-stories-and-engagement-design.md)
 
 ## Topic Index
 
@@ -141,6 +146,12 @@ Diagnose before prescribing: what decision or behaviour, how much is at stake, h
 - **Checking the first version of a story, denominators** -> ch14 (14.6)
 - **Positional goods and arms races, lifestyle ratchet, income and satisfaction (contested)** -> ch15 (15.2-15.4)
 - **Displayed consumption, cost of ownership, time versus money, borrowing downside** -> ch15 (15.5-15.8)
+- **Steep discounting, mental accounts, waiting rule** -> ch15 (15.10)
+- **Persuasion levers and the honesty condition, scarcity, social proof, reciprocity** -> ch16 (16.1-16.4)
+- **Need before cue, anchoring, decoys, price endings, loss aversion (disputed)** -> ch16 (16.5-16.7)
+- **Neuromarketing and emotion-reading tools, colour and shape myths, ethics check** -> ch16 (16.8-16.10)
+- **Mere exposure, primacy and recency, open loops, stories** -> ch17 (17.1-17.4)
+- **Product habit loop, gamification** -> ch17 (17.5-17.6)
 
 ## Related Skills
 
@@ -152,4 +163,4 @@ Diagnose before prescribing: what decision or behaviour, how much is at stake, h
 
 ## Scope & Limits
 
-Practical theory on decisions, emotions, learning and performance: judgment and decision science, emotion, stress, memory, habits, communication, relationships and failure. Not covered: personal financial, tax or investment decisions (ch13-15 give mechanisms only), perception as an interface rather than a view of reality, brain-to-brain coupling in communication, general rational-thinking toolkits and creative-on-demand workflows; clinical or medical care; legal advice. Replication status is noted from general knowledge where the field has well-known disputes; it is not a systematic review. Any specific number (percentages, thresholds, ratios) is the figure as stated, treat it as a dated snapshot.
+Practical theory on decisions, emotions, learning and performance: judgment and decision science, emotion, stress, memory, habits, communication, relationships and failure. Not covered: personal financial, tax or investment decisions (ch13-15 give mechanisms only), campaign or pricing strategy and consumer-law compliance (ch16 gives mechanisms and says to verify the current text), perception as an interface rather than a view of reality, brain-to-brain coupling in communication, general rational-thinking toolkits and creative-on-demand workflows; clinical or medical care; legal advice. Replication status is noted from general knowledge where the field has well-known disputes; it is not a systematic review. Any specific number (percentages, thresholds, ratios) is the figure as stated, treat it as a dated snapshot.

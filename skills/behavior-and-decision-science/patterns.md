@@ -157,3 +157,15 @@ Recurring situation -> move. Each entry: When / Move / Cost / Not when. Chapter 
 **Move**: name the reference group; estimate the cost of ownership (time, upkeep, storage, insurance) against uses per month; set in advance what share of any raise goes to savings; say in one sentence what the money is for. [ch15] (position)
 **Cost**: fewer visible signals of status.
 **Not when**: the purchase meets a practical need against a real standard.
+
+## 27. Using a persuasion lever
+**When**: writing a page, offer, email, pitch or launch that leans on scarcity, proof, reciprocity or a price frame.
+**Move**: establish the need first; pick one or two levers backed by a real, dated fact; place proof next to the claim; test two versions on your audience; run the honesty check. [ch16] (hypothesis, not law)
+**Cost**: smaller, slower claims; fewer dramatic hooks.
+**Not when**: the fact under the lever is false; then drop the lever.
+
+## 28. Keeping attention without tricks
+**When**: designing a video, series, campaign or product loop.
+**Move**: repeat the idea in varied forms; put the key content first and the action last; open a loop only if you will close it; use a story for clarity; ask whether users would endorse the habit the product builds; check a mechanic by removing it in thought. [ch17]
+**Cost**: slower growth than engineered hooks.
+**Not when**: the audience already knows the item and is bored; vary the format.

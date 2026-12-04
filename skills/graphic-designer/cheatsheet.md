@@ -55,6 +55,40 @@
 | Logo viewing | step back 1.2-1.8 m (4-6 ft); two spacing versions (tight for large, loose for small) |
 | Ownability grid | 20 category logos, same size, names hidden |
 | Logo presentation | max 3 systems in an identical template plus one on-brief stretch concept |
+| Brief before tool | audience, two-second takeaway, action; then type, colour, image (ch21) |
+| Idea to file | thumbnails, grey blocks, prototype with real copy, review |
+| Units and resolution | screen in pixels, print in physical units; about 300 dpi print and 96 dpi screen as orientation; the printer's spec wins |
+| Print zones | trim, bleed (about 2-5 mm, printer decides), safe area a few mm inside the trim |
+| Formats | vector (logos, icons) vs raster (photos); PNG/SVG for graphics, JPG for photos, PDF for print |
+| Template | lock fixed parts; max-length placeholder; about 5 variants; stranger test counts rule breaks |
+| Resize | duplicate first; recheck hierarchy, crops, margins per format; print also changes bleed |
+| Export | open on the real medium; PDF may keep cropped originals; watermark is a deterrent only; mock-up is not a proof |
+| Small-size mark | square master, at least 512 px, simplified symbol, legible at 16 px |
+| Rule of thirds | a guide, not a law; evidence mixed; golden ratio optional |
+| Text over image | scrim or calm area; AA orientation 4.5:1 normal, 3:1 large (18 pt, or 14 pt bold); verify current text |
+| Hierarchy rules of thumb | about 2 primary + 2 secondary colours, 3 contrast treatments, 3 text sizes, 2 large elements at most |
+| Coherence | one image treatment, one corner radius, one icon set, one texture at low opacity |
+| Reading pattern | F-shaped scan on text-heavy pages; mirrored for right-to-left scripts |
+| Subtraction pass | remove about 30 percent of elements and re-check hierarchy (exercise, not rule) |
+| Five questions | purpose, channel, final format, file type, deadline; then the printer's spec (ch23) |
+| Format | photo or shape? screen or paper? transparency? JPEG photos, PNG hard edges and transparency, SVG logos and icons; GIF 256 colours (dither gradients, not flats) |
+| Units | 1 pt = 1/72 in (about 0.35 mm); 12 pt = 1 pica; web maps 12 pt to 16 px at 96 ppi |
+| Resolution | pixels / inches of print = effective ppi; raising stated ppi adds no pixels; about 300 ppi is a convention, 150-300 for CMYK work in one reference; printer decides |
+| Bleed numbers | sources vary: about 3 mm common, 2-5 mm by printer, about 5 mm safety margin in one supplier; printer wins |
+| Brand colour in print | printer reference value, not the screen; ask if small black text should be black ink only; test on real paper |
+| Print file | PDF with bleed (crop marks if asked), outlined or embedded fonts per printer; PNG drops bleed |
+| Fonts that travel | system or freely licensed fonts, PDF for clients, static over variable for export |
+| Licences | record source and licence of every image, font, icon, texture, template part; logos inside templates; verify the current text |
+| Alt text | 1-2 sentences, no "image of", not repeating nearby text; decorative marked; text in image repeated as text |
+| Feed piece | one focal point top or left, benefit first, clear in about 2 seconds on a phone, one distinctive choice, overlay short |
+| Cover image | sharp, recognisable frame; title 3-4 large words centred; check at thumbnail size |
+| De-emphasis | smaller, lower or at the edge; never pale text |
+| Legibility test | view at double distance or phone size; fix with backing, weight or less text |
+| Identity test | cover the logo on five materials; can someone name the brand? |
+| Palette test | brand colour, support, action accent, two neutrals; works unchanged on post, deck and flyer |
+| Shadows | one direction and intensity per project, matching the light, tinted and soft |
+| AI images | add text and logos by hand; check hands and details at full size; real product photo as reference |
+| Pre-export | contrast, resolution, bleed, margins, 2-3 text sizes, few colours, format and weight |
 
 ## Logo Types
 Lettermark (long names) · Wordmark (startups, short names) · Brandmark (language-free) · Combination (flexible) · Emblem (authority) · Mascot (personality, hard to keep timeless).

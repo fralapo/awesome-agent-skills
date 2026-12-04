@@ -43,8 +43,69 @@ Buy or swap links at scale. Private networks. Fake or incentivised reviews. Keyw
 ## Pre-flight (ch08)
 Helps the searcher? Showable to the engine and the client? Any bought or automated part? Measurable with baseline? Survives a rule change? Who approves what reaches third parties?
 
+## Added 2026-12-04
+
+### Query research (ch01 1.8-1.13)
+- Result page in four steps: type and format, recurring sub-topics, features, angle. Positions that churn for months = ambiguous intent.
+- Autocomplete: clue, not volume. Trend tool: relative 0-100, never absolute; zero is not "nobody searches".
+- Seasonal page: publish or update two to three months ahead; one URL, refreshed yearly.
+- Separate brand from non-brand before reading any report. Question boxes: count recurring questions across queries you already rank for.
+
+### Strategy (ch02 2.8-2.11)
+- SEO competitors = domains in your results, not your commercial rivals. Drop rivals with an unreachable authority gap. Tool traffic = estimate, label it.
+- Content gap: domain gap (topic missing) vs page gap (covered less deeply).
+- Vertical before horizontal. Topical authority = planning hypothesis.
+- Before a new page: site-restricted search, then keep / update / merge / delete.
+
+### Content (ch03 3.9-3.13)
+- Information gain: does the addition change the reader's answer? If not, cut. Freshness = true facts, not a new date.
+- Title: no fixed limit, about 60 characters prudent, engine may rewrite. Description: accurate, page-specific, may be ignored.
+- Brief: keyword, intent, format, sub-topics, questions, what this page adds, links, markup.
+
+### Large sites (ch10)
+- Decide pages, then architecture, then templates, then text. Every page one ordinary link away; key pages few clicks deep.
+- Category = one intent; filter combination gets a page only with its own demand. Pagination: own URL, self canonical, plain links.
+- Blocked in the crawl file means a noindex is never seen. Address change = permanent redirect, tested.
+
+### Technical additions (ch05 5.10-5.16)
+- Page experience: all three metrics must pass, mobile and desktop separately; verify thresholds. Sitemap = hint. Verify ownership before launch.
+- Markup only for visible content; validator is not a reviewer. No full-screen popups on arrival. Test variants: canonical to original, temporary redirects.
+
+### Links and diagnosis (ch06 6.8-6.11, ch07 7.10-7.13)
+- Paid or exchanged links carry a qualifier. Count referring domains. Velocity: compare with your own events. Manual actions and update dates before any disavow.
+- After a core update: wait for completion plus a week, compare, then diagnose in layers (technical, intent, content, authority, external), one change at a time.
+- Average position is per page across queries: check per query.
+
+### Assistants (ch09)
+- Every finding: URL, data source, date. Result data from a licensed provider with location, language, device; store locally.
+- Term list first, then titles. Outline in a chain with checkable criteria. Internal links from an allowed list, checked in code. Approval column for every generated field.
+- Policy targets scaled low-value content, not AI as such.
+
+### Crawl, index and status codes (ch11)
+- Diagnose in order: crawl, index, serve. Real anchor links; every important page linked at least once.
+- Moved for good: permanent redirect to the closest page. Removed: real not-found. Short outage: temporary unavailable plus retry-after. A custom error page must return the error status.
+- Crawl file = crawling only. To de-index: leave crawlable, add noindex. Never rely on noindex inside the crawl file. Test every crawl-file change.
+- Canonical strength: redirect > canonical element > sitemap. Self-referencing, absolute, in initial HTML. Merge near-identical pages instead of canonicalising them.
+- Sitemap: canonical, successful, indexable URLs only; a hint; small well-linked sites may not need one. Crawl audit: compare crawl, sitemap and console; rank by impact; repeat.
+
+### Launch, change, language, monitoring (ch12)
+- Launch list with named owners: remove the discourage-indexing setting, no leftover noindex or crawl block, console verified (keep the verification element), backup restore tested, error page, four widths.
+- Address change: old-to-new map, direct permanent redirects, no chains, no home-page catch-all, keep about a year (verify). List not-found pages before structural changes. Sold-out: keep page or redirect to a similar one.
+- Bulk change: about twenty pages first, compare with untouched, wait weeks. One SEO plugin at a time.
+- Language versions: each lists itself and all others, reciprocal, complete addresses, fallback version; language is read from content. Vitals: three metrics at the 75th percentile; lab to test, 28-day field to confirm; target causes. Markup fix = every page of the template, then validate.
+
+### Expectations and foundations (ch13)
+- Three levels: technical, content, context. Goals and a 28-day baseline first; phases; effects take hours to months; no guarantees.
+- Organic and paid are separate; payment buys no organic rank. Ranking-factor lists are correlations, not official. Technique first, content chooses.
+
+### Topics and quality (ch14, ch15)
+- Topics before keywords: discover, validate, prioritise; one line on what the reader does next. Volume is a band; visits = volume times click share. Ads competition is not organic difficulty.
+- Long-tail: variant (section), theme (own page), prompt (question section). Cluster by result overlap. Programmatic: unique data per page, small batch, months of measurement.
+- Title matches main heading; alt text describes; link text names the target. Quality questions: original? goal reached? worth saving? named author? Page by lifecycle stage: new, growing, plateaued, declining.
+- Links (6.12): hypothesis with control pages; authority scores only as a first filter; keep a register of paid links and mark them.
+
 ## Reading a claim
 What was measured, by whom, on how many cases, when, and what does the author sell? Single cases and tool estimates are hypotheses.
 
 ## Chapters
-[ch01](chapters/ch01-search-intent-and-keyword-research.md) | [ch02](chapters/ch02-choosing-and-prioritising-keywords.md) | [ch03](chapters/ch03-content-and-on-page.md) | [ch04](chapters/ch04-site-structure-and-internal-links.md) | [ch05](chapters/ch05-technical-seo-and-indexation.md) | [ch06](chapters/ch06-link-building-and-outreach.md) | [ch07](chapters/ch07-measurement-audit-and-reporting.md) | [ch08](chapters/ch08-errors-and-risky-practices.md)
+[ch01](chapters/ch01-search-intent-and-keyword-research.md) | [ch02](chapters/ch02-choosing-and-prioritising-keywords.md) | [ch03](chapters/ch03-content-and-on-page.md) | [ch04](chapters/ch04-site-structure-and-internal-links.md) | [ch05](chapters/ch05-technical-seo-and-indexation.md) | [ch06](chapters/ch06-link-building-and-outreach.md) | [ch07](chapters/ch07-measurement-audit-and-reporting.md) | [ch08](chapters/ch08-errors-and-risky-practices.md) | [ch09](chapters/ch09-assistant-supported-workflows.md) | [ch10](chapters/ch10-templates-catalogues-and-large-sites.md) | [ch11](chapters/ch11-crawling-indexing-controls-and-status-codes.md) | [ch12](chapters/ch12-launch-change-international-and-field-monitoring.md) | [ch13](chapters/ch13-how-search-works-and-what-to-expect.md) | [ch14](chapters/ch14-topics-keywords-and-page-roles.md) | [ch15](chapters/ch15-page-elements-quality-and-content-lifecycle.md)

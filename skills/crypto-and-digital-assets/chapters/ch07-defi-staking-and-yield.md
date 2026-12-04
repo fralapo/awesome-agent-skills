@@ -59,6 +59,13 @@ An intermediary paying 8 to 10% is not a fixed-income issuer; it invests clients
 | Phishing, malicious approval | Wallet interactions |
 | Regulatory | Everything |
 
+## 7.10 Stablecoin backing types and the main risk of each
+- **Principle**: stablecoins differ by what keeps their value, and each type carries a different main risk.
+- **How it works**: fiat reserves depend on the issuer and its reserves; crypto collateral (often over-collateralised) depends on the value of the collateral; precious-metal backing depends on custody and redemption of the metal; algorithmic designs depend on trust in the code. Some designs combine types. A central-bank report concluded that algorithmic stablecoins are the most fragile type, and a 2022 case showed how far an uncollateralised peg can fall within days; the report also treats stablecoins as imperfect substitutes for sovereign money (platform-statement, dated).
+- **Moves**: for any stablecoin identify the backing, who controls it, what the redemption right is, and what happens if the peg breaks (7.2). Treat an uncollateralised coin as dependent on its mechanism alone.
+- **Trade-off**: capital efficiency versus fragility.
+- **Does not hold when**: the classification used is one platform's guide; designs vary. Verify the current text.
+
 ## Common mistakes
 - Reading APY as guaranteed.
 - Granting unlimited token approvals.

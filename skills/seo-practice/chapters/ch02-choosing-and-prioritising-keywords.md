@@ -54,6 +54,26 @@ Order the survivors by **value, then total traffic, then difficulty**. A single 
 ## 2.7 Scaling safely with assistants
 An agent or script can run seeds, expansion, filters and clustering. Treat the output as a draft: add filters for brand-only results, irrelevant homonyms, and result pages dominated by large publishers; review clusters by hand; keep tool pages separate. Do not generate all briefs in bulk, and do not trust difficulty or intent labels the assistant invented.
 
+## 2.8 SEO competitors and a fair authority gap
+- **Principle**: SEO competitors are the domains that compete for your own search terms, which can differ greatly from your commercial rivals; sharing keywords with a site does not make it a direct competitor (review and comparison pages can rank for the same terms without selling the same thing). **Evidence**: general.
+- **How it works**: for an established site, start from the domains in the top ten for your keywords; for a new site, start from a list of relevant keywords and see which domains share the traffic. Then look at each rival's structure, the keywords it covers and you do not (content gap) and the links it has and you lack.
+- **Filter by a realistic gap**: drop rivals whose authority is far beyond what you can reach soon, and attack the queries where a plausible rival already ranks. Authority scores are proprietary vendor metrics, not engine measures; the example thresholds in vendor guides are not universal (vendor-benchmark).
+- **Moves**: third-party traffic and keyword figures are estimates; use them only to rank sites by order of magnitude, and label any figure you show as "estimated by a tool" with its source. **Risk**: presenting an estimate as the competitor's actual traffic.
+- **Two kinds of content gap**: *domain gaps* (topics competitors cover and you do not) and *page gaps* (shared topics where a competitor goes deeper). Find keywords where competitors rank and you do not, remove competitor brand names, keep terms where at least two competitors rank in the top ten, and turn each into a task; judge relevance to the business yourself (practitioner; numeric thresholds in the source are one author's examples).
+
+## 2.9 Competing with large platforms; learning from mature markets
+- **Principle**: Against marketplaces and large platforms compete where they are weak: long-tail niches with thin generic pages, comparison and guide content they do not publish, and what they cannot offer (expertise, support, a specialised range). If no specialist ranks near the top, the query may not be attackable yet. Single anecdotes of small specialists beating platforms are not a rule. **Evidence**: general.
+- **Mature markets**: observe which formats and questions work and what pages attract links, then write original content with local data (local rules, prices, habits). Import the idea, never the page; mass-produced low-value content, even rewritten or translated, is a platform-policy concern (platform-statement, snapshot 2026-12-04: verify the current text).
+
+## 2.10 Expansion order and topical authority
+- **Principle**: Expand **vertically** where you already rank and have demand (more pages, sub-topics and long-tail queries around a covered topic); expand **horizontally** only when the vertical is saturated and you have credible skills nearby. Add sub-topics before opening a new section; off-topic content dilutes focus. **Evidence**: general.
+- **Topical authority** is the idea that a site is treated as a reference when it covers a subject in depth and consistently. It is a **working hypothesis for planning coverage and links, not a ranking lever**: no engine publishes a specification, vendor timelines and article counts are rough estimates without data, and some practitioners consider the concept overrated (vendor-benchmark).
+- **Moves**: start from specific keywords, expand into sub-topics, group by intent; give each cluster a pillar that links to supporting pages and back, link supporting pages to each other, refresh them over time, and measure brand searches on the topic ([4.2](ch04-site-structure-and-internal-links.md)).
+
+## 2.11 Before creating: check what already exists
+- **Principle**: Decide whether a page should exist before optimising its title or text, and before writing a new page check whether an existing page on the topic should be expanded instead. **Evidence**: practitioner (common housekeeping).
+- **Moves**: search your own site for the topic with a site-restricted query; where a page exists, expand and update it; where none exists, create one. Record each result as keep, update, merge or delete, with a task for each new topic. Keep a column for the existing page in the keyword sheet ([9.4](ch09-assistant-supported-workflows.md)). For site-wide order of work (decide pages, then architecture, then content) see [10.1](ch10-templates-catalogues-and-large-sites.md).
+
 ## Common Mistakes
 - Prioritising by volume, or by the lowest difficulty alone.
 - Choosing keywords for a new site where the results are full of big brands and large shops.

@@ -77,3 +77,60 @@ Founding: ~100% product/engineering → Mature: R&D ~2–10% of revenue, S&M a m
 | Durable + repeat purchase | Machine and consumables, or hardware plus subscription, move margin and lock in |
 | Subscription | Low churn = predictable revenue; CAC vs LTV; monthly lowers barrier, annual prepay improves cash |
 | Free | Over-chosen because no felt cost; freemium conversion about 1-5% (illustrative); attracts bargain hunters |
+
+## Plan and Objective Chain (Ch10)
+Order: research -> internal review -> objectives -> strategy -> channels -> budget -> measurement/review. Objective = business goal -> communication goal -> one KPI, with number, deadline, baseline from own data, owner, review date. Write the metric formula and denominator. Set thresholds before launch. Every review ends in three decisions: continue / stop / try. LTV/CAC: 1:1 or less loses money; 3:1 a common rule of thumb (read with payback time).
+
+## Funnel and Channel Roles (Ch11)
+| Stage | Message | Metric |
+|---|---|---|
+| Top | names the problem, asks nothing | reach, cost per quality visit, view rate |
+| Middle | proof, comparisons, cases | engagement, sign-ups |
+| Bottom | offer, guarantee, price | acquisition cost, return on spend |
+| After | use, loyalty, referral | revenue per customer, repeat rate |
+Rules: one role and one KPI per channel; a channel not describable in one row (objective, format, KPI) has no role yet; prospecting, capture and retargeting are judged differently; every short video needs a destination outside the feed; no single source above about half of income or reach (heuristic).
+
+## Competitor Grid and Position (Ch12)
+Fix dimensions first; each cell sourced and dated; "not known" allowed; read gaps first; set of about five incl. one outside brand. Position order: alternatives -> missing attributes -> value for a named customer -> category. Empty map area = hypothesis to prove. Trend filter: fits identity? doable well in time? serves objective? (two no = pass).
+
+## Strategy Doc, Content, Offers, Concepts (Ch14-Ch17)
+| Need | Rule |
+|---|---|
+| Strategy doc | one page each: context and goals; segment and positioning; channels and metrics; risks and what not to do |
+| Reviews | operational weekly/monthly (numbers), tactical quarterly (tests), strategic yearly (segment, positioning); fixed alarm indicators |
+| Segment | score size, urgency, reachability (1-5); urgent and reachable first; zero competition is a warning |
+| Brand metrics | unaided and aided recall separately; track 3-4 attributes, not one score |
+| Content | audience + niche sentence + demand check + own angle + capture method before the first piece; one main format, sustainable cadence |
+| Distribution | decide channels before creating; stagger derivatives; log every publication |
+| Funnel maths | customers = revenue / revenue per customer; leads = customers / lead-to-sale; visitors = leads / page rate; three scenarios |
+| Automation | sell by hand first; automate only what already sells |
+| Loyalty | compare with eligible non-members; simple rewards; check purchases that would have happened anyway |
+| Concept tests | one sentence; works in every format; a competitor could not say it |
+| Campaign consistency | same promise, phrase, image and terms in ad, page, email; one main link |
+| Results | declared by producer vs independently verified, kept in two lists |
+| Positioning statement | for [target], [brand] is the [category] that [benefit], because [proof]; swap in a rival to test |
+| Value curve | eliminate / reduce / raise / create; new profile differs from rivals and fits one sentence |
+
+## Launch and Promotion (Ch13)
+Backward from the date; one action per post; waitlist with a concrete benefit; thresholds set in advance; decision points on the timeline (e.g. cost over limit two days running); budget weight to the days nearest purchase; scarcity only if real. Promotion mechanism by goal: new customers = first-order offer; order value = tiers/thresholds/bundles; stock = buy-X-get-Y; retention = subscriber perks. Webinar planning: use your own attendance rate (a vendor report states about 48% of registrants attend).
+
+## Go-to-Market, B2B, Funnel Reading, Launch Formats (Ch18-Ch24)
+| Need | Rule |
+|---|---|
+| GTM order | customer -> message -> channel -> price -> team alignment; one page: for whom, problem, alternatives, sales model, price |
+| Market size | total (customers x annual value), serviceable (channels reach), obtainable (realistic); plan on obtainable; state assumptions |
+| Bottom-up estimate | grouped search volumes x assumed click rate x assumed conversion vs count of target companies; check second source |
+| Channel test | goal with number and date; one line per channel (why, first-test cost, metric); test about three; focus on the one that works |
+| Minimum assets | one page, one deck, one pilot case; add only where a recurring question shows a gap |
+| B2B target | company first (revenue potential, profitability, history, fit), then roles; one action, owner, exit criterion per stage |
+| Sales-marketing | shared profile, qualification criteria, first-response time, rejection reason recorded, one weekly report |
+| Value proposition | hypothesis of fit; names customer, problem, why you; test in ad, page, first follow-up |
+| Positioning | alternatives, differentiated capabilities, value with proof, who cares most, category; test with 5-10 ideal customers |
+| Competitor evidence | estimates labelled with source and method; cross-check changes with a second signal; filed accounts for revenue |
+| Funnel reading | rate per step vs previous step; largest loss first; tracking quality first; chains measured link by link |
+| Codes | used is not caused: compare periods or groups before calling a code effective |
+| Launch format | no audience = seed; list = internal; know you but did not buy = relaunch; deadlines real, stated reason |
+| Launch ready | goal, primary metric, thresholds, channels, owners, offers, review date written |
+| Retention test | target sentence; one indicator each at primary, secondary, health level; random control group; exit condition per journey |
+| Expansion | one or two markets with demand; rewrite, not translate; measure before adding a market |
+| Scenarios | two critical uncertainties -> four quadrants; ask what to do, which signal warns, which move survives several |

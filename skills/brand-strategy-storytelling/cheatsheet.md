@@ -85,6 +85,34 @@
 - Persona who is "everyone".
 - Copy tested on colour before message.
 
+## Frameworks, Assets, Guidelines, Employer Brand, Story Jobs (Ch10 to Ch13)
+| If... | Then... | Ch |
+|---|---|---|
+| The positioning statement names no alternative | It cannot exclude anyone; add the option the customer would otherwise choose | 10 |
+| The claim is ambitious | Keep positioning provable today; put ambition in purpose or vision (sources disagree with ch03 s1; state which you chose) | 10 |
+| A sentence could be signed by a competitor | Fails the substitution test; rework around a provable specific | 10, 12 |
+| A map or canvas has no customer data | Label it a hypothesis; confirm with real customers | 10 |
+| Purpose never changes a decision | It is a slogan; test it on a real choice | 10 |
+| Prism or archetype is being filled | Write the definition you adopt; one primary archetype, one neighbouring secondary at most | 10 |
+| A colour, shape or sound is used as an asset | Logo-hidden test; check competitors use something else | 11 |
+| Consistency breaks | Look at the edges (rushed material, extra pages); make the right version the easy one, name one exception owner | 11 |
+| A guideline has only codes | Add hard-case examples and templates; present it to newcomers | 11 |
+| Voice traits are vague | Per trait: one sentence that fits, one that does not; words to use and avoid | 11 |
+| A message repeats (errors, confirmations) | Prefer clarity to humour | 11 |
+| The brand depends on one face | Document a repeatable format; plan a second voice or handover | 6, 11 |
+| A rebrand is planned | Change in steps, keep one or two recognisable elements, one owner per profile and item | 11 |
+| An employer promise is drafted | Ask people inside whether it is true; add the condition | 12 |
+| A value is a word | Add behaviour, a dated story and an artefact | 12 |
+| A corporate page has only adjectives | Add names, places, processes, checkable facts | 12 |
+| Which story to tell? | New buyer: origin or proof; prospects: vision; existing audience: values | 13 |
+| A story needs an enemy | A shared problem or convention, never a person | 13 |
+| A story keeps growing | Subtract to character, desire, obstacle, turning point, emotion, closing; 30-second oral test | 13 |
+| A testimonial is missing | Do not invent one; use real, consented, checkable quotes | 13 |
+
+Formulas: **Positioning**: for [target] with [need], [brand] is [category] that gives [benefit], unlike [alternative] because [proof]. **EVP close**: whoever joins here gets X, on condition of Y. **Value (four parts)**: name, behaviour, dated story, artefact. **Short story**: situation, desire, obstacle, change, result.
+
+Red flags: positioning with no alternative; guideline with only colour codes; "dynamic young environment" as a value; invented testimonial; a mission nobody can apply; assets copied from the category leader.
+
 ## Different, Own a Word, Customer vs Fan (Ch03, Ch05, Ch06, Ch07)
 | Item | Note |
 |---|---|
@@ -94,3 +122,34 @@
 | Credibility | Authenticity + honesty → credibility → community → inbound → monetisation (not the reverse) |
 | Customer vs fan | Customer sees what the product does, a fan what it represents |
 | Teach vs sell | Mostly educational; ratios like 90/10 or 98/2 are heuristics to test |
+
+## Story Systems, Claims, Audit, Voice Package, Positioning Tests (Ch14 to Ch18)
+| If... | Then... | Ch |
+|---|---|---|
+| The last ten pieces are all one story type | Rebalance across founder, customer, product, process, values; one type per piece | 14 |
+| Fragments across channels feel like noise | Write a three-sentence core narrative; pick three or four recurring elements | 14 |
+| A phrase sounds good but nothing backs it | List the monthly behaviour that makes it true; if none, it is a slogan | 14 |
+| A story draft is ready | Run the failure checklist: conflict, characters, brand as hero, generic details, broken promise, contradiction, spelled-out moral | 14 |
+| A results report has no criticism in it | Add the known criticism and the answer | 14 |
+| The founder is the whole brand | Narrative core in values, product, community; ask what stands if the founder disappears | 14, 18 |
+| A claim has no evidence on file | Drop it, or build the feature that makes it true | 15 |
+| Sustainability copy is vague | Four questions: claim, evidence, scope, who can verify; state what is not yet achieved | 15 |
+| A name is chosen | Six qualities, other-language check, professional clearance before public use | 15 |
+| A font or colour is relied on as protection | Check licence and distinctiveness; verify the current text | 15 |
+| Staff are asked to post | Make it voluntary, in their own words, no personal data without consent | 15 |
+| An established brand is the client | Audit materials, three client and staff questions, three coherences; keep what has value | 16 |
+| A brand manual is requested | Size it to the organisation; short and current beats long | 16 |
+| Values are listed | Per value: behaviour, trait, counter-proof; three to five at most | 16 |
+| Purpose, mission, vision are blurred | Write in order: purpose, positioning, mission, vision; one question each | 16 |
+| An archetype is cited as the cause of success | It is a consistency tool, often assigned after the fact | 16 |
+| A voice must be found from existing material | Five or six real texts, one line each on why they work, a never-do list | 17 |
+| A tone sounds forced | Same sentence in four tones, recorded aloud; keep the true one | 17 |
+| A designer gets only adjectives | Hand over target words, anti-tone words and what must be perceivable | 17 |
+| Text and image seem to belong to different brands | Blind check without the logo; realign | 17 |
+| A positioning sentence is written | Test it against customers' own words and the alternative they actually consider | 18 |
+| A higher price is planned for a richer segment | Check skills, references, process first | 18 |
+| A value proposition needs writing | Benefits, customers, three competitors, job, write, test | 18 |
+
+Formulas: **Value proposition test**: for whom, which problem, which result, compared with what. **Voice package**: three traits with examples, three never-dos, four scales, one payoff. **Claim audit**: claimed, evidence, scope, verifier. **Personal sentence**: who you work for, on which problem, with what proof; ten-second test.
+
+Red flags: all content one story type; a slogan with no monthly behaviour; "eco-friendly" with no scope; a name checked only by a web search; staff posting by order; values listed with no counter-proof; purpose that changes no decision; a premium price with no references; a voice described only by adjectives.

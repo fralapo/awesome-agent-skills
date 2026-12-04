@@ -119,3 +119,47 @@ A presentation is the act of presenting: a complete form of communication in whi
 - **Consultation with 4–5 prospects:** slides dropped in favour of a product demo and review videos, so the conversation could follow the client's questions.
 - **One project, two outputs:** presented slides that support the speech, plus a 10-slide denser version to send by email.
 - **A 5-min university public-speaking exam:** the speech was written word for word and built on a carrying metaphor (dancing = speaking: choreography = speech, steps = words, movement = voice), with the opening statement echoed in the close.
+
+## Message, Outline and Time Tests (additions)
+Evidence labels: **platform-statement**, **practitioner**, **general**. Delivery technique (voice, gaze, nerves, questions) is in `public-speaking-persuasion`.
+
+### Test the message before the software
+- **Principle**: If the message cannot be said in one short sentence to someone outside the topic, it is not ready.
+- **How it works**: complete the sentence "When I finish, I want the audience to ___" with an active verb. If the request is too large for one talk, reduce it to an intermediate step.
+- **Moves**: say the sentence to an outsider; if you must explain three things first, rework it. Before each talk write three lines: what this audience already knows, what it fears, what it wants from you; if you cannot write them you do not know the audience well enough. An internal team has context and known objections; a room of strangers must be won from the opening.
+- **Evidence**: practitioner (speaker guide and common practice) for the sentence; general for the three lines.
+- **Trade-off**: ten minutes of thinking before any visual work.
+- **Does not hold when**: the talk is a status report with no decision; then state the one thing that changed.
+
+### Slides only for what words render poorly
+- **Principle**: A slide shows what speech cannot (an image, a figure, a comparison); an idea that fits in one spoken sentence probably does not need a slide.
+- **How it works**: give the talk once without slides. What survives is the talk; what collapses must be rewritten. A talk should be able to continue if the projector fails.
+- **Moves**: rehearse once without slides; keep keywords on the slide and speak around them; watch the audience: if they look at the screen instead of at you, simplify. For status or progress data, send a document beforehand and use the meeting for discussion. An audience cannot read dense text and listen at the same time, so text-heavy slides compete with the speaker.
+- **Evidence**: practitioner. Critics of default slide software argue that the format fragments reasoning; the problem is often how slides are used, not the tool.
+- **Trade-off**: the speaker must know the content.
+- **Does not hold when**: the deck is sent to be read; then it is a document (see the slide versus document rule above).
+- **Risk**: reading the slide text aloud to the audience. Safe alternative: keep keywords on the slide and speak around them.
+
+### Outline as assertions, storyboard as pacing check
+- **Principle**: An outline is the ordered list of messages, written before any graphics. Read as the only text, it must hold the story.
+- **How it works**: write one asserting sentence per slide (a statement that a segment grows, not the label "Market"), and note the expected form: chart, image or list. A common arc is problem, solution, proof, request, but several arcs are valid. Decide how many key messages the talk carries (one practitioner suggests at most about one per five minutes, each with room of its own) and whether the slides will also be read afterwards; a slide built to accompany speech rarely works as a standalone handout, so prepare two documents if both are needed.
+- **Moves**: draw one 16:9 frame per planned slide with its message and a rough visual (a rectangle for an image, a line for a chart); check the rhythm, alternating dense and light slides; if three consecutive slides share a layout, one may be enough; share the paper version with stakeholders early, when changes cost little (about ten to fifteen minutes for the paper stage is one practitioner's habit, not a standard). Cognitive load theory separates intrinsic load (difficulty of the task) from extraneous load (how it is presented); the designer can reduce the latter. Before designing, gather data, images and approved text and check image and font rights.
+- **Evidence**: practitioner; general for the pacing heuristic.
+- **Trade-off**: extra steps before the file exists.
+- **Does not hold when**: the deck is a rebuild of an existing deck whose outline is already approved.
+
+### Time slot and slide count: sources disagree
+- **Principle**: The time slot is a fixed constraint; the slide count follows from how long each idea needs.
+- **How it works**: build the content, then time it with at least two full rehearsals with someone keeping the clock. Prepare a shorter and a full version, mark checkpoints (the second idea by the midpoint) and, if running late, cut an example, not the closing. End a few minutes early. Keep a backup slide after the closing for questions.
+- **Sources disagree:** one practitioner rule caps a deck at about ten slides for about twenty minutes, other practitioners fit about one slide per minute with experienced audiences, and others need one every two minutes with non-experts, while the rule of thumb and the thesis example above are about fifteen slides per ten minutes and 33 slides in twenty minutes. None is authoritative; the measure is the time each idea needs, tested in rehearsal.
+- **Evidence**: practitioner.
+- **Trade-off**: a rehearsal with a clock is slower than counting.
+- **Does not hold when**: an organiser imposes a cap; then respect it without overloading slides.
+
+### Room and online preparation
+- **Principle**: Rooms and online sessions need different preparation.
+- **How it works**: in a room, the risk is equipment and file; online, the risk is sharing, timing and interaction.
+- **Moves**: in a room, arrive early, match the projector resolution to the computer to avoid cropped edges, check colours on the actual screen, test the microphone and remote, walk the stage, and keep the file in two places (cloud or USB). Online, test how the slides are shared alongside your notes and chat, use larger text and fewer animations. For both: keep a PDF copy; keep speaker notes very short (about three words per slide is one guide's advice); prepare a list of slides to jump to for questions and test each jump; turn off screen savers and notifications; rehearse once with a timer on the same computer you will use, and brief anyone who shares the controls. On the day, remove friction rather than learn anything new.
+- **Evidence**: platform-statement for the equipment and sharing points; practitioner for the rest. Sharing options depend on the app, so test before the event.
+- **Trade-off**: preparation time.
+- **Does not hold when**: you present from a managed room with technical staff; still test your file there.

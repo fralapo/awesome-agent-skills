@@ -64,5 +64,24 @@ If the product already works well, the work is refinement, not reinvention. Do l
 - [ ] Data is shown where it is used.
 - [ ] Reviewed against platform guidelines.
 
+## Independent Heuristic Review
+**Principle.** A heuristic review by three to five independent evaluators finds usability problems more reliably when each one first walks through the task and then checks it against the heuristics.
+**How it works.** Independent passes avoid one person's blind spots; grouping afterwards shows where judgements agree.
+**Moves.**
+- Each evaluator works alone for about one to two hours, noting violations; then group similar problems and discuss where judgements agree and differ.
+- Keep the scope narrow (one task, section or device) and check findings against behavioural data before turning them into tests.
+**Evidence.** practitioner (evaluator counts come from usability practice and were not measured here).
+**Trade-off.** Several evaluators cost more than one; the review still finds different problems from user testing.
+**Does not hold when.** The question is whether people can complete a task: test with users.
+
+## Heatmaps as Evidence
+**Principle.** Heatmaps show where attention and clicks go; read against page elements they reveal missing affordances and content few users reach.
+**Moves.**
+- In click maps look for clicks on non-clickable elements (the design suggests a link that does not exist) and check whether the main button gets attention.
+- In scroll maps check whether the key block sits above the point most users never reach. Compare by device, then test a change.
+**Evidence.** platform-statement.
+**Trade-off.** Heatmap tools may cap page views per map and need enough traffic to be reliable; check current limits. Use comparison views to confirm an effect, not a single snapshot.
+**Does not hold when.** Traffic is too low to read.
+
 ## Connects To
-ch12 (iceberg), ch16 (flows), ch17, ch18, ch19, ch20, ch32 (kiosk and gesture), ch33 (consistency via components), ch35.
+ch12 (iceberg), ch16 (flows), ch17, ch18, ch19, ch20, ch32 (kiosk and gesture), ch33 (consistency via components), ch35, ch49 (site structure).

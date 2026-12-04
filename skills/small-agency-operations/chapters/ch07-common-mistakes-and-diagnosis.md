@@ -63,6 +63,10 @@ Most small-agency problems repeat. Practitioners name the same handful: no cash 
 5. Remove one source of dependency (one client, one platform, one person) this quarter.
 6. Do not announce a new direction until the first three steps are done.
 
+## 7.7 Reading success stories and client-delivery symptoms
+- Success stories omit failed experiments, so the useful output of a case is a set of principles to verify, not a recipe to copy: write down what the case suggests and test each point against your own numbers before acting (general).
+- Added symptoms: contradictory client feedback and slipping dates -> ch08 (approver, rounds); extras everywhere and shrinking margin -> ch08 and ch11; assets owned by a personal account or shared passwords -> ch09; disputes about rights or payment -> ch10; revenue target that no longer fits the hours -> ch11.
+
 ## 7.6 When NOT to apply this skill
 - Solo practitioners with no team: use `freelance-designer-ops`.
 - Software teams whose problems are engineering practice: use `software-engineering-practice`.

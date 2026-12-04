@@ -1,6 +1,6 @@
 ---
 name: conversion-and-paid-growth
-description: "Practical theory for turning visits into enquiries and sales and for buying traffic profitably: diagnosing a site that does not convert (traffic, offer, blockers), offer clarity and landing page structure, calls to action, forms, trust signals and user tests, persuasive copy, funnels, lead magnets and email, paid advertising and measuring return (maximum acceptable cost per acquisition, attribution, channel mix), e-commerce product pages, carts, checkout and order value, and the mistakes and risky practices to avoid. Use when auditing a website or shop, writing or reviewing a landing page or ad copy, planning a funnel or email sequence, setting a paid-media budget or reading campaign results, or briefing an agency. Labels practitioner consensus versus positions and flags unverified benchmarks. Gives no legal, tax or financial advice; search optimisation, brand strategy and pricing are handed off."
+description: "Practical theory for turning visits into enquiries and sales and for buying traffic profitably: diagnosing a site that does not convert, offer clarity, single-action landing pages, calls to action, forms, trust, persuasive copy, funnels, lead magnets, paid advertising economics, break-even and scaling budgets, attribution and incrementality, shop pages, checkout, promotions and launches, growth models, experiments in pages, email, outreach and pop-ups, validating demand, activation, trials, retention, customer value, referral programmes, and risky practices to avoid. Use when auditing a website or shop, writing or reviewing a landing page or ad copy, planning a funnel, launch, experiment or referral scheme, setting a paid budget or reading results, or briefing an agency. Flags unverified benchmarks. No legal, tax or financial advice; campaign management, analytics set-up, search work, brand strategy and pricing are handed off."
 allowed-tools:
   - Read
   - Grep
@@ -8,7 +8,7 @@ argument-hint: [situation, topic, or chapter number]
 ---
 
 # Conversion and Paid Growth
-**Chapters**: 8 | **Corpus**: practitioner notes on conversion audits, landing pages, copy, funnels, email, paid media and e-commerce | **Generated**: 2026-11-30
+**Chapters**: 21 | **Corpus**: practitioner notes on conversion audits, landing pages, copy, funnels, email, paid media and e-commerce | **Generated**: 2026-11-30
 
 ## Role and Boundaries
 
@@ -23,6 +23,7 @@ This skill **decides how to diagnose and improve the path from a visit to a resu
 | Paid media economics: maximum acceptable cost, tracking, attribution, budget tests | Cost-benefit and unit economics theory -> `economics-finance`; evidence and test statistics -> `scientific-thinking` |
 | E-commerce page, cart, checkout and order-value levers | Organic social reach and platform ranking logic -> `social-algorithm`; visibility in AI answers -> `geo-ai-visibility` |
 | Which practices are risky or against platform rules, and the safe alternative | Building, hosting and securing the site or tracking code -> `software-engineering-practice`, `software-architecture` |
+| Growth model, loops, guiding metric, experiment design, activation, retention, churn, referral logic | Campaign structure, platform learning phases, creative testing, scaling steps -> `paid-media-management`; event design, consent set-up, attribution tooling -> `digital-analytics-and-tracking`; copy craft and email programmes -> `copywriting-and-email-marketing`; fulfilment and shop operations -> `ecommerce-operations` |
 
 **Search optimisation itself is not covered** (keyword research, technical audits, link work). Where it touches conversion (a page that ranks but does not convert), this skill says what to check; `geo-ai-visibility` covers visibility in AI answers.
 
@@ -53,6 +54,20 @@ Diagnose first: what counts as a result, how many visits and how many results pe
 | Set up or judge paid campaigns, budget, return | ch06 | ch01, ch08 |
 | Improve a shop: product page, cart, checkout, order value | ch07 | ch01, ch05, ch06 |
 | Check a plan or an agency proposal for risky practices | ch08 | ch06 |
+| Build a growth model, pick metrics, funnel versus loop | ch09 | ch10, ch11 |
+| Design, size and read an A/B test; prioritise test ideas | ch10 | ch03, `scientific-thinking` |
+| Improve activation, trials, retention, churn, failed payments | ch11 | ch09, ch10 |
+| Plan or diagnose a referral programme | ch12 | ch11, ch08 |
+| Set a paid budget from a goal, find break-even, decide whether to scale | ch13 | ch06, ch10 |
+| Brief, build or audit a single-action landing page, its form and thank-you page | ch14 | ch02, ch03 |
+| Audit a shop: home, listing, product page, reviews, checkout, pop-ups | ch15 | ch07, ch01 |
+| Plan a promotion or launch; customer value; waitlist | ch16 | ch07, ch13 |
+| Test on a small site; turn an analysis into an action | ch17 | ch10, ch03 |
+| Test an idea, offer or channel before building or scaling; read fit signals | ch18 | ch09, ch10, ch16 |
+| Test email send time, offers, pop-ups, outreach, prices; correct for several variants | ch19 | ch10, ch17 |
+| Measure whether ads add sales: lift test, geo test, holdout, mix model, reading platform numbers | ch20 | ch13, ch06 (6.12), ch10 |
+| Pages for a consultant, a service, one digital product or a high-ticket item; chat and pop-ups | ch21 | ch14, ch15 |
+| Judge customer value, payback, trials, cancellation, win-back | ch11 (11.8-11.10), ch16 (16.10) | ch09, ch13 |
 | Quick lookup | [cheatsheet.md](cheatsheet.md), [glossary.md](glossary.md) | |
 
 ## The Core Principles (recurrence order)
@@ -80,6 +95,21 @@ Diagnose first: what counts as a result, how many visits and how many results pe
 | [ch06](chapters/ch06-paid-advertising-and-measuring-return.md) | Paid Advertising and Measuring Return | maximum acceptable cost, cost formula, message-market-method, temperature, channel mix, attribution, patience |
 | [ch07](chapters/ch07-e-commerce-product-pages-checkout-and-order-value.md) | E-commerce: Product Page, Checkout, Order Value | funnel audit, product page, category page, abandonment fixes, order-value levers, discount arithmetic |
 | [ch08](chapters/ch08-mistakes-risky-practices-and-limits.md) | Mistakes, Risky Practices and Limits | mistake table, practices to avoid with safe alternatives, reading case figures, when not to optimise |
+| [ch09](chapters/ch09-growth-models-loops-and-metrics.md) | Growth Models, Loops and Metrics | goal with number and date, revenue factors, funnel versus loop, guiding metric, benchmark caution, importing tactics |
+| [ch10](chapters/ch10-experiment-design-and-statistics.md) | Experiment Design and Statistics | hypothesis template, guardrails, test type, sample size, stopping rule, sample ratio mismatch, intervals, ICE and RICE |
+| [ch11](chapters/ch11-activation-retention-and-product-led-growth.md) | Activation, Retention and Product-Led Growth | stages, aha moment, trials and free plans, account retention, voluntary and involuntary churn |
+| [ch12](chapters/ch12-referral-programmes-and-viral-loops.md) | Referral Programmes and Viral Loops | k-factor, two-sided rewards, timing, abuse controls, smallest pilot, diagnosis order, referral versus affiliate design |
+| [ch13](chapters/ch13-budget-break-even-and-scaling-paid-spend.md) | Budget, Break-even and Scaling Paid Spend | budget from goal, break-even ratio, marginal cost, five scaling conditions, revert rule, test versus scale money, platform versus business revenue |
+| [ch14](chapters/ch14-single-action-landing-pages.md) | Single-Action Landing Pages | conversion brief, lead generation versus click-through, visitor-question order, length, forms, opt-in, thank-you page, audit |
+| [ch15](chapters/ch15-shop-pages-checkout-and-offer-audit.md) | Shop Pages, Checkout and Offer Audit | step ratios, home and listing, product page checklist, review display, early costs, checkout friction, pop-ups by moment, recovery |
+| [ch16](chapters/ch16-launches-promotions-and-shop-economics.md) | Launches, Promotions and Shop Economics | offer in four answers, discount arithmetic, contribution, lifetime value, waitlist, phase plan, cadence |
+| [ch17](chapters/ch17-small-site-testing-and-turning-findings-into-decisions.md) | Small-Site Testing and Turning Findings into Decisions | diagnose first, impact order, low-traffic routes, reading results, insight to action |
+| [ch18](chapters/ch18-validating-demand-fit-and-early-traction.md) | Validating Demand, Fit and Early Traction | risk order, validation plan and log, signal ladder, smoke test, pivot rule, fit signals, channel test card |
+| [ch19](chapters/ch19-testing-beyond-the-page-email-outreach-offers-and-prices.md) | Testing Beyond the Page | multiple comparisons, email send time and frequency, offer and pop-up incrementality, outreach samples, price-test risk |
+| [ch20](chapters/ch20-measuring-incrementality-lift-geo-tests-and-mix-models.md) | Measuring Incrementality | decide first, noise floor, randomised lift, switch-off test, geo and synthetic control, mix-model limits, method choice, calibration |
+| [ch21](chapters/ch21-service-product-and-high-ticket-pages-and-help-tools.md) | Service, Digital-Product and High-Ticket Pages, and Help Tools | site purpose sentence, hub page, service template, one-product page, three-move funnel, tool versus offer, live chat |
+
+Sections added to earlier chapters (part 4 adds ch03 3.10, ch06 6.12 pointer, ch09 9.13, ch10 10.13-10.14, ch12 12.14, ch15 15.13, ch16 16.12, ch18 18.10, ch19 19.10): ch09 9.9-9.12 (planning backwards, quality beside volume, weekly growth, lifecycle model), ch10 10.12, ch11 11.8-11.11 (trial design, net churn, cancellation and win-back, gamification), ch12 12.13, ch14 14.11-14.13 (squeeze page, wording and proof, persuasion sequence), ch15 15.12 (options, payments, shipping threshold, mobile bar), ch16 16.10-16.11 (customer value, payback, bumps and upsells).
 
 ## Topic Index
 
@@ -96,7 +126,37 @@ Diagnose first: what counts as a result, how many visits and how many results pe
 - **Product page, category page, order value** -> ch07
 - **Remarketing, consent, tracking limits** -> ch06, ch08
 - **Reviews and social proof** -> ch03, ch07
-- **A/B test design, small sites** -> ch03, ch08
+- **A/B test design, small sites** -> ch03, ch08, ch10
+- **Sample size, stopping rule, test statistics** -> ch10
+- **Growth loop, growth model, guiding metric** -> ch09
+- **Activation, aha moment, trial, churn, failed payments** -> ch11
+- **Referral, k-factor, reward abuse** -> ch12
+- **Page speed, conversion rate definition** -> ch01
+- **Exit-intent pop-up, review ratings, real urgency** -> ch03
+- **Landing page audit, opt-in structures, ad-source text** -> ch02
+- **Customer-level economics, retargeting incrementality, launching a channel** -> ch06
+- **Checkout fields, in-app browser checkout** -> ch07, ch15
+- **Break-even ROAS, marginal cost, scaling steps, incrementality** -> ch13
+- **Conversion brief, section order, page length, thank-you page, opt-in page** -> ch14
+- **Product page checklist, review display, shipping early, abandonment audit, pop-up timing** -> ch15
+- **Promotion arithmetic, launch phases, waitlist, lifetime value, discount stacking** -> ch16
+- **Low-traffic tests, insight to action, inconclusive results** -> ch17
+- **Referral versus affiliate rules, reward abuse** -> ch12
+- **Fake door, smoke test, waitlist, pre-order, pivot, fit survey** -> ch18
+- **Multiple comparisons, email send time, discount pop-up test, outbound test, price test** -> ch19
+- **Lifetime value formulas, payback, net revenue churn, trial length, card at sign-up, cancellation flow** -> ch11, ch16
+- **Squeeze page, button label, testimonial specificity, commitment escalation** -> ch14
+- **Size guide, payment methods, shipping threshold, sticky add-to-cart bar** -> ch15
+- **Backward funnel plan, weekly growth rate, channel prioritisation** -> ch09
+- **Launch baseline, loop yield, switch-off test of paid and email** -> ch09 (9.13)
+- **Lift test, geo test, synthetic control, mix model, minimum detectable effect, calibration** -> ch20
+- **Test pre-launch record, business cycles, parallel lanes, honest variants, PXL/RICE scoring** -> ch10 (10.13-10.14)
+- **Button cues and labels, five-second recall check** -> ch03 (3.10)
+- **Hub page, service template, contact page, one-product page, live chat** -> ch21
+- **Checkout levers, review collection, shop audit order** -> ch15 (15.13)
+- **Repeat purchase, post-purchase flows, channel cost ceiling** -> ch16 (16.12)
+- **Minimum viable version, manual first, two independent demand signals** -> ch18 (18.10)
+- **Explore versus exploit, concepts per ad set, split-test validity** -> ch19 (19.10)
 
 ## Related Skills
 
@@ -107,6 +167,7 @@ Diagnose first: what counts as a result, how many visits and how many results pe
 - `social-algorithm`, `geo-ai-visibility`: organic social and AI-answer visibility.
 - `scientific-thinking`, `economics-finance`: reading evidence and costs.
 - `ai-adoption-in-organizations`: rules for AI-assisted copy and assistants that talk to customers.
+- `paid-media-management`: campaign and platform management (structure, learning phases, creative testing, scaling steps); `digital-analytics-and-tracking`: event design, consent set-up, incrementality and cohort tools; `copywriting-and-email-marketing`: copy craft and email programmes; `ecommerce-operations`: fulfilment, returns, platform operations; `seo-practice`: search work.
 
 ## Scope & Limits
 

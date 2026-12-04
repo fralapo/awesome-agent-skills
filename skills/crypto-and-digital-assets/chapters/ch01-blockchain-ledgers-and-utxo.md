@@ -57,6 +57,16 @@ A hash function maps any input to a fixed-size number (256 bits in the main desi
 - **Trade-off**: more privacy costs effort, fees and sometimes legal friction with regulated venues.
 - **Does not hold when**: you buy through a venue that records your identity; the link between identity and first address already exists off-chain.
 
+## 1.9 Hashes at work, consensus designs, node roles and forks
+- **Principle**: hashes do three jobs in a ledger, and consensus designs differ in what they make costly.
+- **How it works**: hashes (a) link each block to its predecessor, (b) compress many transactions into one root so a single transaction can be checked through its path to the root instead of re-reading the block, and (c) make mining work checkable against a target (ch02). Changing an old transaction forces recomputing that block and every later one. Consensus mechanisms let independent nodes agree on one history and resist fake identities (Sybil attacks) by making each identity costly: proof of work consumes computing power and energy; proof of stake locks capital that can be partly destroyed (slashed) for misbehaviour (ch07, 7.6). Proof of stake avoids the energy cost but is younger and more complex, and critics argue it favours holders of more capital (position, not a measured result). Decentralisation also depends on the number of independent full nodes that verify every block; light nodes rely on others for data and take no part in consensus (one platform's classification splits nodes into full, archive and light). Temporary forks resolve by following the chain with the most accumulated work; a hard fork is an incompatible rule change that splits the network; a soft fork tightens rules so that old nodes still accept the blocks.
+- **Moves**: to judge a network's security ask what is at stake (computing power or locked capital), how misbehaviour is penalised, which rule decides when a block is final, and what mix of nodes verifies. When rules change, check whether the change is backward compatible: nodes that do not upgrade after an incompatible change stay on another chain.
+- **Evidence**: platform-statement and general. Energy and staking figures change and are omitted.
+- **Trade-off**: security cost and maturity versus energy use and capital concentration.
+- **Does not hold when**: a permissioned ledger with a few operators is used; there the node mix is a membership list.
+- **Sources disagree:** ch02 (2.3) says reversing a confirmed payment needs more than half of the hash power; a developer guide notes that even a share below half has a non-negligible chance of success, depending on the chain and the attacker's resources. Both are kept: treat finality as probabilistic and as weaker for chains with little hash power.
+- Verify the current text (protocol rules and platform classifications change).
+
 ## Common mistakes
 - Treating an address as anonymous.
 - Saying "the coins are in my wallet": the coins are on the ledger; the wallet holds keys.

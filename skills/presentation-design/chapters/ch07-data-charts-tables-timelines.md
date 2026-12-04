@@ -157,3 +157,28 @@ Capture with margin around the chart → crop to rounded rectangle → place on 
 - **Ice-cream consumption percentages:** bubble chart with a dashed 100% reference and a filled 33% bubble cut in half by the axis; flavors compared as five bubbles in subject-coherent pastel colors.
 - **Sponsorship offer:** from one paragraph + Excel table to intro slide → one slide per category with accent checks per plan → price slide with explicit early-bird discount.
 - **Historical biography timeline:** from a crowded slide with a cut-out portrait to one date per slide, big serif date, small sans description, outline-circle milestones at the bottom, flag colors turned into chapter bars.
+
+## Chart, Table and Milestone Additions
+Evidence labels: **platform-statement**, **practitioner**, **general**.
+
+### One chart, one point, one measure
+- **Principle**: A chart makes one point, and every element supports it.
+- **How it works**: length comparisons (bars) are judged more precisely than angle comparisons (pie slices); this comes from perception research, and the source studies were not reviewed here.
+- **Moves**: remove labels and categories that do not serve the point; keep one measure per chart; reduce axis lines; highlight the datum that matters in one colour and grey out the rest; use a pie only with two or three slices and one dominant slice, and sorted bars when values must be compared; when a single number carries the message, show it large with one line of explanation; show the data source below the chart.
+- **Evidence**: general.
+- **Trade-off**: less on the slide, more in the appendix.
+- **Does not hold when**: the audience needs to read exact values; then keep a table or an appendix slide.
+
+### Tables: when to keep them
+- **Principle**: Use tables sparingly and keep them simple.
+- **Moves**: if the message is a comparison or a trend, a chart works better; for exact values keep the table or move it to an appendix; mark the first row as a header; align numbers to the right or by decimal point; use thin horizontal lines; highlight the row or column under discussion and grey out the rest.
+- **Evidence**: platform-statement.
+- **Sources disagree:** the two-level merged header above favours reading clarity, while accessibility guidance asks for no merged or nested cells and no fixed widths (see chapter 15). For a shared or accessible deck, repeat the group label instead of merging.
+
+### Milestone slides and dates as commitments
+- **Principle**: A milestone slide works when it shows few stages and more than one signal for status; and a date shown to an audience is a commitment.
+- **How it works**: five or six milestones keep the text at a readable size. Status is shown with an icon and a colour together, since colour alone does not carry meaning. A horizontal timeline with dates and short titles is a common structure.
+- **Moves**: move the detail into speaker notes or an attached document; for complex roadmaps, keep a simplified slide in the deck and the full detail in an appendix. Show only dates you can keep. Showing a missed milestone together with the correction adopted is often more credible than hiding it; investors look for a growth story that includes obstacles and a plan to overcome them.
+- **Evidence**: platform-statement for the milestone structure; practitioner for the credibility claim (one practitioner's comment, not an established rule).
+- **Trade-off**: fewer milestones than the real plan has.
+- **Does not hold when**: the audience is the project team that needs every task; then a schedule document is the right output.

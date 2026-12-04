@@ -31,6 +31,12 @@ After the click, the platform watches whether people stay and whether they go on
 - **Limit**: A single curve is noisy at small sample sizes; look at patterns over several pieces. Do not check statistics too often; one number can mislead.
 - **Evidence**: Practitioner consensus for method.
 
+## 4.4b Reading the shapes of a retention curve (addition)
+- **Principle**: Each sharp drop points to a promise the content did not keep at that moment.
+- **Moves**: Flat line: viewers stayed to the end. Gradual decline: normal. Peaks: parts rewatched or shared, worth repeating. Sharp drops: where people left. If early losses are high, first check that title and thumbnail match the content, then restructure: reach the payoff sooner, cut slow scenes, add captions for silent viewing and keep the promise made in the hook. Compare with similar earlier pieces before changing the format. Plan the strongest content early, because the share of viewers present tends to decline over time.
+- **Evidence**: platform-statement for the curve description (metric definitions belong to one platform and may change); practitioner for the fixes.
+- Short-form openings, formats and story shape: ch09. Podcast openings: ch10.3.
+
 ## 4.5 After the piece: the next watch
 - End screens, cards, a spoken pointer to the next piece, a playlist, and a related piece set as the follow-up increase session time; a sudden hit should be followed quickly by a closely related piece. See ch06.
 

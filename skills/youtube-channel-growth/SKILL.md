@@ -1,6 +1,6 @@
 ---
 name: youtube-channel-growth
-description: "Practical theory for starting and growing a channel on a long-form video platform, for a creator or for a client: niche, audience and channel promise, idea and keyword research (search versus browse traffic), titles, thumbnails and packaging, hooks, structure and retention, a sustainable production and publishing routine (batching, minimum audio and picture quality, editing priorities), metadata, chapters, playlists, short-form and content reuse, owned email list, community and monetisation layers, plus a list of errors, risky practices and dated facts to re-check. Use when the user plans, launches, audits, coaches or reports on a video channel, chooses a niche, writes titles and thumbnails, diagnoses low clicks or low retention, sets a publishing routine, or asks how a channel earns money. Labels practitioner consensus, position, contested and unverified claims. No growth or income promises, no legal, tax or financial advice."
+description: "Practical theory for starting and growing a video or podcast channel, for a creator or a client: niche, audience and promise, idea and keyword research (search vs browse), titles, thumbnails, hooks, structure and retention, production routine, metadata, chapters, playlists, short-form openings and repeatable formats, reuse, podcast practice (format, trailer, recording, loudness, feed), live sessions, members, owned email list, monetisation layers and whole-channel platform rules, plus risky practices and dated facts to re-check. Use when the user plans, launches, audits or coaches a video or audio channel, picks a niche or format, writes titles and thumbnails, diagnoses low clicks or retention, sets a routine, or asks how a channel earns. Labels consensus, position, contested and unverified claims. No growth or income promises, no legal, tax or financial advice. Feed and short-video ranking in depth: social-algorithm; editing craft: video-editor."
 allowed-tools:
   - Read
   - Grep
@@ -8,7 +8,7 @@ argument-hint: [situation, topic, or chapter number]
 ---
 
 # YouTube Channel Growth
-**Chapters**: 8 | **Corpus**: practitioner notes on choosing a niche, researching ideas, packaging, retention, production routines, metadata, reuse, owned audience and monetisation | **Generated**: 2026-11-30
+**Chapters**: 11 | **Corpus**: practitioner notes and platform statements on choosing a niche, researching ideas, packaging, retention, short-form formats, podcasts, production routines, metadata, reuse, live sessions, owned audience, monetisation and platform rules | **Generated**: 2026-11-30 | **Extended**: 2026-12-04
 
 ## Role and Boundaries
 
@@ -51,6 +51,9 @@ Diagnose first: new or established channel, creator or client work, how much tim
 | Routine, batching, gear, burnout | ch05 | ch04 |
 | Upload checklist, chapters, playlists, short-form, reuse | ch06 | ch02, ch03 |
 | Email list, community, sponsors, affiliate, products | ch07 | ch01, `marketing-mba` |
+| Short vertical pieces, hooks, formats, series, story shape | ch09 | ch04, ch06 |
+| Start or run a podcast or audio show | ch10 | ch05, ch06 |
+| Live sessions, members, demonetisation, claims, re-used material | ch11 | ch07, ch08 |
 | Audit a channel or a vendor's promise, check what is dated | ch08 | ch03, ch04 |
 | Quick lookup | [cheatsheet.md](cheatsheet.md), [glossary.md](glossary.md) | |
 
@@ -78,7 +81,10 @@ Diagnose first: new or established channel, creator or client work, how much tim
 | [ch05](chapters/ch05-production-routine-and-consistency.md) | Production and Consistency | batching, cadence decision rule, camera fear ladder, minimum kit, edit priorities, buffer |
 | [ch06](chapters/ch06-metadata-chapters-playlists-and-reuse.md) | Metadata, Chapters, Playlists, Short-Form and Reuse | upload checklist, chapters, playlists, master piece and derived pieces, rights check |
 | [ch07](chapters/ch07-email-list-community-and-monetisation.md) | Email List, Community and Monetisation | owned list, lead magnet, comment loop, revenue layers, order, disclosure |
-| [ch08](chapters/ch08-errors-risky-practices-and-facts-to-recheck.md) | Errors, Risky Practices and Facts to Re-check | diagnosis ladder, risky shortcuts, dated-facts register, reading success claims |
+| [ch08](chapters/ch08-errors-risky-practices-and-facts-to-recheck.md) | Errors, Risky Practices and Facts to Re-check | diagnosis ladder, risky shortcuts, dated-facts register, reading success claims, platform myths |
+| [ch09](chapters/ch09-short-form-openings-formats-and-story-shape.md) | Short-Form Openings, Repeatable Formats and Story Shape | first seconds, hook patterns, one idea one action, peak-end, format test, one job per format, per-destination design |
+| [ch10](chapters/ch10-podcast-and-audio-show-practice.md) | Podcast and Audio-Show Practice | promise, format and calendar, trailer, room and tracks, loudness, feed portability |
+| [ch11](chapters/ch11-live-sessions-members-and-platform-rules.md) | Live Sessions, Members and Platform Rules for Income | live preparation, member rhythm, whole-channel rules, re-published material, copyright claims |
 
 ## Topic Index
 
@@ -95,10 +101,13 @@ Diagnose first: new or established channel, creator or client work, how much tim
 - **Niche, channel name, channel promise** -> ch01
 - **Short-form, clips, reuse** -> ch06
 - **Verification, ownership transfer, client-owned accounts** -> ch01, ch08
+- **Short vertical hooks, subtitles, safe zone, formats, series** -> ch09
+- **Podcast: trailer, feed, loudness, remote guests** -> ch10
+- **Live sessions, members, copyright claims, re-used material, myths** -> ch11, ch08
 
 ## Related Skills
 
-- `social-algorithm`: short-form dynamics, channel positioning as a personal brand, content-first shift, creator revenue layers.
+- `social-algorithm`: feed ranking and short-form dynamics in depth (ch09 here gives only the opening, format and story practice), channel positioning as a personal brand, content-first shift, creator revenue layers.
 - `video-editor`: how to cut for retention, captions, sound, pacing.
 - `ai-assisted-content-and-automation`: AI drafting and clipping with approval gates, no-code publishing, consent and rights for generated media.
 - `seo-practice`, `geo-ai-visibility`: search outside the video platform.

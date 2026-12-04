@@ -1,0 +1,64 @@
+# Spreadsheets and Business Planning: Cheatsheet
+
+Rules of thumb; examples are illustrative. Definitions and platform behaviour differ: state yours, test on the receiver's version. Accounting and tax rules: verify the current text (Italy/EU, snapshot 2026-12-04).
+
+## Before You Trust a Number
+| Check | Action |
+|---|---|
+| Stored type | Dates are serial numbers, not text; numbers are not text |
+| Blanks | Blank is not zero; count blanks, zeros, text before averaging |
+| Text keys | Trim and clean before counting or matching |
+| Ranges | Criteria and sum range same shape; reconcile with a manual sum |
+| Copying | Anchor shared rates; test the copy in two cells |
+| Totals | Summary sums back to raw rows; independent count |
+| Rounding | Only at the end, presentation only; state the rule |
+
+## Sheet, Code or Model?
+| Situation | Choice |
+|---|---|
+| One sum or average, receiver edits | Formula in the sheet |
+| Repeats every period or many files | Script; write to a new file |
+| Receiver opens without a spreadsheet application | Values, not formulas |
+| Input must be changed and see results | Formulas |
+| Arithmetic proposed by a language model | Ask for the method; recompute |
+| Job that may run twice | Stable key; append-or-update |
+
+## Chart Choice
+| Message | Chart |
+|---|---|
+| Compare categories | Columns or bars |
+| Trend at regular intervals | Line; date axis if dates are uneven |
+| Parts of one whole | Pie only up to about seven slices, no negatives; otherwise bars |
+| Total and parts | Stacked; shares: 100 percent stacked |
+| Very different scales | Rebase each series to 100 at a common start |
+| Three numeric values | Bubble, sparingly |
+
+## Budget Sequence
+Revenue from drivers (sessions x conversion x order value, net of discounts and returns) -> variable costs -> fixed costs -> seasonal index -> scenarios (best, real, worst) -> approved budget -> monthly forecast revision -> variance (actual minus planned; check the sign) -> classify: timing, permanent, budget error.
+
+## Formulas
+| Quantity | Formula |
+|---|---|
+| Break-even units | fixed costs / (price - variable cost per unit) |
+| Break-even revenue | fixed costs / contribution margin ratio |
+| Gross margin | (revenue - cost of goods sold) / revenue |
+| Contribution margin | (net revenue - variable costs) / net revenue |
+| Customer lifetime | 1 / monthly churn |
+| Simple LTV | monthly revenue per customer x gross margin / monthly churn |
+| Delivery margin | (billed rate - hourly cost) / billed rate |
+| Weighted pipeline | sum of deal value x stage probability (own history) |
+| Annual cost of repetitive work | minutes x runs per month x 12 x loaded hourly cost / 60 |
+| Stock turnover | cost of goods sold / average inventory |
+| Sell-through | units sold / (units sold + units left) |
+
+## Reference Thresholds (one source, subscription software, orientation only)
+LTV-to-CAC above 3 with gross margin at least 80 percent; payback under 12 months, up to about 20 for enterprise land-and-expand. Not targets.
+
+## Hand-over Checklist
+1. Opens on a summary: title, three key numbers, ordered table.
+2. Few styles, at most three colours, legend visible.
+3. Conditional rules tested in the rendered file.
+4. Print area, orientation, repeated headers, page numbers.
+5. Logos and charts re-added after copy or re-save.
+6. Source, unit, year and currency stated.
+7. Tested on the oldest version the receiver uses.

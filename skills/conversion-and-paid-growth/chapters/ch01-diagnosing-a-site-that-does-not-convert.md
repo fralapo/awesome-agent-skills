@@ -49,6 +49,19 @@
 ## 1.6 Typical blockers (checklist of suspects)
 Irrelevant traffic · wrong channel for the intent · benefits and credibility hidden below the fold · call to action too aggressive for the stage, or buried · amateur look on mobile · little proof · slow pages · outdated content · forms that ask too much · a prestige product with no recognised brand and no explanation · the next step is not visible.
 
+## 1.7 Define the conversion rate and the goal
+- **Principle**: A conversion rate means something only with a declared denominator and a clear definition of the action counted.
+- **Moves**: Divide conversions by visitors and say whether the denominator is sessions or unique users. Write the goal as a metric, a target and a date (for example more mobile orders within a set number of weeks). Segment the funnel by device and source, map it from listing to purchase, and work first on the step with the largest loss. Rank ideas by expected impact and effort and do the cheap, high-impact change first ([ch10](ch10-experiment-design-and-statistics.md)). A funnel shows where people leave, not why: add recordings or interviews for the reason. Typical shop conversion rates are only an order of magnitude; compare with your own history first.
+- **Evidence**: general; practitioner for the funnel step.
+- **Does not hold when**: Tracking events are missing or inconsistent; set them up first.
+
+## 1.8 Page speed as a blocker
+- **Principle**: Slow or unstable pages lose visitors before any copy is read, so fix loading before testing words.
+- **How it works**: A public web-performance standard (snapshot 2026-12-04; re-check the current definition) calls loading good at a largest contentful paint within 2.5 seconds, an interaction-to-next-paint within 200 milliseconds and a cumulative layout shift within 0.1, measured at the 75th percentile of loads, separately for mobile and desktop.
+- **Moves**: Check mobile first, since much discovery traffic comes from phones. Published studies link faster mobile pages with more conversions, but they come from vendors that sell speed, so they indicate direction, not a result to promise; measure your own pages with a before-and-after comparison.
+- **Evidence**: primary-source for the thresholds; vendor-benchmark for the link to conversion.
+- **Risk**: Heavy tracking or replay scripts slow pages. *Safe alternative*: sample a share of sessions and re-check load metrics after each new script.
+
 ## Common Mistakes
 - Buying advertising before checking analytics and whether the next step is visible.
 - Judging conversion on very few visits.

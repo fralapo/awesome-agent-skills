@@ -90,5 +90,16 @@ Educational concepts and history, not advice or forecasts. Figures are dated sna
 | Annual growth when gains are taxed each year | about `g x (1 - t)`; deferral gives `(1 + g)^n` before one tax at sale | ch18 |
 | Withdrawal-rate capital and saving years | capital = spending / rate; years = `ln(1 + C r / S) / ln(1 + r)` for saving `S` a year | ch14, ch20 |
 
+## Passive Plan Checklist (educational scheme, ch21; verify the current text)
+1. Write objective, horizon and risk before choosing instruments.
+2. Capacity (arithmetic) and tolerance (feeling) both set the ceiling; write "if it falls by X, I will do Y" in advance.
+3. Equity share from horizon and tolerance; money needed within a few years is matched to maturities, not held in equities.
+4. One fund per component; check overlap, country weights, currency of exposure; similar funds add no diversification.
+5. Bonds: set weight and maturity together (rate risk and issuer risk).
+6. Entry method and rebalancing method (calendar, threshold, new cash flows) fixed beforehand; not changed after a fall.
+7. Emergency reserve kept outside the portfolio; review on fixed dates.
+8. ESG score = weak signal of impact: ask which data, verified or not, which method; never a return promise.
+9. "25 times spending" = order of magnitude from a US study, not a guarantee (ch14 14.11).
+
 ## Fraud Quick Signs
 Smooth high returns; opaque revenue; non-standard adjusted metrics; critics attacked; authority instead of evidence; urgency and secrecy; one person controls trading and settlement; dependence on new money; a fee to release funds; a famous face in an advertisement; a token that pays referrals.

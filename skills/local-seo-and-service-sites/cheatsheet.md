@@ -40,5 +40,14 @@ Keyword names · fake or incentivised reviews · gating · bought links, blog ne
 ## 30-Day Order (position, ch05)
 Listing + landing -> structure + sitemap -> service pages + owner interview -> local links + indexing checks -> technical review; re-read the map after about two weeks.
 
+## Platform Statements (ch01.8, ch02.8)
+Ranking = relevance + distance + prominence; cannot be bought · description: no links, promotions, prices · changes reviewed before live; third parties can suggest edits: check monthly · review removal only for a named rule violation; paying for removal risks suspension · no reward tied to reviews; referral reward stays separate.
+
+## Reply Rules (ch02.9)
+Name + one detail + signature · brief, no sales language · negative: acknowledge, apologise where warranted, no private data, move to phone or email · target same-day.
+
+## Local Presence (ch08)
+Found / chosen / remembered: fix the weakest · profile = same name, hours, link as listing; monthly check · video ends with where, when, how · local ads: area-limited, new creatives in a new ad set, judge by bookings · log "how did you find us?" · one or two channels, one owner per task.
+
 ## Hand-offs
 General SEO -> `seo-practice` · AI answers -> `geo-ai-visibility` · market and offer -> `marketing-mba` · first screen -> `ux-ui-expert` · selling the service -> `pricing-and-sales-negotiation`, `freelance-designer-ops` · building -> `coding-with-agents`.

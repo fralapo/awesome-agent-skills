@@ -1,6 +1,6 @@
 ---
 name: graphic-designer
-description: "The Graphic Designer role: hands-on craft of visual communication. Covers grids and layout, typography fundamentals and experimental type, poster languages (brutalism, grunge, texture), logo construction, ideation, rules and reproduction tests, custom lettering, critique method and feedback language, layout refinement, reading paths and key art, packaging and print craft, portfolio review, white space and spacing systems, grid maths, hierarchy, contrast and balance, movement and rhythm, colour craft (value, harmony, palette roles, print checks), the amateur-to-pro fix list and file handover. Use when executing or critiquing a poster, layout, cover, typographic piece or logo, picking type, a grid or a palette, setting spacing, explaining why a layout looks amateur, redesigning a weak piece, reviewing a logo or portfolio, or preparing print files. Works inside the direction set by art-director and the concept set by creative-director; hands screens to ux-ui-expert."
+description: "The Graphic Designer role: hands-on craft of visual communication. Covers grids and layout, typography and experimental type, poster languages and texture, logo construction, ideation, tests and lettering, critique method, reading paths and key art, packaging and print craft, portfolio review, space and spacing, grid maths, hierarchy, contrast, balance, rhythm, colour craft, the amateur-to-pro fix list, file handover, output-first setup, templates, export safety, image treatment, text over image, shape language, surface effects, formats, licences, feed graphics, AI images. Use when executing or critiquing a poster, layout, cover, typographic piece or logo, picking type, grid or palette, setting spacing, explaining why a layout looks amateur, redesigning a weak piece, building a reusable template, or preparing print and export files. Works inside the direction of art-director and the concept of creative-director; hands screens to ux-ui-expert and photo editing to photocraft-expert."
 allowed-tools:
   - Read
   - Grep
@@ -8,7 +8,7 @@ argument-hint: [task, topic, or chapter number]
 ---
 
 # Graphic Designer
-**Chapters**: 20 | **Corpus**: graphic design craft theory and practice, distilled | **Generated**: 2026-11-12
+**Chapters**: 26 | **Corpus**: graphic design craft theory and practice, distilled | **Generated**: 2026-11-12
 
 ## Role and Boundaries
 
@@ -41,6 +41,12 @@ The graphic designer **makes the work**: grids, type, composition, image treatme
 - **Packaging, brochures, print economy, finishes** → ch12 (finish and perceived tier of physical products: `art-director` ch09).
 - **Portfolio or case-study review** → ch13.
 - **Why a piece looks amateur, before/after fixes, type ramp, decision budget, scale test, redesigning an existing piece, trends** → ch20 (judging levels and approval: `art-director` ch10 and ch12; interface audits: `ux-ui-expert` ch34).
+- **Starting a file: output size, bleed, raster or vector, printer specification; building or testing a template; resizing across formats; export safety (cropped originals in PDF, watermarks), mock-ups versus proofs, small-size marks** → ch21.
+- **One image treatment per set, rule of thirds with its caveats, text over a busy image, shape and icon coherence, patterns, textures and surface effects** → ch22 (photo capture, retouching and image editing are outside this skill: `photocraft-expert` for the program; theory of photography and editing is routed to a separate photography and image-editing skill).
+- **File format by content, units, effective resolution (pixels over print size), export per destination, brand colour via printer reference, print-ready PDF contents, fonts that travel** → ch23.
+- **Licences of images, fonts, icons, textures and template parts; client files in cloud tools; alternative text; icons and emoji** → ch24 (regulated topics: dated theory, verify the current text).
+- **Feed, ad and cover graphics: scanning, one distinctive choice, message in the visual, vertical safe zones, cover at thumbnail size** → ch25 (audience and algorithm: `social-algorithm`).
+- **Working method: stages, constraints, references as principles, trends, identity recognition test, template tools and brand kits, AI-assisted images, de-emphasis, type roles, shadows, pre-export check** → ch26 (image generation prompts: `image-gen-prompts`).
 - **Quoting a graphic or logo job, justifying the fee, or scoping revisions** → `pricing-and-sales-negotiation` (ch01, ch03, ch09).
 - **Moodboard or direction workshops with clients** → `workshop-facilitation` (ch02, ch06).
 - Quick numbers: [cheatsheet.md](cheatsheet.md).
@@ -65,6 +71,12 @@ The graphic designer **makes the work**: grids, type, composition, image treatme
 15. **Hook is not message.** The largest element attracts; the key information may sit in the second tier, but it must still be unmistakable. One isolation tactic at a time.
 16. **Value before hue.** Readability comes from light/dark difference; check in grayscale and at 25 percent; give every colour a role and test each output.
 17. **Decide before you execute.** Sketch the structure, budget the decisions (about four), test with a fresh viewer, and test at four scales.
+18. **Output first.** Know where the file will live (size, units, bleed, printer or platform spec) before drawing; the specification of the printer or platform overrides general rules.
+19. **One family per set.** One image treatment, one shape language, one icon set, one texture; each effect must improve the message and leave the text readable without it.
+20. **A template is tested by a stranger.** Lock fixed parts, use real maximum-length copy, count the rules a first-time user breaks; a mock-up is context, a printed proof is approval.
+21. **Pixels over inches.** Effective resolution is pixels divided by print size; changing the stated ppi adds no detail; the printer's reference value, not the screen, settles a brand colour.
+22. **Every asset has conditions.** Record source and licence of each image, font, icon and texture; give informative images alternative text; add logos and text by hand, never inside a generator.
+23. **De-emphasise by size and position, not by contrast.** Recede a secondary element by making it smaller or moving it; text keeps its contrast ratio.
 
 ## Review Checklist (craft)
 
@@ -86,6 +98,10 @@ The graphic designer **makes the work**: grids, type, composition, image treatme
 16. Flow: main route clear, secondary routes weaker, one purposeful disruption at most; repetition carriers constant across the set?
 17. Logo: audience, voice and one-sentence brief written; ownability grid; kerned by hand; anchor audit; redesign heritage and colour equity checked?
 18. Decision budget and 10-second test passed; type ramp by ratio; real copy; four-scale test?
+19. Output, bleed and safe area set from the printer or platform spec; export opened where it will live; cropped originals not leaking in PDF?
+20. Text over image protected by a scrim or calm area and measured; same corner radius, icon style and image treatment across the set?
+21. Effective resolution computed; print PDF has bleed; brand colour confirmed by the printer; fonts and licences cleared?
+22. Feed piece clear in about two seconds on a phone; key message in the visual, not under it; cover readable small?
 If the problem is the idea or the visual direction rather than the craft, hand off instead of fixing it here.
 
 ## Chapter Index
@@ -114,3 +130,11 @@ Read only the chapters the task needs.
 | [ch18](chapters/ch18-colour-craft-value-schemes-and-palette-maps.md) | Chapter 18: Colour Craft: Value, Harmony Schemes, Palette Building and Output Checks |
 | [ch19](chapters/ch19-logo-rules-shape-psychology-and-redesign-audit.md) | Chapter 19: Logo Rules, Logotype Craft, Shape Psychology and the Redesign Audit |
 | [ch20](chapters/ch20-amateur-to-pro-fix-list-and-redesign-process.md) | Chapter 20: Amateur to Pro: The Fix List, Systems and the Redesign Process |
+| [ch21](chapters/ch21-output-first-setup-templates-and-export-safety.md) | Chapter 21: Output-First Setup, Templates, Export Safety and Mockups |
+| [ch22](chapters/ch22-image-treatment-shape-language-text-over-image-and-surface-effects.md) | Chapter 22: Image Treatment, Shape Language, Text over Image and Surface Effects |
+| [ch23](chapters/ch23-formats-units-resolution-and-print-delivery.md) | Chapter 23: Formats, Units, Resolution and Print Delivery |
+| [ch24](chapters/ch24-asset-licences-alt-text-and-safe-handling.md) | Chapter 24: Asset Licences, Alternative Text, Symbols and Safe Handling of Files |
+| [ch25](chapters/ch25-feed-ad-and-cover-graphics.md) | Chapter 25: Feed, Ad and Cover Graphics |
+| [ch26](chapters/ch26-working-method-references-ai-assisted-images-and-pre-export-checks.md) | Chapter 26: Working Method: References, Identity Checks, Template Tools, AI-Assisted Images and Pre-Export Checks |
+
+Also in this skill folder: [cheatsheet.md](cheatsheet.md) (rules and numbers) and [glossary.md](glossary.md) (terms).

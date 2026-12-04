@@ -265,3 +265,63 @@
 **Impact-Effort Grid** - 2x2 for ordering audit findings: high impact and low effort first (Ch41)
 
 **Dev Ready Board** - an approved, per-flow design board showing the full happy path and its states for handoff (Ch40)
+
+**Contrast Ratio** - luminance ratio between text and background; 4.5:1 normal text, 3:1 large text, never rounded (Ch43)
+
+**Focus-Visible State** - the visible indicator of the current keyboard target; pair it with every hover style (Ch43)
+
+**Fallback Font List** - ordered font names ending in a generic family, used when a font is not installed (Ch43)
+
+**Relative Units (rem, em)** - sizes that follow the user's text-size setting; em multiplies when nested, rem does not (Ch43)
+
+**Detached Copy** - a copy that looks like a component but no longer receives its updates (Ch47)
+
+**Microcopy Function Table** - four-column check (text, function, who reads it and when, expected outcome); an empty outcome marks decoration (Ch44)
+
+**Placeholder vs Label** - a placeholder is an example that vanishes when typing; a label stays visible (Ch44)
+
+**Pull-Style Help** - help shown on a signal of need and easy to dismiss, rather than a forced tour (Ch44)
+
+**Pre-Permission Message** - a short explanation shown before the system permission dialog (Ch44, ch38)
+
+**Prompt-Based Interface** - the user describes the outcome and the system decides how; needs examples, templates and previews (Ch45)
+
+**Palette Roles** - semantic roles (neutral, brand, information, success, warning, danger, accent) in place of a list of brand colours (Ch46)
+
+**Type Scale** - a sequence of sizes generated from a base size and an increment by rule (Ch46)
+
+**Design Token (and Theme)** - a named value for one repeatable decision; a theme is a set of token values (Ch46)
+
+**Semantic Versioning (design system)** - major for breaking changes, minor for compatible additions, patch for fixes (Ch46)
+
+**Deprecation** - marking a component as retiring, with a replacement, before removal in a major version (Ch46)
+
+**Shadow Component** - a duplicate of an existing system component built by a team that bypasses the system; a weak-adoption signal (Ch46)
+
+**Persistent Direction** - visual direction in precise words saved as project instructions so every prompt reuses it (Ch48)
+
+**Subcategory vs Filter** - subcategories answer "what type", filters answer "with which features" (Ch49)
+
+**Heuristic Review (independent)** - three to five evaluators each work alone, then group findings (Ch34)
+
+**Intrinsic / Extraneous Load** - effort the content requires versus effort the interface adds; remove only the second (Ch51)
+
+**Deceptive (Dark) Pattern** - interface design that steers people to actions they would not otherwise choose; test: can they understand and leave as easily as they entered (Ch51)
+
+**Microinteraction** - a trigger paired with targeted feedback, with a purpose such as status or error prevention (Ch51)
+
+**Hidden Navigation** - a menu collapsed behind an icon; lowers use and discoverability compared with visible links (Ch52)
+
+**Scroll-jacking** - taking control of scrolling from the reader to force a sequence (Ch52)
+
+**POUR** - the four accessibility principles: perceivable, operable, understandable, robust (Ch53)
+
+**Squint Test** - blurring a page to see which element dominates (Ch54)
+
+**Usability Components** - learnability, efficiency, memorability, errors, satisfaction (Ch50)
+
+**Prototype Fidelity (three dimensions)** - interactivity, look, and content with navigation (Ch55)
+
+**Design Debt** - accumulated shortcuts and inconsistencies, such as many near-duplicate components (Ch46)
+
+**Guest Checkout** - purchase without creating an account, with sign-up offered after the order (Ch56)
