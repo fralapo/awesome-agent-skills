@@ -16,7 +16,8 @@ Paid spend is a decision about the **last unit of money**, not the average. Budg
 - **How it works (Fact)**: Maximum cost per sale = average order value x contribution margin. Break-even return on ad spend = 1 / contribution margin. Illustration: a 40% margin gives a break-even ratio of 2.5; an order of 100 at a 30% margin gives a ceiling of 30 per sale. Use this ceiling as the cap for any automated cost target.
 - **Moves**: Define contribution margin once and use it everywhere; a ratio that ignores shipping, fees or returns overstates what you can pay. If the break-even ratio sits above the current ratio, revise price, order value or product before touching the campaign.
 - **Evidence**: general (arithmetic).
-- **Does not hold when**: Repeat purchase is proven and cash allows paying more for the first order; then compare with customer-level economics ([ch16](ch16-launches-promotions-and-shop-economics.md) 16.2).
+- **Sources disagree:** [ch06](ch06-paid-advertising-and-measuring-return.md) 6.1 uses average order value x gross margin for a first, rough ceiling when variable costs are unknown; use contribution margin (this section) once shipping, fees and returns are known, since gross margin overstates what you can pay.
+- **Does not hold when**: Repeat purchase is proven and cash allows paying more for the first order; then compare with single-customer value and payback ([ch16](ch16-launches-promotions-and-shop-economics.md) 16.5 and 16.10).
 
 ## 13.3 The average hides the marginal cost
 - **Principle**: The easiest buyers convert first, so each extra sale costs more than the last. An average cost per acquisition hides the cost of the sales bought by scaling.
@@ -68,7 +69,7 @@ Paid spend is a decision about the **last unit of money**, not the average. Budg
 
 ## 13.9 Judge by quality, with the criterion fixed first
 - **Principle**: Decide the success criterion before the test; a cheaper result is not an advantage if the results are worse.
-- **Moves**: Click-through alone can crown a false winner: a high rate with the wrong leads is not a win. Compare variants and audiences on cost per qualified lead or per customer, with the same budget and creative; a modelled audience that gives cheaper but weaker leads has only an apparent advantage. Declare thresholds before a small-budget hook test, and note that with a high price or a small budget too few purchases arrive to name a winner.
+- **Moves**: Click-through alone can crown a false winner: a high rate with the wrong leads is not a win. Compare variants and audiences on cost per qualified lead or per customer, with the same budget and creative; a modelled audience that gives cheaper but weaker leads has only an apparent advantage. For small-budget hook and offer tests (thresholds first, too few purchases to name a winner) see [ch17](ch17-small-site-testing-and-turning-findings-into-decisions.md) 17.4.
 - **Evidence**: general.
 - **Sources disagree:** even rotation gives cleaner data; performance-optimised rotation finds winners faster and can cause creative fatigue. Decision rule: even rotation for a clean comparison, then move winners to optimised rotation.
 

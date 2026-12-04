@@ -142,5 +142,16 @@ Trade fee, deliverables, rights, duration, timing, revisions and payment togethe
 | Price rise | Value first, notice (a platform guide suggests about 30 to 60 days), optional lock for loyal clients |
 | Reduction | Consumer goods, Italy/EU: reference is the lowest price of the previous 30 days; verify the current text |
 
+## Offer, Position, First Jobs and Proposals (Ch07, Ch09, Ch11, Ch12, Ch19, Ch21)
+| Item | Rule |
+|---|---|
+| Buyer emotion | Name it neutrally, let them finish, answer the stated fear with something checkable; never use emotional pressure |
+| Price and position | Decide for whom and the model together; do not cut the main price in a slow period; serve a lower budget with a separate named offer |
+| Service formats | Entry offer (trust), fixed package, on-demand service, retainer; entry offer is a smaller separate product, not a discount |
+| Offer sentence | I help [client type] achieve [result] with [deliverable] in [time]; included, excluded |
+| First job at a low fee | Minimum rate first; limit by time and scope in writing; discount for this job only |
+| Remote discovery call | Rapport, why us, three or four problems, logistics and next steps; announce number and purpose of questions |
+| Proposal | Client's problem first, success criteria, phases with milestones, one or two proofs inside, margin for overruns; terms: verify the current text |
+
 ## Sales Numbers (Ch23)
 Win rate = won ÷ opportunities. Cycle length = total days ÷ deals. Velocity = (opportunities × win rate × average value) ÷ cycle length. Diagnose the stage with the biggest loss, change one thing, measure a few weeks. Before scaling: works without me, stages measured, one repeatable channel.

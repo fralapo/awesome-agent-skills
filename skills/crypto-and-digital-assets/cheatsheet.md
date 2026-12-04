@@ -41,6 +41,10 @@ Educational concepts, not advice or forecasts. Figures are dated snapshots or wo
 - Stablecoin: name the backing, the controller and the redemption right [ch07].
 - Authorities and companies do not ask for payment in crypto [ch10].
 - Compare the sender of a transfer event with the address that sent the transaction [ch15].
+- Fundamentals say what drives demand and supply, technical reading only helps with timing; write them separately [ch16].
+- Name the trend and its window first; a cycle is a description of past phases, not a calendar [ch16, ch11].
+- Test correlation in stress periods, not only in calm ones [ch16].
+- Before a DAO contracts, payments or staff: which entity is liable, in which jurisdiction? [ch14.12]
 - Verify the current text of any regulatory or tax statement; these are snapshots.
 
 ## Figures to Keep in Mind (dated, context-bound)

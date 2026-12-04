@@ -49,5 +49,8 @@ Name + one detail + signature · brief, no sales language · negative: acknowled
 ## Local Presence (ch08)
 Found / chosen / remembered: fix the weakest · profile = same name, hours, link as listing; monthly check · video ends with where, when, how · local ads: area-limited, new creatives in a new ad set, judge by bookings · log "how did you find us?" · one or two channels, one owner per task.
 
+## Listing Details and Competitor Grid (ch01.10, ch06.11)
+Verify first · primary category = what the business is, not target keywords · services in the site's words, short description, price range if possible · photos of real jobs, or premises and materials · no unverified phone, email or social handle typed into posts: use the verified call button · link listing and site, same data in both · competitor grid: listing (claim, description, categories, reviews, replies, posts, images, attributes), pages (content, schema, booking, click-to-call, FAQ), citations, monitoring; a handful of organic results per keyword · field rules change: re-check.
+
 ## Hand-offs
 General SEO -> `seo-practice` · AI answers -> `geo-ai-visibility` · market and offer -> `marketing-mba` · first screen -> `ux-ui-expert` · selling the service -> `pricing-and-sales-negotiation`, `freelance-designer-ops` · building -> `coding-with-agents`.

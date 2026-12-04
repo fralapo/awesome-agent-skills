@@ -42,7 +42,7 @@ Key terms from the organic personal brand system + IG algorithm archive.
 
 **CTA (Call To Action)** — the last 5% of the process; without the 4 elements upstream it doesn't work (Ch 1)
 
-**Creative director** — microteam role handling content research / direction (Ch 3)
+**Creative director** — microteam role handling content research / direction; in-house, a direction and strategy role beside the founder, distinct from social-media manager and editor (Ch 3)
 
 **Distribution by interest** — first epochal algorithm change (Ch 2)
 
@@ -134,7 +134,7 @@ Key terms from the organic personal brand system + IG algorithm archive.
 
 **Time on profile** — devalued KPI after the algorithm shift (Ch 2)
 
-**Try-and-Real** — IG feature for testing content on new audiences (Ch 2, 7)
+**Try-and-Real / Trial Reels** — IG feature for testing content on new audiences, a long shot on volume; whether a trial video can be republished without penalty is disputed (Ch 2, 4, 7, 20, 29)
 
 **Turbo Scribe** — video transcription tool used to extract skeletal structure (Ch 3, 5)
 
@@ -195,8 +195,6 @@ Key terms from the organic personal brand system + IG algorithm archive.
 **ManyChat** — Instagram DM automation tool (Ch 4)
 
 **Double confirmation** — ManyChat best practice: never send a resource without the user clicking twice (Ch 4)
-
-**Trial Reels / Try-and-Real** — IG feature to test content on new audiences, a long shot on volume (Ch 4)
 
 **Indirect Stories** — Stories without an explicit pitch (behind the scenes, reviews, client cases, stances) (Ch 4)
 
@@ -288,8 +286,6 @@ Key terms from the organic personal brand system + IG algorithm archive.
 
 **Movement lead magnet vs sales lead magnet** — one gives solutions to be downloaded widely; the other builds awareness of what must change (Ch 4, 13)
 
-**Creative director (in-house)** — direction and strategy role beside the founder, distinct from social-media manager and editor (Ch 3)
-
 **Input document** — session brief built from references, a target file and founder concepts (Ch 3)
 
 **Paid workshop (multi-evening)** — a live, paid event of several evenings used as a conversion layer (Ch 14)
@@ -320,7 +316,7 @@ Key terms from the organic personal brand system + IG algorithm archive.
 
 **Content pillar** — one of three to five recurring themes tied to a goal, split into micro-themes and formats (Ch 19)
 
-**Micro-theme** — a single question or angle under a pillar that one piece answers (Ch 19)
+**Micro-theme / micro-topic** — a single question or angle under a pillar that one piece answers, often one audience question (Ch 19, 25)
 
 **Strand test** — a fixed period and one metric chosen before starting a new pillar, then keep, change or drop (Ch 19)
 
@@ -371,8 +367,6 @@ Key terms from the organic personal brand system + IG algorithm archive.
 **Results document** — an editorial plan written around objectives, whose main job is to decide what not to publish (Ch 25)
 
 **Twenty-idea test** — listing about twenty ideas for a candidate pillar; fewer means it is only a label (Ch 25)
-
-**Micro-topic** — a single audience question that one piece of content answers (Ch 25)
 
 **Seasonal layer** — a plan above the annual plan with one main goal, scheduled backwards from the launch date (Ch 25)
 

@@ -83,5 +83,15 @@ If the product already works well, the work is refinement, not reinvention. Do l
 **Trade-off.** Heatmap tools may cap page views per map and need enough traffic to be reliable; check current limits. Use comparison views to confirm an effect, not a single snapshot.
 **Does not hold when.** Traffic is too low to read.
 
+## Eye Tracking: Gaze Is Not Attention
+**Principle.** Eye-tracking heat maps show where people looked, not what they paid attention to or why they looked there.
+**How it works.** Attention can shift without eye movement, and a single fixation could be recognition, interest or confusion. The map is a trace of gaze, so it needs behaviour and talk beside it.
+**Moves.**
+- Read each result with three questions: did the gaze land on the intended element (promise, product, button), how early did it arrive, and what did the person do next.
+- Pair gaze data with behaviour (clicks, task success) and with interviews before drawing a conclusion.
+**Evidence.** primary-source.
+**Trade-off.** Eye-tracking systems can be expensive and need expertise; wrong set-up produces wrong data.
+**Does not hold when.** The question is about comprehension or intent; ask people instead.
+
 ## Connects To
 ch12 (iceberg), ch16 (flows), ch17, ch18, ch19, ch20, ch32 (kiosk and gesture), ch33 (consistency via components), ch35, ch49 (site structure).

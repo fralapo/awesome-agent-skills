@@ -15,7 +15,7 @@ In a client or sales conversation the strongest move is rarely a clever answer. 
   4. **Consequences** - what happens with each alternative (time, money, reputation)?
   5. **Trade-offs** - what do we say no to if we say yes?
   - When to use: discovery, scoping, any decision with several possible routes.
-- **3-Lesson Confidence Sequence** (in order): (1) **Slow down**: speak in short bursts without filler words and pause before replying. (2) **You do not need all the answers**: say you are still processing and will come back with a view. (3) **Be genuinely curious**: answer a question with a question that digs into what was just said.
+- **3-Lesson Confidence Sequence** (in order): (1) **Slow down**: speak in short bursts, keeping filler words rare (ch18.3: act on clusters, not on every one), and pause before replying. (2) **You do not need all the answers**: say you are still processing and will come back with a view. (3) **Be genuinely curious**: answer a question with a question that digs into what was just said.
 
 ## Rules for a Good Question
 - Open-ended, neutral (not leading), clear and direct, concise, one question at a time (no stacked sub-questions).
@@ -28,7 +28,7 @@ In a client or sales conversation the strongest move is rarely a clever answer. 
 ## Key Concepts
 - **Validation need**: wanting the client's approval makes you weaker; the less you need the job, the more honest and relaxed you can be. Being ready to walk away calms the nerves.
 - **Prepare the story, discover the need**: prepare what you want to tell, but let the meeting reveal the real requirements.
-- **Count-to-three pause**: wait about three seconds (or more) after someone finishes before replying. The silence lets them finish the thought and often deepens what they say.
+- **Count-to-three pause**: wait two to three seconds (three if in doubt) after someone finishes before replying. The silence lets them finish the thought and often deepens what they say.
 - **Transparent processing**: "I would like to collect my thoughts before we move on" is accepted and makes the room safer.
 - **Stories over data**: people remember and relate to stories; use data to support them.
 - **Remote calls**: body language is less visible, so put the effort into listening.
@@ -49,7 +49,7 @@ In a client or sales conversation the strongest move is rarely a clever answer. 
 1. Reframe the meeting as mutual fit; ask, then listen.
 2. Frame the problem with PROACT before proposing alternatives.
 3. Good questions are open, neutral, short and single.
-4. Pause about three seconds before replying; say plainly when you need time to think.
+4. Pause two to three seconds (three if in doubt) before replying; say plainly when you need time to think.
 5. Answer a question with a curious question that digs into the answer just given.
 
 ## Connects To

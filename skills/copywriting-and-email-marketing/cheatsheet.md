@@ -79,6 +79,14 @@ Figures are orientation from vendor, practitioner or platform guidance (snapshot
 - Tone per context; plain over clever when in doubt.
 - Claims register: claim, proof, approver; prohibited promises listed.
 
+## Press, Timing and Dates (ch12, 6.11 to 6.13, 7.10b)
+- Release: label, verb headline, dateline, key facts first, quotes, boilerplate, contacts; write the first paragraph last.
+- Journalists: by beat, newsworthy and useful material only, tailored not mass-mailed.
+- Personal page: promise, real photo, proof, one offer, short form; real numbers over adjectives.
+- Send time: no proven universal best slot; steady rhythm, gradual volume; judge on clicks.
+- Launch subject: the problem and the change, in the audience's words.
+- Date-triggered flow: one date format at entry, count empty fields, test with a contact whose date is tomorrow.
+
 ## Testing and AI
 1. Metric and threshold decided first; one element changed; decide on clicks.
 2. Brief an assistant with audience, purpose, format, length, facts, proof, house-style examples.

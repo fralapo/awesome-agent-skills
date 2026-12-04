@@ -75,5 +75,15 @@ Minimum fields; purpose written; source and date per record; consent proof per c
 - Segment line: behaviour, message, channel, offer, indicator, plus control; RFM needs validation on separate data.
 - Calls and texts to leads: only those who asked, express recorded consent, set hours and attempt cap, human on request (dated, verify).
 
+## Additions (part 3)
+- CRM strategy in four lines: data sources, segments, one action per segment, one measure; software after. Order: join data, segment, then automate.
+- Playbook: a few pages; ideal and excluded customer, stages with exit criterion, questions per stage, standard messages; keep a "why we lose" page.
+- RevOps axes: processes, systems, people; every handoff has deliverer, receiver, required fields, time limit.
+- Product-qualified leads: agree sales credit in advance.
+- Channel per segment with owner and rule; sequence = goal of one meeting, ordered contacts, exits per step (person or company level).
+- Start from a real event, not the list load date; warm call = identity, reason from the signal, one question, one small next step.
+- Review a sequence on target, relevance, request, timing and channels, exit. Channel legality: dated, verify the current text.
+- CRM-to-ads gain: measure before and after against a control period on your own data.
+
 ## Red Flags
 Counting leads as success - bought lists - bots on prohibited networks - unqualified outcomes sent to the ad platform - two automations writing one field - no owner for unclassified leads.

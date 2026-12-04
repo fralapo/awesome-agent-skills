@@ -7,7 +7,7 @@ description: >-
   and avatar animation, hand-drawn overlays, viral caption animation, tutorials, vlogs, client promos,
   ads, fan and gaming edits, generated-footage projects. Gives decision frameworks (HPC, 4-pillar),
   hook, motion, text, sound and colour systems, brief and previsualization, shoot planning, in-camera
-  transitions, safe areas, loudness, delivery, grading with scopes, edit workflow, checklists. Decides
+  transitions, safe areas, series openings, loudness, delivery, grading with scopes, edit workflow, checklists. Decides
   WHAT and WHY; an executor does the HOW. Keywords - video editing, reels, shorts, tiktok, retention,
   hook, pacing, b-roll, keyframes, easing, color grade. Hands off: tooling to filmcraft-expert and
   ffmpeg, platform ranking to social-algorithm, channel strategy to youtube-channel-growth.
@@ -212,6 +212,7 @@ Work top-down; don't polish low items while high ones are broken:
 | Seamless transitions: covers, match cut, whip pan, black-to-black, camera moves, selection, cutting on the peak, review passes | [ch10](chapters/ch10-seamless-transitions-planned-in-camera.md) |
 | Backup and checksums, relinking, post order, editing approaches, mix order and room tone, documentary, derived versions, export checks | [ch11](chapters/ch11-footage-safety-post-order-documentary-and-export-checks.md) |
 | Short vertical practice: formats and series, reasons to keep watching, text jobs, captions, sound choice, overlays, tool choice, readiness check | [ch12](chapters/ch12-short-vertical-practice-formats-text-sound-and-tools.md) |
+| Opening sound that survives repetition, show vocabulary and register, craft-product video structure; also subtitle line length (4.9) and upload starting values (4.10) | [ch13](chapters/ch13-series-identity-opening-sound-and-craft-product-video.md), [ch04](chapters/ch04-delivery-formats-safe-areas-captions-and-loudness.md) |
 | Quick rules and checks | [cheatsheet.md](cheatsheet.md), [glossary.md](glossary.md) |
 
 Evidence labels used in the chapters: primary-source, platform-statement, vendor-benchmark, practitioner, general. Where sources disagree, the chapter says "Sources disagree".

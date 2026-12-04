@@ -57,6 +57,20 @@ Baseline; what changed and when; map coverage per service; Search Console querie
 - **Query types**: Test explicit queries (town named) and implicit ones ("near me") as in 6.2; the device location drives the second.
 - **Evidence**: practitioner and platform-statement (query types). Decision rule: if the first check shows the client trails on completeness, fix that before spending on anything else.
 
+## 6.11 Reading the local landscape: a method and a fixed comparison grid
+- **Principle**: A local search landscape is read by method, not by impression: the same annotations for each competitor, in the same grid, repeated over time.
+- **Moves**:
+  1. **Read the map block**: search from a mobile device, as in 6.2, and annotate who appears in the map block, which categories they use, how many reviews they have and which of their pages rank.
+  2. **Compare on a fixed grid**:
+     - Listings: claim status, description, categories, review count and average, owner replies, posts, images, attributes.
+     - Pages: content, structured data and conversion features such as online booking, click-to-call or FAQs.
+     - Citations: local press, blogs and the link sources competitors have and the client lacks (ch04).
+     - Monitoring: track positions in a fixed grid over time (6.1, 6.8).
+  3. Sample only a handful of organic results per keyword; more adds noise.
+  4. Write the gaps down as a concrete list of categories, services, reviews and pages, ordered by lead value.
+- **Evidence**: practitioner; the method is taken from tool-vendor guides, and the features they describe are promotional, so use the grid without the tool. Results depend on the searcher's location.
+- **Does not hold when**: the area is so small that two or three real searches cover it (the "Does not hold when" note below).
+
 ## Common Mistakes
 - Judging success from one keyword, one point or one day.
 - Treating average position as the answer.

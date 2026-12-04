@@ -4,6 +4,8 @@
 
 **Affordance** — what an element can do (e.g., a button can be pressed); communicated to the user via a signifier (Ch18)
 
+**Alpha Channel (colour transparency)** — transparency set inside a colour so only that colour is see-through; unlike element opacity, text on top stays fully opaque (Ch57)
+
 **Anticipated Use** — user expectations formed before actual use; part of what UX design accounts for, alongside actual use (Ch12)
 
 **Attrition/Drop-off Rate** — participants leaving a longitudinal study before completion; the main risk of long diary studies (Ch8)
@@ -60,6 +62,8 @@
 
 **Counterbalancing** — systematically varying the order conditions are shown to participants to cancel out order effects (Ch9)
 
+**Cover / Contain** — two ways an image fills a box: cover fills it and keeps the ratio, possibly cropping; contain shows the whole image, possibly leaving empty areas (Ch57)
+
 **CX (Customer Experience)** — the full journey across every touchpoint (comparing, purchasing, support), encompassing UX and UI as a superset (Ch12)
 
 **DACI Framework** — documenting who's working on what and when within a study plan timeline (Ch5)
@@ -89,6 +93,8 @@
 **Foundational/Strategic/Generative Research** — synonymous terms for big-picture, exploratory research building the knowledge base of who users are (Ch3)
 
 **Four Communication Styles** — Direct, Spirited, Considerate, Systematic — a 2x2 model of assertiveness × expressiveness (Ch11)
+
+**Gaze vs Attention** — an eye-tracking map shows where people looked, not what they noticed or why; pair it with behaviour and interviews (Ch34)
 
 **Genetic Set Point** — a baseline satisfaction level a person tends to return to regardless of temporary positive or negative circumstances (Ch20)
 
@@ -165,6 +171,8 @@
 **Tactical Research** — synonymous with evaluative research; implementation-focused (Ch3)
 
 **Tactical Research Death Spiral** — the risk of over-relying on easy evaluative/usability testing at the expense of foundational research (Ch3)
+
+**Token Usage Rule** — a one-line note beside a named design token saying when to use it (for example "accent only for primary actions"), so a design tool does not invent new values (Ch58)
 
 **Transformational Leadership** — leadership style where anyone can lead by prioritizing followers' growth over self-interest (Ch11)
 

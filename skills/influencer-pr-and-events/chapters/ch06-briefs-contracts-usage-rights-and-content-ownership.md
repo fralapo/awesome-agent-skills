@@ -43,3 +43,12 @@ Italy/EU, snapshot 2026-12-04: verify the current text.
 **Trade-off**: Asking first slows reposting.
 **Does not hold when**: The content is licensed under explicit terms the author accepted.
 **Risk**: Reposting or advertising customer content without permission can create rights disputes. Safe alternative: ask first and obtain written consent for paid or email use. Italy/EU, snapshot 2026-12-04: verify the current text.
+
+## 6.6 One-page brief: the fixed set and the over-prescription test
+**Principle**: A brief fits in one or two pages and covers a fixed set of elements; an over-prescriptive brief produces an advert, not creator content.
+**How it works**: Cover the brand overview and tone (adjectives used and avoided); one primary objective with a measurable metric; deliverables with format, date, duration and time online; at most three key messages; what to avoid; the disclosure tag and its position (ch07); usage rights; and an approval process with dates and a limited number of rounds. Share it as an editable document so the creator can comment.
+**Moves**: Test the brief: if the post would be identical with another creator's name on it, the brief is too prescriptive. Do not dictate angles, lighting, outfits or filters, because the creator's natural style is the reason they were chosen.
+**Evidence**: practitioner (approval rounds and turnaround times are guide values, not standards).
+**Trade-off**: Less prescription means less control over the exact result.
+**Does not hold when**: Mandatory legal wording applies; those parts are fixed limits (see 6.1).
+Italy/EU, snapshot 2026-12-04 (rights and disclosure items): verify the current text.

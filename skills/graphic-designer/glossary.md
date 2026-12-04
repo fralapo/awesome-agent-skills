@@ -15,6 +15,13 @@ Terms added with the format, licence, feed and method chapters (ch23 to ch26):
 **Printer reference value** — the standard colour value a printer supplies so a brand colour matches on paper (ch23)
 **Safe zone (overlay)** — space left at the top and bottom of vertical formats for interface elements (ch25)
 
+Terms added later (ch22, ch25, ch26):
+
+**Design thinking** — five-phase cycle: empathise, define, ideate, prototype, test (ch26)
+**Painterly filter** — a filter that smooths detail into brush-like areas, the base of an illustrated or watercolour look (ch22)
+**Posterise** — reduce an image to a small number of tone or colour levels (ch22)
+**Safe-area test** — checking a draft upload in the app to see where interface elements cover the piece (ch25)
+
 **Bleed** — artwork extending beyond the trim edge so a slight cut shift leaves no white edge; the printer sets the value (ch21)
 **Cropped original (in PDF)** — the full image that some exports keep inside the file even when a crop is shown (ch21)
 **Deterrent (watermark)** — a visible mark that discourages reuse but does not prevent it (ch21)

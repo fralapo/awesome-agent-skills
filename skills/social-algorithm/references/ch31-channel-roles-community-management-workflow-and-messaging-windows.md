@@ -28,7 +28,7 @@ Ch 19, Ch 24 and Ch 25 give the plan, the channel scoring grid and the review cy
 - **Does not hold when**: the brand has too few mentions for a routine to matter.
 
 ## 4. Value Most of the Time, Requests Less Often
-- **Principle**: give value most of the time and ask for action less often. A rule of thumb is roughly 80 percent value and 20 percent requests; use it as a starting point and adjust by channel.
+- **Principle**: give value most of the time and ask for action less often. The rule of thumb (roughly 80 percent value, 20 percent requests; full treatment in Ch 19 section 5) is a starting point to adjust by channel.
 - **Evidence**: platform-statement as a rule of thumb that has not been scientifically tested.
 - Sources disagree: Ch 18 quotes a 98/2 or 90/10 teach-to-sell ratio from practitioners, while Ch 19 and Ch 25 treat 80/20 as a guideline. All are heuristics, to test.
 - **Does not hold when**: a launch or event concentrates requests for a short run.

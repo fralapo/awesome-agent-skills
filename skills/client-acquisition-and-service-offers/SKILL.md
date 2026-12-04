@@ -1,6 +1,6 @@
 ---
 name: client-acquisition-and-service-offers
-description: "Practical theory for finding, winning and keeping clients for a digital or creative service business run solo or in a small team: choosing a niche and one clear offer, entry audits and monthly packages, recurring revenue and capacity, outreach, referrals, marketplaces, content and community as channels, audits and proposals as sales assets, discovery calls and objections, onboarding, reporting and client communication, working with international clients in English, and the scams, pressure tactics and rule-breaking shortcuts to refuse. Use when the user plans a service line, looks for first or next clients, writes an outreach message, audit or proposal, prepares a sales call, sets up a monthly plan or report, prepares to work in English, or asks whether a growth tactic or client request is safe. Labels consensus versus contested positions. Gives no legal, tax or earnings advice."
+description: "Practical theory for finding, winning and keeping clients for a digital or creative service business run solo or in a small team: choosing a niche and one clear offer, entry audits and monthly packages, recurring revenue and capacity, outreach, referrals, marketplaces, content and community as channels, audits and proposals as sales assets, discovery calls and objections, onboarding, reporting and client communication, working with international clients in English, first clients from scratch, a first message to a brand, and the scams, pressure tactics and rule-breaking shortcuts to refuse. Use when the user plans a service line, looks for first or next clients, writes an outreach message, audit or proposal, prepares a sales call, sets up a monthly plan or report, prepares to work in English, or asks whether a growth tactic or client request is safe. Labels consensus versus contested positions. Gives no legal, tax or earnings advice."
 allowed-tools:
   - Read
   - Grep
@@ -8,7 +8,7 @@ argument-hint: [situation, channel, or chapter number]
 ---
 
 # Client Acquisition and Service Offers
-**Chapters**: 8 | **Corpus**: practitioner notes on selling digital and creative services to small and local businesses | **Generated**: 2026-11-30
+**Chapters**: 9 | **Corpus**: practitioner notes on selling digital and creative services to small and local businesses | **Generated**: 2026-11-30
 
 ## Role and Boundaries
 
@@ -49,6 +49,7 @@ Diagnose first: what the service is, who buys it, whether any proof exists, what
 | Start a new client engagement | ch06 | `freelance-designer-ops` ch06 |
 | Work with a foreign client in English | ch07 | ch05 |
 | Check whether a tactic or client request is safe | ch08 | ch03 |
+| No clients or portfolio yet; sharpen the offer sentence or prospecting | ch09 | ch01, ch03 |
 | Quick lookup | [cheatsheet.md](cheatsheet.md), [glossary.md](glossary.md) | |
 
 ## The Core Principles (recurrence order)
@@ -75,6 +76,7 @@ Diagnose first: what the service is, who buys it, whether any proof exists, what
 | [ch06](chapters/ch06-onboarding-and-client-communication.md) | Onboarding and Client Communication | access and ownership, baseline, cadence, written approvals, data separation, continuity |
 | [ch07](chapters/ch07-working-with-international-clients-in-english.md) | Working with International Clients in English | clarity over correctness, daily practice, reusable structures, calls, written follow-up |
 | [ch08](chapters/ch08-mistakes-and-improper-practices.md) | Mistakes and Improper Practices | proof and reputation, visibility shortcuts, outreach, promises, delivery, scams |
+| [ch09](chapters/ch09-prospecting-levers-and-first-clients.md) | Prospecting Levers and First Clients | one-sentence offer test, three levers, first clients from nothing, first message to a brand, give before ask, marketplace questions, sending work, case study as story |
 
 ## Topic Index
 
@@ -89,6 +91,13 @@ Diagnose first: what the service is, who buys it, whether any proof exists, what
 - **Outreach, referrals, events** -> ch03
 - **Proposal structure** -> ch04
 - **Saying no, client filters** -> ch05
+- **First clients from nothing, dry spell** -> ch09
+- **First message to a brand or partner** -> ch09
+- **One-sentence offer test, narrow offer** -> ch09, ch01
+- **Prospecting levers (segment, message, timing)** -> ch09
+- **Sending work to a prospect** -> ch09
+- **Marketplace choice questions** -> ch09, ch03
+- **Give before ask, networking** -> ch09
 - **Onboarding, access, data separation** -> ch06
 
 ## Related Skills

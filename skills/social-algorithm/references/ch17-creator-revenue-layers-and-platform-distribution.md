@@ -14,7 +14,7 @@ Platform ad revenue is the smallest and least controllable layer of a creator's 
 | Own products (course, consulting, service, workshop) | Highest per viewer; needs a funnel (Ch 13) | The creator |
 | Self-published goods (print-on-demand books) | Platform keeps a large share of the cover price (often close to half, rules change) | The platform |
 
-- **Arithmetic check**: RPM times views divided by 1,000. At 0.6 euro per 1,000 views, 100,000 views earn about 60 euros. A small channel can therefore earn tens or hundreds of euros a month from ads alone; this is why Ch 11 treats ad revenue as a floor and the channel as a showcase.
+- **Arithmetic check**: RPM times views divided by 1,000. At 0.6 euro per 1,000 views, 100,000 views earn about 60 euros. A small channel can therefore earn tens or hundreds of euros a month from ads alone; this is why Ch 11 treats ad revenue as a floor and the channel as a showcase. This is arithmetic, not a plan: Ch 30 section 3 says published per-view rates differ by a large factor and not every view qualifies, so plan with a range and real payouts.
 - **Interpretation (position)**: advertiser budgets are said to be moving toward personal channels and away from traditional media because audiences trust individuals. The evidence is anecdotal; use it as a reason to build sponsor-readiness (Ch 11), not as a forecast.
 - **Warning**: income claims in creator-education content are self-reported and usually promote a course; ask for the niche, audience size, time, whether the figure is gross or net and how many comparable attempts failed.
 

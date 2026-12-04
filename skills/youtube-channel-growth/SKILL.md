@@ -1,6 +1,6 @@
 ---
 name: youtube-channel-growth
-description: "Practical theory for starting and growing a video or podcast channel, for a creator or a client: niche, audience and promise, idea and keyword research (search vs browse), titles, thumbnails, hooks, structure and retention, production routine, metadata, chapters, playlists, short-form openings and repeatable formats, reuse, podcast practice (format, trailer, recording, loudness, feed), live sessions, members, owned email list, monetisation layers and whole-channel platform rules, plus risky practices and dated facts to re-check. Use when the user plans, launches, audits or coaches a video or audio channel, picks a niche or format, writes titles and thumbnails, diagnoses low clicks or retention, sets a routine, or asks how a channel earns. Labels consensus, position, contested and unverified claims. No growth or income promises, no legal, tax or financial advice. Feed and short-video ranking in depth: social-algorithm; editing craft: video-editor."
+description: "Practical theory for starting and growing a video or podcast channel, for a creator or a client: niche, audience and promise, idea and keyword research (search vs browse), titles, thumbnails, hooks, structure and retention, production routine, metadata, chapters, playlists, short-form openings and repeatable formats, reuse, podcast practice (format, trailer, recording, loudness, feed), live sessions, members, owned email list, monetisation layers and whole-channel platform rules, decline reading, income mix, plus risky practices and dated facts to re-check. Use when the user plans, launches, audits or coaches a video or audio channel, picks a niche or format, writes titles and thumbnails, diagnoses low clicks or retention, sets a routine, or asks how a channel earns. Labels consensus, position, contested and unverified claims. No growth or income promises, no legal, tax or financial advice. Feed and short-video ranking in depth: social-algorithm; editing craft: video-editor."
 allowed-tools:
   - Read
   - Grep
@@ -8,7 +8,7 @@ argument-hint: [situation, topic, or chapter number]
 ---
 
 # YouTube Channel Growth
-**Chapters**: 11 | **Corpus**: practitioner notes and platform statements on choosing a niche, researching ideas, packaging, retention, short-form formats, podcasts, production routines, metadata, reuse, live sessions, owned audience, monetisation and platform rules | **Generated**: 2026-11-30 | **Extended**: 2026-12-04
+**Chapters**: 12 | **Corpus**: practitioner notes and platform statements on choosing a niche, researching ideas, packaging, retention, short-form formats, podcasts, production routines, metadata, reuse, live sessions, owned audience, monetisation and platform rules | **Generated**: 2026-11-30 | **Extended**: 2026-12-04
 
 ## Role and Boundaries
 
@@ -54,6 +54,7 @@ Diagnose first: new or established channel, creator or client work, how much tim
 | Short vertical pieces, hooks, formats, series, story shape | ch09 | ch04, ch06 |
 | Start or run a podcast or audio show | ch10 | ch05, ch06 |
 | Live sessions, members, demonetisation, claims, re-used material | ch11 | ch07, ch08 |
+| Views are falling, which income source next, merchandise, affiliate, member split | ch12 | ch07, ch08 |
 | Audit a channel or a vendor's promise, check what is dated | ch08 | ch03, ch04 |
 | Quick lookup | [cheatsheet.md](cheatsheet.md), [glossary.md](glossary.md) | |
 
@@ -85,6 +86,7 @@ Diagnose first: new or established channel, creator or client work, how much tim
 | [ch09](chapters/ch09-short-form-openings-formats-and-story-shape.md) | Short-Form Openings, Repeatable Formats and Story Shape | first seconds, hook patterns, one idea one action, peak-end, format test, one job per format, per-destination design |
 | [ch10](chapters/ch10-podcast-and-audio-show-practice.md) | Podcast and Audio-Show Practice | promise, format and calendar, trailer, room and tracks, loudness, feed portability |
 | [ch11](chapters/ch11-live-sessions-members-and-platform-rules.md) | Live Sessions, Members and Platform Rules for Income | live preparation, member rhythm, whole-channel rules, re-published material, copyright claims |
+| [ch12](chapters/ch12-reading-decline-income-mix-and-commerce.md) | Reading Decline, Income Mix and Commerce | trend over many pieces, entry requirements per source, mix by size (opinion), cross-promotion roles, merchandise, spoken affiliate disclosure, public/member split |
 
 ## Topic Index
 
@@ -104,6 +106,13 @@ Diagnose first: new or established channel, creator or client work, how much tim
 - **Short vertical hooks, subtitles, safe zone, formats, series** -> ch09
 - **Podcast: trailer, feed, loudness, remote guests** -> ch10
 - **Live sessions, members, copyright claims, re-used material, myths** -> ch11, ch08
+- **Views falling, one weak piece, returning audience** -> ch12.1, ch08.1
+- **Income sources by entry requirement, mix by size, eligibility changes** -> ch12.2, ch12.3, ch08.4
+- **Merchandise, evergreen affiliate content, spoken disclosure, public/member split** -> ch12.5 to ch12.7
+- **Topic size, viewer's situation, similar-show study** -> ch01.6, ch10.11
+- **Query-first metadata, title length disagreement** -> ch06.7
+- **Thumbnail faithfulness and one idea** -> ch03.7
+- **Written strategy and brief per piece** -> ch05.8
 
 ## Related Skills
 

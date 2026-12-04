@@ -7,7 +7,7 @@ Chapters 6 to 8 cover the mechanics of voice, structure and nerves. This chapter
 - **Principle**: Short, frequent, recorded practice builds delivery faster than one long session just before the event. Spread the work over weeks.
 - **How it works**: Early reps are cheap drafts; a recording shows pace, pauses and filler words that the speaker cannot hear while speaking. Distance from the talk (a short break about two weeks out, in one organiser's plan) lets the speaker come back to it fresh.
 - **Moves**:
-  - Start early. Speak aloud for a few minutes a day for about ten days, recorded on a phone, and listen back for three things only: pace, pauses, filler words. This is the same logic as the 3-Minute Daily Practice in ch06.
+  - Start early: the daily recorded routine is the 3-Minute Daily Practice of ch06. What is new here: listen back for three things only (pace, pauses, filler words), and start well before the event.
   - Record once standing and in a setting close to the event, not always seated at a desk.
   - Do a full run-through one or two days before, not on the day.
   - Look for frequent low-stakes speaking chances (a short update, a small meeting) and work on one fundamental at a time.

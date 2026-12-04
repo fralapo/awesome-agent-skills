@@ -193,6 +193,25 @@ How event-based web and app analytics counts things, where its numbers come from
 
 **Does not hold when.** The destination is not a page you measure (a profile, a store listing); then use the platform's own outbound metrics.
 
+## 2.12 Isolating ad traffic with conditions on click parameters
+
+**Principle.** Traffic from ads can be isolated in the tag manager with trigger conditions on the click identifier or the medium parameter, and the match type decides what is caught: "contains" and exact-match conditions behave differently.
+
+**How it works.** A trigger or variable condition reads the parameter in the landing URL. A loose "contains" match also catches values that merely include the text, an exact match catches only the full value, and an unanchored pattern can match more than intended. When automatic click tagging and manual campaign parameters are used together, the analytics tool keeps one of the two values, and practitioners report that the automatic one can overwrite the manual one unless the manual overwrite option is enabled.
+
+**Moves.**
+- Write the condition on the click identifier or the medium parameter and anchor the pattern.
+- Open a test URL carrying those parameters in preview and confirm which tags fire and which values the report shows.
+- Check in the account which value is kept when both tagging methods are on, before reading channel reports.
+
+**Evidence.** practitioner (the overwrite behaviour: not checked against a primary source); general (match types).
+
+**Trade-off.** A strict match misses variants of the parameter; a loose one over-counts. Test both with real URLs.
+
+**Does not hold when.** Only one tagging method is in use and parameters are never altered by redirects (2.4, 6.7).
+
+Platform behaviour changes: verify it in the account (snapshot 2026-12-04).
+
 ## Handoffs
 - Foundations: chapter 1. Tags and QA: chapter 3. Purchase integrity: chapter 4. Consent and retention: chapter 5.
 - Search-specific data: chapter 10.

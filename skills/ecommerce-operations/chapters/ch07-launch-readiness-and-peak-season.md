@@ -66,6 +66,21 @@ Launch and peak failures are operational more often than marketing. This chapter
 - **Trade-off**: Promotion freedom against the need to document prices.
 - **Does not hold when**: The offer is outside the scope of the rule (see exclusions above).
 
+## 7.11 Timing a promotion away from the crowded peak
+- **Principle**: Moving a strong promotion away from the most crowded season can lower acquisition costs and reduce competing noise, because a single peak day is increasingly spread over weeks. A timing change needs a credible reason and must not devalue the regular price during the rest of the year.
+- **Moves**: Define the goal (new customers or revenue), the maximum cost per acquired customer, and a comparison with the same period of the previous year. A waitlist or pre-sale can measure interest before the event.
+- **Evidence**: general. Any uplift from a single case is not transferable and is not a promise of results.
+- **Trade-off**: Less competing noise against a smaller built-in audience in the weeks when shoppers expect deals.
+- **Does not hold when**: Demand is tied to the peak itself (gifts, seasonal products).
+- If the discount is announced as a reduction, the reference-price rule in 7.10 applies: verify the current text.
+
+## 7.12 Owned channels carry more of the peak
+- **Principle**: When paid acquisition gets more expensive, owned channels (email list, early access, community) can carry a larger share of peak-season revenue.
+- **Moves**: Build an opt-in list before the event, offer early access and gifts with purchase instead of deep discounts, and segment subscribers by buying intent (undecided buyers, gift seekers) so each message matches its group. Messages need consent (chapter 8).
+- **Evidence**: vendor-benchmark (case studies published by companies that sell the tools; reported results are not independently checked, and the source does not say whether its target was reached).
+- **Trade-off**: Slower to build than buying traffic, and only as large as the list you grew beforehand.
+- **Does not hold when**: There is no list yet and the peak is days away.
+
 ## Common mistakes
 - Announcing before the path is tested.
 - Announcing a reduction against a price never charged.

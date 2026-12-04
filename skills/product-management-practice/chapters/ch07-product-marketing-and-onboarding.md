@@ -59,3 +59,11 @@ This chapter covers where product marketing sits, how to guide new users to valu
 - **Evidence**: general; practitioner (vendor guide and blog, no measured result).
 - **Trade-off**: Cutting steps speeds value but may drop data that later decisions need.
 - **Does not hold when**: Activation is defined differently per company: compare your own trend, not external averages. Published thresholds are illustrative and do not transfer. Use progress cues (7.2) without pressure.
+
+## 7.8 The promise must match what the product delivers
+- **Principle**: An offer that promises an outcome (for example entertainment that teaches) should be made only if the product actually sustains it. Measure the outcome, not the time spent.
+- **How it works**: For a product whose promise is learning, measure progress (steps completed, skills applied) rather than time watching or using. Check that the marketing message matches the path the product really delivers.
+- **Moves**: Before a campaign, compare each claim with an observable behaviour in the product; rewrite the claim or the path where they differ.
+- **Evidence**: general.
+- **Trade-off**: A modest promise attracts fewer people but keeps those who stay.
+- **Does not hold when**: The debate on educational entertainment is not settled; this is a practical reading, not a rule.

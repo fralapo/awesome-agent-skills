@@ -163,6 +163,38 @@ Consent and tags: verify the current text (chapter 5).
 
 Regulated topic (personal data in offline events, Italy/EU, snapshot 2026-12-04): sending personal data from offline events needs consent or another valid basis; verify the current text (chapter 5).
 
+## 4.10 Fix the checkout step numbering once
+
+**Principle.** Decide the checkout step numbers before tracking starts and never change them, because historical data is not recalculated when the numbering changes.
+
+**How it works.** A funnel report compares steps by their number, so a renumbered step mixes old and new meanings in one series. The decision includes optional steps and guest access: say in advance where each sits, and give each its fixed number. In the older ecommerce model the meaning of each step is set in the analytics settings; in the newer event model the step travels in the event name, so the same rule applies to names (4.8).
+
+**Moves.**
+- Write the numbered list, including optional steps and guest checkout, before the first tag is built.
+- Change the list only by adding a new step at the end or a new event, and log the date (2.7).
+- After any checkout redesign, compare the old and the new funnel as two series, not as one.
+
+**Evidence.** general; platform-statement for where the step meaning lives (re-check, models differ).
+
+**Trade-off.** A frozen numbering can describe a redesigned checkout awkwardly; keep a mapping note instead of renumbering.
+
+**Does not hold when.** The property is new and holds no history to protect.
+
+## 4.11 Where the conversion happens: platform form or own page
+
+**Principle.** Landing-page measurement depends on where the conversion occurs: a platform's instant form keeps the conversion inside the platform, while a landing page needs conversion events sent to the platform by other means.
+
+**How it works.** With an instant form the platform sees the submission itself and can optimise on it; the site's analytics sees nothing. With a landing page the platform learns of the conversion only through a tag or a server event (chapter 6), so the optimisation method follows the place where the conversion is recorded.
+
+**Moves.**
+- Measure landing-page conversion rate, qualified leads and appointments, not only form submissions (4.9).
+- Choose the optimisation setting that matches where the conversion is recorded, then test one real conversion end to end.
+- Compare qualified-lead rates between the two routes before preferring either.
+
+**Evidence.** platform-statement (integration details change; check the current documentation before setup).
+
+**Does not hold when.** The path has no form (a call or a booking widget): see 6.9.
+
 ## Handoffs
 - Tags and data layer: chapter 3. Platform event model: chapter 2. Ad-platform signals: chapter 6.
 - Conversion-rate improvement and store UX: `conversion-and-paid-growth`.

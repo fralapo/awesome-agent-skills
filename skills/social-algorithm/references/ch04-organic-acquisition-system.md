@@ -128,7 +128,7 @@ For abstract niches (psychology, mental coach): **relevant** content based on re
 
 ### Tools to Increase Movement
 1. **Fix the content** — 75-80% of cases are solved here
-2. **Try-and-Real / Trial Reels** — IG feature to test on new audiences. Tactic: publish past BEST PERFORMERS as Trials. Variations (title / font / cut) bypass deduplication (a later report in Ch 7 found no visible limit on re-running identical best performers; platform behaviour is changeable). Volume = 1-3 per day. It is a long shot, normal that 1 in N works on high volume.
+2. **Try-and-Real / Trial Reels** — IG feature to test on new audiences. Tactic: publish past BEST PERFORMERS as Trials. Variations (title / font / cut) bypass deduplication (a later report in Ch 7 found no visible limit on re-running identical best performers; platform behaviour is changeable; Ch 20 section 4 and Ch 29 section 4 say duplicates can be ineligible, so keep the variations). Volume = 1-3 per day. It is a long shot, normal that 1 in N works on high volume.
 3. **Boosted posts** (paid) — only on content that ALREADY works. They don't save broken content.
 
 ### AWARENESS Content — 4 Types
@@ -211,7 +211,7 @@ First point of contact. It must convey **who you are, what you do, and what you 
 1. **Extremely clear** for your target — uses *their* words, states exactly what you do in the simplest, most immediate way.
 2. **Specific** — drop vague/aleatory terms ("goals", "objectives", "potential"). Take the line down one level of specificity.
 
-**Kill the verb "help"** ("I help people reach their goals"). Unless you are literally the only one in your sector, "help" makes you identical to everyone. Alternatives:
+**Kill the verb "help"** ("I help people reach their goals"; Ch 32 section 1 still wants the headline to say whom you help, so name the audience without the generic verb). Unless you are literally the only one in your sector, "help" makes you identical to everyone. Alternatives:
 - **"They call me when…"** — start from the trigger situation
 - **Start from the verb / imperative** — instead of "I help people acquire clients organically" → "Acquire steady clients organically" (sounds directive)
 - **First-person verb** — "I build personal brands that sell organically" (concrete: *what* do you actually do?)
@@ -257,7 +257,7 @@ When a profile is set up properly it already drives calls and DM conversations; 
   2. **Indirect contact** — a free resource (in-depth video, masterclass, PDF) for everyone who clicks without being ready to buy. Rule: the bio link must **always lead somewhere**, whatever the purchase intent. Gate it: ask for a lead (preferably a phone number or an automated chat flow rather than the worn-out email-only capture); never offer an ungated download.
   3. **Optional assist** — an event, a hiring page, a portfolio or case-study page, a page of reviews: something that supports the other two.
   - Avoid linking the whole website; a single landing page focused on the one service you want to sell converts better.
-- **Pinned posts act as a landing page.** Cover three jobs: (a) **authority** — proof you are competent (a video on stage or at a live event; if authority drives the sale, two pinned posts are fine); (b) **who you are** — what you bring and what you should be remembered for (a video introduction or a hero's-journey carousel work well); (c) **a free resource**, pinned at the top whenever possible, that solves a main problem of the target and is **consistent with the service sold** — if it teaches a neighbouring skill, it attracts people who will never buy. A single long asset can serve (b) and (c) together.
+- **Pinned posts act as a landing page.** Cover three jobs: (a) **authority** — proof you are competent (a video on stage or at a live event; if authority drives the sale, two pinned posts are fine); (b) **who you are** — what you bring and what you should be remembered for (a video introduction or a hero's-journey carousel work well); (c) **a free resource**, pinned at the top whenever possible, that solves a main problem of the target and is **consistent with the service sold** — if it teaches a neighbouring skill, it attracts people who will never buy. A single long asset can serve (b) and (c) together. (Short-video variant of the pins: Ch 29 section 12; profile as search surface: Ch 32.)
 - **Visual perception**: a cluttered grid reads as less competent; covers with no title leave the visitor unable to tell what you do and cut follow probability.
 - **Stories are part of the profile funnel**: a visitor's tray shows your active Stories first, and people tap them. Fill them with social proof (client situations, feedback, transformations) and with detail on your work, ethics and method. A profile converts more with active Stories even when no chat opens from them; skipping Stories is "shooting yourself in the foot".
 - **Welcome DM to reactivate conversations** (works especially for accounts with a lot of activity): a short audio or a message welcoming people to the community ending with a question that fits the moment the target is living (e.g. a seasonal shopping peak); then handle the conversation (see DM skeleton). Wording is best tailored to tone of voice and audience.
@@ -298,6 +298,7 @@ Not a TV-salesman approach. Human approach, not standardized (or with the standa
 Indirect CTAs: polls, sticker taps → then you open the conversation from the tap
 
 ### Funnel 4 — Direct Stories (Sales Set)
+(More on sales sequences, link stickers and proof in Ch 22 section 10.)
 Structure:
 1. **Hook that creates a gap** (do you know what people in the position you want do?)
 2. **3-4 necessary elements** (little text, easy to read)

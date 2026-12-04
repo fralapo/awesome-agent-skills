@@ -95,3 +95,11 @@ Late-2026 snapshot figures (Italy; verify): deposit guarantee 100,000 per deposi
 2. Check effective date and transitional rules.
 3. Verify in primary law or official guidance for that year.
 4. Record source and date read.
+
+## Added checks (ch18; dated theory, snapshot 2026-12-04, verify the current text)
+| Question | First move |
+|---|---|
+| Comparing intermediaries? | Supervision, tax regime, trading and custody costs, exchange access, savings-plan options, service quality; read the current fee sheet [ch18] |
+| Suitability or best execution? | Two different duties; best execution is all steps for the best outcome, not only price; answer the questionnaire truthfully [ch18, ch11] |
+| Estate planning first step? | Inventory of assets and liabilities, will if wanted, document locations, beneficiary designations, notary for reserved-share choices [ch18, ch09] |
+| Price effect of a rate move? | About minus duration times yield change, small moves only; compare maturity and issuer reliability with yield [ch18, ch02] |

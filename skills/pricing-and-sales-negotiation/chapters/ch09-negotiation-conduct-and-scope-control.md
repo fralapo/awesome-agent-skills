@@ -57,6 +57,18 @@ Mechanism, not a verdict on anyone: the same behaviour is judged and rewarded di
 - **Information moves through networks.** People inside a group get the inside story (how someone got a raise or an opportunity) by chance conversation; those outside it do not. Build contacts who can give information, advice, advocacy and a place to rehearse your arguments aloud before the real conversation.
 - People who feel powerful are more likely to act and negotiate, so do not wait until you feel overlooked.
 
+## 8. Emotions as a Variable in the Room
+- **Principle**: Emotion is part of the negotiation, not noise around it. Anger tends to lower trust and the gains both sides can reach together, while positive emotion tends to favour cooperation and agreement. (General; a summary of general reference material on negotiation, not a measured effect for freelance sales.)
+- **How it works**: A buyer is often protecting something that is not in the brief, for example the fear of choosing the wrong supplier in front of their own boss. Reading that fear tells you what proof, structure or reversibility the offer needs (ch06 "Reducing Risk at the Close"). Section 2 covers managing your own feeling; this section covers the other person's.
+- **Moves**:
+  - Name the emotion openly and neutrally ("it sounds like the timing worries you"), let the other person finish speaking, then show that you understood before you answer.
+  - Ask what the buyer fears and what they want to be able to say afterwards, then answer that risk with something checkable.
+  - Keep your own tone steady when theirs rises; do not answer anger with justification (ch08).
+- **Risk**: using emotional pressure (fear, guilt, scarcity of attention) to push a buyer into a decision they do not need. Safe alternative: address the risk the buyer has stated and let them decide.
+- **Evidence**: general.
+- **Trade-off**: Naming an emotion costs a minute and can feel awkward; skipping it leaves the real objection unspoken.
+- **Does not hold when**: the exchange is purely transactional and the buyer wants speed and facts; give them directly.
+
 ## Example Phrasings
 - "That number does not work for this scope. What would you come back with, and what does it need to include?"
 - "I can do it for X on these terms, this time only. Future work is at my normal rate."
@@ -77,6 +89,7 @@ Mechanism, not a verdict on anyone: the same behaviour is judged and rewarded di
 - [ ] Scope, rounds, assumptions and change-order rule in writing?
 - [ ] Approvals documented?
 - [ ] Early warnings raised as choices, not complaints?
+- [ ] The buyer's stated fear named and answered with something checkable?
 
 ## Connects To
 - ch04, ch08, ch12; `public-speaking-persuasion` ch09 (audience analysis) and ch10; `marketing-mba` ch07.

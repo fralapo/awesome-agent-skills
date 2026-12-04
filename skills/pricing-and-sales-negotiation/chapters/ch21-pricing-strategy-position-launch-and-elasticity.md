@@ -80,6 +80,17 @@ Before the number there is a choice of **objective**: margin per sale, volume, o
 - **Trade-off**: Simplicity at entry delays capture of higher willingness to pay.
 - **Does not hold when**: the offer is custom and sold by conversation.
 
+## 21.9 Price and Positioning Are One Decision
+- **Principle**: Brand and price cannot be decided separately: the price tells the client what kind of professional you are, and the positioning decides which price you can defend. (Practitioner; the cases in the source are self-reported and were not verified independently.)
+- **How it works**: A price that does not fit the position the client sees creates doubt in either direction: too low reads as weak, too high without visible proof reads as arrogant. How a price **changes** can damage the position more than the size of the change does; cuts made in a downturn weaken the brand and the buyer's sense of what the work is worth. (Platform-statement for the dilution and cannibalisation risks; that a cut also lowers the client's reference point is an inference, not a sourced finding.)
+- **Moves**:
+  - Decide "for whom" and the pricing model together, then check that the number fits the position a prospect would see on your site and in your proposals (ch10, ch14.4).
+  - In a slow period do not cut the main price; put the effort into visible communication of value and proof instead (ch12).
+  - For clients with less budget, build a **separate offer with its own name and its own smaller scope** instead of lowering the main one (ch11, 21.2). The smaller offer is a different product at its own price, not the main work at a discount.
+- **Evidence**: practitioner; platform-statement as marked.
+- **Trade-off**: Holding the price in a quiet period can mean fewer sales for a while; a named lighter offer adds something to explain and maintain.
+- **Does not hold when**: the market itself reprices (a sector-wide shift); then re-test the position (ch14.3) rather than defend an old number.
+
 ## Checklist
 - [ ] Objective stated in one sentence (margin, volume, comparability)?
 - [ ] Floor from cost, ceiling from perceived value, price between?
@@ -87,6 +98,7 @@ Before the number there is a choice of **objective**: margin per sale, volume, o
 - [ ] A visible reason if I align with a competitor band?
 - [ ] Penetration only with a list price and an end date?
 - [ ] Versions genuinely different in content?
+- [ ] Does the price fit the position the client sees; is a lower budget served by a named separate offer, not a cut?
 
 ## Connects To
 - ch01 (value), ch03 (floor), ch10 (commodity), ch12 (price as a filter), ch13 (margin), ch14 (testing), ch15 (tiers).

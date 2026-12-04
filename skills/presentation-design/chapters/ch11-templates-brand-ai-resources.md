@@ -137,3 +137,10 @@ Resources
 - Tech/AI cover: Pinterest reference → mesh gradient image → huge title in a tech font (Epilogue).
 - Product-launch concept: custom 3D camera model rotated across slides with Morph in PowerPoint.
 - AI test: an old talk script fed to a deck generator returned 10 repetitive bullet slides; only per-slide refinement approached the intended design.
+
+## Dated Notes on Tool Features (addition)
+Evidence: general.
+- **Principle**: AI features inside design and slide tools change often and depend on the plan; check what the plan actually includes before promising a deliverable.
+- **Moves**: keep a short dated note of the features you rely on (what, which tool, date checked) and re-check it after each tool update; do not name a feature to a client until it is verified in the app.
+- **Trade-off**: a little maintenance for fewer broken promises.
+- **Does not hold when**: you only use features that are stable and in the base product.

@@ -247,5 +247,15 @@ Every concrete technique, method, and checklist pulled from the five role files,
 
 **Perception-Gap Test** — *When:* before presenting a concept. *How:* show it for a few seconds; ask what they remember, in order; a wrong first item or a missed call to action means the message failed.
 
+**Concept Sentence** — *When:* before opening any template or tool. *How:* complete "For [person] who [problem], we show [idea] in [format] with [voice]"; test by covering the logo and asking what someone remembers after three seconds.
+
+**Separate Making from Choosing** — *When:* a session stalls or ideas die early. *How:* hold one session to produce many options and a second to choose, with the selection criteria written before the options are seen.
+
+**Problem Exaggeration** — *When:* the audience's discomfort is real and shared. *How:* state the problem in one sentence, imagine it a thousand times worse, pick the most recognisable version, then show the brand as the solution without long explanation.
+
+**Pertinent Surprise** — *When:* the work needs a wow moment. *How:* break an expectation or add a useful extra that reinforces the promise; check that people who remember the gesture also remember the brand.
+
+**One Idea, One Version per Medium** — *When:* an idea runs in video, audio, static and search. *How:* redesign the opening, length and sound or visuals for each medium instead of resizing one file.
+
 **Three-Phase Visual Story** — *When:* a narrative helps the brief. *How:* setup, confrontation (the problem), resolution (the product or mark as the answer).
 

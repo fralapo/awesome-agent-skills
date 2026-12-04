@@ -39,3 +39,6 @@
 **Value per hour** — an estimate of what an hour of a person's time produces, used to decide what to hand over first (ch02)
 **Values as filters** — a few behavioural values that make you decline something and are used in hiring, review and exits (ch03)
 **Work sample** — a paid, bounded task on the real problem used to evaluate a candidate (ch01)
+**Billable utilisation** — billable hours divided by available hours, tracked per role as a signal to hire (ch12)
+**Six team functions** — offer and product, performance, content, email and CRM, platform, operations and support; each needs a named owner (ch12)
+**Sales scorecard** — written, same-for-all evaluation of sales candidates, compared with results after six months (ch12)

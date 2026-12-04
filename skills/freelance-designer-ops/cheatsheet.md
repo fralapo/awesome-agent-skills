@@ -232,3 +232,19 @@ Cold water on the face → glass of water → 5 min breathing → stretching + 1
 | Late payer | Hardship vs habit; instalments (e.g. 40/40/20); match supplier terms; escalate in steps (ch06) |
 | Job loss | Steady yourself → runway check → action burst (hiring firms, B2B, case study) |
 | Leaving a job | Cushion 3 months minimum, 6-12 safer; find the real cause; small experiments |
+
+## Starting Out, Routine and Client Care (Ch11)
+
+| Topic | Rule |
+|---|---|
+| Why freelance | One written sentence; test against the worst month (no new client, one late payment) |
+| Employer-covered items | List leave, sick pay, retirement, insurance, job-search time; decide who covers each (verify the current text) |
+| Buffer | Several months of expenses in a separate account; keep prospecting when busy |
+| Tax regime | Compare flat-rate vs real costs with a professional; snapshot 2026-12-04, verify the current text |
+| Boundaries | Fixed hours, separate space, stated availability windows, sales time booked as a client |
+| Focus blocks | About 25 min + short break, longer break after about four; lengths vary across ch03/ch10/ch11 |
+| Sales goal | Annual to monthly; weekly: proposals sent, close rate, billed vs available hours |
+| Standardise | Fixed time, little client input, measurable result, low variability |
+| After handover | One contact, short regular report, analytics access set at delivery |
+| Angry client | Listen, acknowledge, restate, reconstruct facts, one action with a date, call back |
+| Subscription | List weekly features, compare on purchase day, note renewal date |

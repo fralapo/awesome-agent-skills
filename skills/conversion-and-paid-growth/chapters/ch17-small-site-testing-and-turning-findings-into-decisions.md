@@ -26,13 +26,13 @@ Conversion optimisation is a **series of small decisions, not a taste contest**:
   - Compute the sample before starting and compare it with the traffic you have. One practitioner estimated six to eight weeks to detect an improvement below 20% on a small page; calculate yours.
   - If the test would take many weeks, fix the obvious problems and measure before and after, with caution about seasonality.
   - Test strong changes rather than micro-variants; test further upstream, on ad text or email subject lines where volumes are higher; use qualitative research, showing the page to a few target users.
-  - For small-budget tests of offers or hooks, declare thresholds first and expect too few purchases to name a winner when the price is high or the budget small. Compare the purchase count reported by the ad platform with the analytics tool (they will not match) and check the checkout with consent refused and on mobile browsers.
+  - For small-budget tests of offers or hooks, declare thresholds first and expect too few purchases to name a winner when the price is high or the budget small. Compare the purchase count reported by the ad platform with the analytics tool (they will not match); the checkout check with consent refused and on mobile is in [ch13](ch13-budget-break-even-and-scaling-paid-spend.md) 13.8.
 - **Evidence**: primary-source for the sample-size rule; practitioner for the duration estimate (traffic-dependent).
 - **Regulated topic** (consent and tracking, Italy/EU, snapshot 2026-12-04): verify the current text.
 
 ## 17.5 Running and reading, additions to ch10
 - **Moves**:
-  - Decide the end point in advance and analyse once at the end. In one published worked example, stopping at the first 5% significance made the chance of declaring a winner for a variant that changes nothing about 26% instead of 5%. *Safe alternative*: pre-set the sample.
+  - Decide the end point in advance and analyse once at the end. Stopping at the first significant look inflates false wins (about 26% instead of 5% in the worked example in [ch10](ch10-experiment-design-and-statistics.md) 10.5). *Safe alternative*: pre-set the sample.
   - Run in full cycles of at least one to two weeks so every weekday is included; document each test (hypothesis, dates, result, decision).
   - At the end check that the planned sample was reached, then read the size of the effect, not only who won. A variant can be significant and worth a few tenths of a point; an interval that includes zero means no clear difference. Interpreting intervals needs basic statistics: ask someone who knows them when the decision matters.
   - Plan segments (device, source, new versus returning) before the test; segments checked after the fact are a source of false findings. A variant can win on desktop and lose on mobile. Judge quality too: more leads that close less often are not a win. Allow time for conversions to be reported before deciding.

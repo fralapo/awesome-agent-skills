@@ -1,6 +1,6 @@
 ---
 name: ai-assisted-content-and-automation
-description: "Practical theory for producing and distributing content with AI assistants safely: prompts and context for writing, brand voice and reusable instructions per client, research before drafting and source verification, content pipelines with human approval gates and quality checks, no-code automations (triggers, webhooks, messaging windows), queues, scheduled reports and agents for publishing, avatars, synthetic voice, images and video with consent and rights, security of keys, data and access, and the main errors and risks (platform rules, over-automation, regulated topics, self-reported success claims). Use when the user writes with an AI assistant, builds a content workflow or publishing automation, sets up client instructions or voice, generates media, or asks whether an automation or a claim is safe. Labels practitioner consensus versus positions and flags unverified figures. Gives no legal, tax, medical or financial advice."
+description: "Practical theory for producing and distributing content with AI assistants safely: prompts and context for writing, brand voice and reusable instructions per client, research before drafting and source verification, content pipelines with human approval gates and quality checks, no-code automations (triggers, webhooks, messaging windows), queues, scheduled reports and agents for publishing, avatars, synthetic voice, images and video with consent and rights, security of keys, data and access, and the main errors and risks (platform rules, over-automation, regulated topics, self-reported success claims), claim checks, monitoring and clip review. Use when the user writes with an AI assistant, builds a content workflow or publishing automation, sets up client instructions or voice, generates media, or asks whether an automation or a claim is safe. Labels practitioner consensus versus positions and flags unverified figures. Gives no legal, tax, medical or financial advice."
 allowed-tools:
   - Read
   - Grep
@@ -8,7 +8,7 @@ argument-hint: [situation, topic, or chapter number]
 ---
 
 # AI-Assisted Content and Automation
-**Chapters**: 13 | **Corpus**: practitioner notes and platform statements on writing with AI assistants, client voice and instructions, content pipelines, no-code publishing automations, generated media and consent, reports and unattended runs, platform policy, and security and risk | **Generated**: 2026-11-30 | **Extended**: 2026-12-04
+**Chapters**: 14 | **Corpus**: practitioner notes and platform statements on writing with AI assistants, client voice and instructions, content pipelines, no-code publishing automations, generated media and consent, reports and unattended runs, platform policy, and security and risk | **Generated**: 2026-11-30 | **Extended**: 2026-12-04
 
 ## Role and Boundaries
 
@@ -56,6 +56,8 @@ Diagnose first: what is being produced (text, images, audio, video), for whom (s
 | Wire triggers, webhooks, filters, email parsing or a message bot; choose what to automate | ch11 | ch05, ch10 |
 | Generate ideas, plan a calendar, publish under platform policy, disclose synthetic media | ch12 | ch04, ch06, ch08 |
 | Decide whether AI fits a decision; predictive models, CRM messages, recommendations | ch13 | ch05, ch11 |
+| Check profile or sales copy for invented claims, price monitors, text read from images, auto-cut clips | ch14 | ch07, ch08, ch10 |
+| Write an image prompt, set style strength | ch09 section 9.11 | `image-gen-prompts` |
 | Quick lookup | [cheatsheet.md](cheatsheet.md), [glossary.md](glossary.md) | |
 
 ## The Core Principles
@@ -89,6 +91,7 @@ Diagnose first: what is being produced (text, images, audio, video), for whom (s
 | [ch11](chapters/ch11-no-code-automation-mechanics-and-messaging-flows.md) | No-Code Mechanics and Messaging Flows | trigger and action, operation counting, signed webhooks, filters, backfill, branches, run history, what to automate first, email parsing, message windows |
 | [ch12](chapters/ch12-ideas-plans-and-platform-policy-for-ai-content.md) | Ideas, Plans and Platform Policy | post archive, mother note, plan sequence, idea grid, variety loss, simulated respondents, scaled-content policy, disclosure, public replies |
 | [ch13](chapters/ch13-where-ai-belongs-predictive-models-and-customer-messages.md) | Where AI Belongs | screening questions, predictive vs generative, model lifecycle, offers from rules, limits in code, recommendations and cold start |
+| [ch14](chapters/ch14-client-drafts-claims-monitoring-and-clip-review.md) | Client Drafts, Claim Checks, Monitoring and Clip Review | claim list, product-sheet check, objection handover, price-monitor freshness, proofreading extracted text, clip review |
 
 ## Topic Index
 
@@ -116,6 +119,9 @@ Diagnose first: what is being produced (text, images, audio, video), for whom (s
 - **Idea selection, editorial plan, post archive** -> ch12
 - **Scaled-content policy, disclosure of synthetic media, review replies** -> ch12
 - **Predictive model, offers from rules, recommendations, when not to use AI** -> ch13
+- **Invented claims in profile or sales copy, objection handover** -> ch14
+- **Price monitoring, cached pages, extracted text from images, auto-cut clips** -> ch14
+- **Image prompt anatomy, negation, style strength** -> ch09
 
 ## Related Skills
 

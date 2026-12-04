@@ -1,6 +1,6 @@
 ---
 name: economics-finance
-description: "Macro, micro and finance reasoning for analysts, students and decision makers: how banks create money; money forms, payment networks and central bank digital currency; central banks, rates, QE and monetary finance; inflation measurement and schools; public debt; exchange rates, pegs and dollarization; banking, sovereign, property and currency crises; housing and rent control; market basics (supply and demand, externalities, commons, monopoly, information gaps, tax incidence); growth and development (institutions, resource curse, aid); inequality and wealth; pensions and demography; trade and sanctions; macro indicators and market transmission; dated country case sheets. Use when the user asks why prices, rents, rates, debt, a currency or a market move, or evaluates a policy or digital-money proposal, or wants the strongest case on each side. Separates mechanism from contested position. No investment advice or forecasts."
+description: "Macro, micro and finance reasoning for analysts, students and decision makers: how banks create money; money forms, payment networks and central bank digital currency; central banks, rates, QE and monetary finance; inflation measurement and schools; public debt; exchange rates, pegs and dollarization; banking, sovereign, property and currency crises; housing and rent control; market basics (supply and demand, externalities, commons, monopoly, information gaps, tax incidence); growth and development (institutions, resource curse, aid); inequality and wealth; pensions and demography; trade and sanctions; macro indicators, GDP, cycles and market transmission; dated country case sheets. Use when the user asks why prices, rents, rates, debt, a currency or a market move, or evaluates a policy or digital-money proposal, or wants the strongest case on each side. Separates mechanism from contested position. No investment advice or forecasts."
 allowed-tools:
   - Read
   - Grep
@@ -8,7 +8,7 @@ argument-hint: [question, policy, mechanism, or chapter number]
 ---
 
 # Economics and Finance
-**Chapters**: 17 | **Generated**: 2026-11-20
+**Chapters**: 18 | **Generated**: 2026-11-20
 
 ## Role and Boundaries
 
@@ -53,6 +53,7 @@ Diagnose before prescribing: which country and date, which variable (level or ch
 | Stablecoins, payment networks and fees, cash versus digital money, CBDC design, deposit flight from banks | [ch15](chapters/ch15-money-forms-payments-and-central-bank-digital-currency.md) | ch01, ch02, ch06 |
 | Inequality claims: mean versus median, wealth versus income, asset-owner effects of easy money, positional goods, taxing wealth | [ch16](chapters/ch16-inequality-wealth-and-the-positional-competition-trap.md) | ch04, ch07, ch10 |
 | Pay-as-you-go versus funded pensions, dependency ratio, notional accounts, replacement rate, early retirement, the Ponzi analogy | [ch17](chapters/ch17-pensions-pay-as-you-go-and-demographic-funding.md) | ch04, ch11 |
+| What GDP counts, reading official statistics and the inflation target, debt as a trend, economic cycles, why recessions are dated late | [ch18](chapters/ch18-gdp-business-cycles-and-dating-recessions.md) | ch14, ch04, ch03 |
 | Who really pays a tax: statutory versus economic incidence | ch10 (section 10.13) | ch03 |
 | Quick lookup | [cheatsheet.md](cheatsheet.md), [patterns.md](patterns.md), [glossary.md](glossary.md) | |
 
@@ -97,6 +98,7 @@ Diagnose before prescribing: which country and date, which variable (level or ch
 15. [Money forms, payments and central bank digital currency](chapters/ch15-money-forms-payments-and-central-bank-digital-currency.md)
 16. [Inequality, wealth and the positional competition trap](chapters/ch16-inequality-wealth-and-the-positional-competition-trap.md)
 17. [Pensions, pay-as-you-go and demographic funding](chapters/ch17-pensions-pay-as-you-go-and-demographic-funding.md)
+18. [GDP, business cycles and the dating of recessions](chapters/ch18-gdp-business-cycles-and-dating-recessions.md)
 
 ## Topic Index
 
@@ -163,6 +165,11 @@ Diagnose before prescribing: which country and date, which variable (level or ch
 - **Contributory versus assistance balances, early retirement cohorts** → ch17
 - **Ponzi analogy for public pensions** → ch17
 - **Tax incidence, elasticity, statutory versus economic payer** → ch10
+- **GDP scope (unpaid work, distribution), real growth** → ch18, ch03
+- **Official statistics, release dates, revisions, inflation target near 2%** → ch18, ch14
+- **Debt as a multi-year trend, rate paid versus nominal growth** → ch18, ch04
+- **Business cycle, recession forecasting limits, rules instead of forecasts** → ch18
+- **Recession dating after the fact, dating committee, two-quarter rule** → ch18, ch14
 
 ## Related Skills
 

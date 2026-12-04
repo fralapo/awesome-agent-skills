@@ -325,3 +325,9 @@ Flow: steps. Wireframe: priority on screen. Mock-up: look. Prototype: behaviour.
 
 ## Shop and Homepage Details (ch56)
 Test themes on real products, product page, search and phone. No widget over add-to-cart. Service pages one click away. Homepage answers where, what, next. Variants as swatches, three or more thumbnails, unit price, multi-select filters with applied summary, bar only up to about ten filters. Guest checkout, autocomplete, validate while typing, disable submit after click.
+
+## Images, Media, Translucency (ch57)
+Images that answer a question; real people, product in use, real interface; enlargement clearly larger than thumbnail; no essential text in images; alt text. Cover (crop, centred) for atmosphere, contain (plus fallback colour) when the whole image must show. Translucent panel = alpha in the colour, not element opacity; measure contrast after. Video: description, preview frame and duration beside it.
+
+## Briefing Tools and Small Sites (ch58)
+Token folder: short brand description plus named tokens with one-line usage rules. First prompt: goal, audience, format, binding content, references, what to avoid, two variants; positive and negative rules (sources disagree, test both). Revisions: one comment per element, minimal fixes by hand, say what must not change. Personal site: reader, single action, feeling; one real page first. Builder: list pages, blog, search fields, commerce, forms, analytics, domain, export and test each in the current version. Eye-tracking maps show gaze only (ch34).

@@ -78,6 +78,15 @@ How leads bought through advertising are judged, answered and fed back so that t
 - **Trade-off**: Real-time sync needs maintenance.
 - **Does not hold when**: A handful of leads a month.
 
+## 3.11 Measuring what the CRM link adds
+- **Principle**: The profit gain from linking a CRM to ad platforms can only be measured with your own data, by comparing a period before and after the change against a control period.
+- **How it works**: Spend more where the cost per customer is low, less where it is high, and reduce the waste from leads nobody follows up. Keep a stage for each lead (new, contacted, appointment, customer) so the effect can be read stage by stage.
+- **Moves**: Fix the comparison periods and the stage definitions before the change, and read results over a window covering the sales cycle (see 3.1).
+- **Evidence**: General. Percentage gains quoted in case studies are unverified and not used; no published source quantifies the effect for a general business.
+- **Trade-off**: A control period delays the verdict and keeps the result honest.
+- **Does not hold when**: Volume is so small that any before-and-after difference is noise.
+- Personal-data handling for uploaded identifiers: verify the current text (see ch08, 8.6).
+
 ## Checklist
 1. "Qualified lead" defined with sales.
 2. First response time set and measured.

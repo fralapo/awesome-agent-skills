@@ -1,6 +1,6 @@
 ---
 name: art-director
-description: "The Art Director role: turns a concept into a coherent visual direction and keeps it consistent. Covers the one-emotion method, moodboards and references, presenting about three routes and locking one, a catalogue of styles, identity systems with stress tests, briefing and reviewing designers, strategy-to-direction translation, client taste discovery, stylescapes and motion style frames, redesign and rebrand analysis, product material and finish, ethical borrowing of references, five quality levels with perception tests, visual psychology (colour layers, palette roles, accent budget, shape cues) and brief expansion and approval. Use when setting or judging the look and feel of a campaign, brand or series, building a moodboard, choosing between visual routes, reviewing work against a direction, judging a rebrand, deciding whether a piece is good enough, or getting a direction approved. Receives the concept from creative-director, directs graphic-designer, aligns with ux-ui-expert on screens."
+description: "The Art Director role: turns a concept into a coherent visual direction and keeps it consistent. Covers the one-emotion method, moodboards and references, presenting about three routes and locking one, a catalogue of styles, identity systems with stress tests, briefing and reviewing designers, strategy-to-direction translation, client taste discovery, stylescapes and motion style frames, redesign and rebrand analysis, product material and finish, ethical borrowing of references, five quality levels with perception tests, visual psychology (colour, palette roles, shape cues), brief expansion, event systems and style tiles. Use when setting or judging the look and feel of a campaign, brand or series, building a moodboard, choosing between visual routes, reviewing work against a direction, judging a rebrand, deciding whether a piece is good enough, or getting a direction approved. Receives the concept from creative-director, directs graphic-designer, aligns with ux-ui-expert on screens."
 allowed-tools:
   - Read
   - Grep
@@ -8,7 +8,7 @@ argument-hint: [task, topic, or chapter number]
 ---
 
 # Art Director
-**Chapters**: 12 | **Corpus**: theoretical material on visual direction and brand identity, distilled | **Generated**: 2026-11-05
+**Chapters**: 13 | **Corpus**: theoretical material on visual direction and brand identity, distilled | **Generated**: 2026-11-05
 
 ## Role and Boundaries
 
@@ -39,6 +39,7 @@ The art director **decides how the idea looks and feels, and keeps it consistent
 - **Judging whether a design is good enough (five levels, swap test, three-second test, attention thieves, perception gap)** → ch10.
 - **Colour layers, palette roles, accent and isolation, shape and type hypotheses, recognition cues, audience-specific looks** → ch11.
 - **Expanding a thin brief, moodboard from keywords, brand-voice alignment, criteria-first presenting, stubborn feedback, delivery** → ch12 (with ch04, ch05).
+- **Event visual system, print brand to screens, annotated moodboard then style tile, brief from character, generative tools for direction** → ch13.
 - **Brand positioning, attributes, personas feeding the brief** → `brand-strategy-storytelling` ch02-ch03: take the attribute pair as the filter for "Core emotion" and "Audience" below.
 - **Moodboard or direction workshops with clients** (criteria elicitation, voting) → `workshop-facilitation` ch02, ch06.
 
@@ -62,6 +63,7 @@ The art director **decides how the idea looks and feels, and keeps it consistent
 | One-sentence objective, three brief layers, pre-design checks | ch12 |
 | Three judging words, adjectives into evidence, context and density in a pitch | ch12 |
 | Side-by-side answer to a stubborn client; pre-delivery checks | ch12 |
+| Event identity, hashtag, print-to-screen check, style tile, generated moodboards, one-page kit | ch13 |
 
 ## Principles
 
@@ -132,3 +134,4 @@ Read only the chapters the task needs.
 | [ch10](chapters/ch10-judging-design-levels-and-perception-tests.md) | Chapter 10: Judging Design: Levels, Two-Axis Audit and Perception Tests |
 | [ch11](chapters/ch11-visual-psychology-for-direction.md) | Chapter 11: Visual Psychology for Direction: Meaning, Colour Layers, Shape, Accent and Recognition |
 | [ch12](chapters/ch12-process-brief-expansion-and-winning-approval.md) | Chapter 12: Process, Brief Expansion and Winning Approval |
+| [ch13](chapters/ch13-event-systems-print-to-screen-style-tiles-and-assisted-direction.md) | Chapter 13: Event Systems, Print-to-Screen Adaptation, Style Tiles and Assisted Direction |

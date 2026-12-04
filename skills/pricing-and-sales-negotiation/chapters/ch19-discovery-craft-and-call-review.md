@@ -83,6 +83,17 @@ Ch05 and ch16 say what discovery must find out. This chapter is about how a disc
 - **Trade-off**: Buyers may not answer; ask once, briefly.
 - **Does not hold when**: the deal was lost to a fixed procurement rule that had nothing to do with you.
 
+## 19.9 Structure of a Remote Discovery Call
+- **Principle**: A remote discovery call works better with a fixed order and a short preparation, so the buyer feels guided and not interrogated. (Practitioner; a structure, not a measured result, so adapt it to the person in front of you.)
+- **How it works**: Four blocks: (1) rapport; (2) one question on why the prospect is considering you now; (3) three or four problems explored in depth (19.3); (4) logistics and next steps (16.6). Before the call, read your own notes and the prospect's public profile, and identify the people in the buying group and what each wants (16.4).
+- **Moves**:
+  - Say at the start **how many questions you will ask and why**, so the pace is clear and the buyer knows the purpose.
+  - Use the "why are you considering us" answer as the thread for the depth block, in the buyer's words.
+  - Close the call with the dated next step and its owner.
+- **Evidence**: practitioner.
+- **Trade-off**: Announcing the format can sound formal with a warm contact; shorten it, do not drop the next step.
+- **Does not hold when**: the buyer arrives with a clear brief or a hard time limit; confirm the brief first (16.9) and compress the blocks.
+
 ## Checklist
 - [ ] Goal, what I know and my questions prepared; note template ready?
 - [ ] Talk share and question spread checked on a recorded call?
@@ -90,6 +101,7 @@ Ch05 and ch16 say what discovery must find out. This chapter is about how a disc
 - [ ] Outcomes shared, method held until scope is agreed?
 - [ ] One qualification frame used consistently?
 - [ ] Lost deals written as facts and hypotheses?
+- [ ] Remote call: number of questions and purpose announced at the start?
 
 ## Connects To
 - ch05 (qualifying, discovery frame), ch06 (the meeting), ch16 (questions, buying group), ch18 (calls), ch20 (objections and closing).

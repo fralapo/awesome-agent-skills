@@ -74,6 +74,9 @@ AI use is allowed; mass-produced low-value pages are abuse. Page test: real expe
 ## Does AI Belong Here? (ch13)
 Error cost? Fixed rule enough? Identical answer needed? Any yes -> person or deterministic step. Offers and prices from a rules catalogue; limits in code; approvals logged. Predictive model: one decision, control, baseline, held-out test, monitoring.
 
+## Drafts, Monitors and Clips (ch14, ch09)
+Model drafts, person decides and sends; client tools read-only first. Ask for a claim list and match each claim to a source or product sheet; no confidential client data to external services without a check. Objections: five prepared answers plus a handover rule. Price monitor: record capture time, beat the cache, compare the field with the live page. Extracted text: proofread character by character. Auto-cut clips: review every cut and caption. Image prompt: subject, medium, style, light, colours, texture; describe, do not negate; style strength low for precise briefs.
+
 ## Before Publishing
 - [ ] Facts opened at source
 - [ ] Rights and consent held

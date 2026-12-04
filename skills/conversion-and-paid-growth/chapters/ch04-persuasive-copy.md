@@ -61,6 +61,13 @@ Persuasive copy is **salesmanship in writing, one reader at a time**, in the ton
 - **Position**: Generative tools speed drafts, outlines and variants; they do not replace research or review. The prompt works best with the task, the goal and context (company, audience, tone, length, language); a tone sample from real text beats an adjective. Verify every figure, name and claim; review sensitive topics (health, money, law) with a specialist; disclose AI use to clients where relevant; do not publish raw output. See `ai-adoption-in-organizations` for rules around assistants.
 - **Evidence**: Practitioner consensus for review; effects on search performance are **Contested** and change quickly.
 
+## 4.9 Ad comments as an objection source
+- **Principle**: For a small business, one simple idea repeated with care usually works better than many ideas, and the comments under an ad often already contain the customer's objections.
+- **How it works / sequence**: Run a few ads at a time rather than many. Show the person behind the business, use a real review and state one clear offer. Read the comments and questions under each ad, list the objections that recur, and turn the most frequent one into the next message or the next page block (4.2).
+- **Evidence**: practitioner; advice without a published source, and results depend on the local market and the budget.
+- **Trade-off**: Comments come from the vocal minority and from people who did not buy; read them with sales and support questions (4.1), not instead of them.
+- **Does not hold when**: The ads are new or the budget is so small that there are no comments yet; use interviews and support questions.
+
 ## Common Mistakes
 - Design at the centre and text as filler.
 - Writing from the product's point of view.

@@ -6,6 +6,7 @@ Figures are orientations to re-measure; "Position" = judgment, not fact.
 Traffic (enough, relevant?) -> offer (what / for whom / next step clear?) -> blockers (next step, proof, mobile, forms, speed).
 Monthly visits x conversion rate = results. Split by channel, device, landing page. Fix the largest funnel drop first.
 Numbers show where; observation shows why.
+Page speed (1.8): fix loading on mobile before testing copy; thresholds are a public standard, re-check.
 
 ## Offer and Landing Page (ch02)
 | Check | Pass condition |
@@ -32,7 +33,7 @@ Stage table: topics, objections, accepted CTA. Magnet linked to the paid offer. 
 ## Paid Media Economics (ch06)
 | Item | Rule |
 |---|---|
-| Max CPA | AOV x margin (or lifetime margin if repeat is proven) |
+| Max CPA | AOV x gross margin for a first estimate (or lifetime margin if repeat is proven); sources disagree: switch to contribution margin (ch13) once shipping, fees and returns are known |
 | Max cost per lead | Max CPA x close rate |
 | Cost of a paid result | Cost per click / conversion rate |
 | Landing page | One per campaign |
@@ -51,19 +52,18 @@ Funnel by step -> product page like a shop assistant -> reviews after delivery -
 | Test setup | Hypothesis with evidence; one primary metric plus guardrails; sample, duration (whole weeks), stopping rule fixed first |
 | Before reading | Assignment counts match plan; no bots or outliers; too good = recheck; trend not just total |
 | Reading | Interval, not point; practical size vs cost; null result is information |
-| Parallel tests | Independent random assignment and enough traffic; otherwise in sequence |
+| Parallel and overlapping tests | Own random allocation per test, independent elements and enough traffic; otherwise separate lanes or run in sequence |
 | Prioritise | Impact, confidence (with evidence), ease; cheap high-impact first |
 | Activation | One event, one window, from cohort data; test causation; check downstream retention |
 | Friction cut | Judge by activation and revenue of the users it brings, not sign-ups |
-| Churn | Split voluntary and involuntary, by cohort; recover soft payment failures by retry, hard by customer action |
+| Churn and failed payment | Split voluntary and involuntary, by cohort; recover soft payment failures by retry by cause, hard declines need a new method from the customer (update-card link without login); decide the end-of-sequence rule |
 | Referral | Only if retention is good; reward both sides after a qualifying purchase; k = i x c; diagnose promotion, message, reminders, then reward |
-| Page speed | Fix loading on mobile before testing copy; thresholds are a public standard, re-check |
 
 ## Budget and Scaling (ch13)
 | Item | Rule |
 |---|---|
 | Budget | Target revenue / order value = orders; orders x acceptable cost = budget; write the assumption |
-| Ceiling | Max cost per sale = order value x contribution margin; break-even return = 1 / margin |
+| Ceiling | Max cost per sale = order value x contribution margin; break-even return = 1 / margin; sources disagree with ch06, which uses gross margin: use it only until variable costs are known |
 | Marginal cost | Change in spend / change in conversions; compare with the ceiling, not the average |
 | Scale only if | Tracking reliable, stable window, margin known, capacity, backup creative |
 | Steps | One change, baseline, stop threshold, revert rule, log; step size and route are contested |
@@ -83,7 +83,8 @@ Diagnose traffic/offer/friction first; heavy elements first (proposition, offer,
 |---|---|
 | Order of risks | Problem exists, interest, process, product, economics; test the assumption that would sink the plan first |
 | Signal ladder | Words < contact < time < money; a payment commitment beats a sign-up; a waitlist is a clue |
-| Fake door | One action, threshold first, cold traffic, page unchanged, tell sign-ups afterwards |
+| Fake door | One action, threshold first, cold traffic, page unchanged, tell sign-ups afterwards; take money only if the offer is deliverable and refundable (ch18 18.10) |
+| New offer | One page, one action, one channel; two independent demand signals (interest and behaviour); manual or no-code first, short fixed deadline |
 | Missed threshold | Change one factor, then retry; pivot only after the attempts you set in advance |
 | Fit | Below your threshold hold paid spend; study the most committed users; fix churn before scaling |
 | Channel test card | Hypothesis, budget cap, duration, primary and control metric, review date, decision per outcome |
@@ -108,15 +109,14 @@ Diagnose traffic/offer/friction first; heavy elements first (proposition, offer,
 ## Test Hygiene Additions (ch10, ch19)
 - Whole business cycles (often two to four weeks); extend within them, not to chase sample. Pre-launch record: one metric, sample, end date, tracking verified, nothing else changing on the page; afterwards hypothesis, screenshots, result, decision and reason.
 - Read three things together: significance, practical size, other metrics. Segments set before the test; a winner can lose on mobile (traffic share x value per order).
-- Variants must show true prices, offers and scarcity. Overlapping tests: own random allocation, independent elements, separate lanes otherwise.
+- Variants must show true prices, offers and scarcity. Overlapping tests: see the parallel-tests row above.
 - Ad tests: one variable, non-overlapping audiences, one concept per ad set, explore share kept apart from exploit, early metrics confirmed downstream.
 
 ## Pages and Shops, Part 4 (ch03, ch15, ch16, ch21)
 - Button: cue of a button, two to four word verb label, one per post, same label for the same action; never style non-actions as buttons or links.
 - Shop audit: product page, product data, checkout, then visibility; many small problems add up; checkout levers (payment methods, currency, fields, delivery date) tested one at a time.
-- Repeat purchase: value on margin per cohort; one primary and one secondary channel with a monthly cost ceiling; post-purchase flows before more acquisition.
+- Repeat purchase: one primary and one secondary channel with a monthly cost ceiling; post-purchase flows before more acquisition; value on margin: see Customer Value and Retention below.
 - One-product page: one purchase action, full test purchase to download. High-ticket: content, qualification, sale; delivery details before the end. Tool or offer problem? Decide before adding a chat, pop-up or quiz.
-- New offer: one page, one action, one channel; two independent demand signals (interest and behaviour); manual or no-code first, short fixed deadline.
 
 ## Customer Value and Retention (ch09, ch11, ch16)
 - Plan backwards: revenue / price = customers; customers / purchase rate = contacts; contacts / capture rate = visitors.
@@ -125,6 +125,21 @@ Diagnose traffic/offer/friction first; heavy elements first (proposition, offer,
 - Trials: length from time to first value; card-free versus card-required judged by paying customers per visitor.
 - Net revenue churn: expansion minus losses; split voluntary and involuntary; retention offers need a control group.
 - Win-back: lapse defined by the purchase cycle; new value before discounts.
+
+## Product Pages, Offers, Webinars, Payments (ch04, ch05, ch07, ch11, ch22)
+| Item | Rule |
+|---|---|
+| Product page | Four questions: what is it, why want it, can I trust it, cost and arrival; first screen shows price, options, stock, shipping; highlights beat long blocks on complex items |
+| Page audit | Decision elements, then scroller's read of two paragraphs and headings; end with three hypotheses ranked by impact and effort |
+| Listing | List-to-product rate and filter use; fewer well-described products beat many thin ones; compare click-through within the same position |
+| Checkout | Requirements as tickable stories; shipping early, guest checkout, progress header, no pop-ups; coupon field visible or behind a link is contested, so test |
+| Funnel steps | Bumps and one-click upsells only where a product is sold |
+| 3D and AR | Fix price, delivery and checkout first; try on bulky or fit-sensitive items with a with-and-without test |
+| Threshold | Slightly above the typical order (check median, mean, mode); show the gap in the cart; keep only if conversion and profit per order hold; test against a percentage discount |
+| Gift | Cheap, relevant to the cart; compare its cost with the discount it replaces; do not discount the best seller by reflex |
+| Webinar | Offer while viewers are still there; several reminders; replay as second chance; open for reach, gated for contacts; different follow-up for attendees and absentees |
+| Ad comments | Read them for objections; one simple idea repeated beats many |
+Regulated points (price display, promotional offers, renewals, consent): dated Italy/EU theory; verify the current text.
 
 ## Do Not (ch08)
 Bought links · fake reviews · false scarcity · default-on upsells · purchased or scraped lists · mass automation · identifying visitors without legal check · recording or remarketing without consent · unreviewed automated output.

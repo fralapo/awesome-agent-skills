@@ -28,7 +28,7 @@ A promotion or a launch is an **event with its own arithmetic**: it changes reve
 
 ## 16.5 Customer lifetime value
 - **Principle**: Lifetime value = average order value x purchases per year x years of relationship. The margin-adjusted version is the one to compare with acquisition cost.
-- **How it works (Fact)**: An order of 50, bought three times a year for two years, gives 300 of revenue; using margin instead of revenue gives what you can afford to spend. A revenue-based figure overstates it.
+- **How it works (Fact)**: An order of 50, bought three times a year for two years, gives 300 of revenue; at 60% gross margin that is 180, which is what you can afford to spend. A revenue-based figure overstates it. Payback and the errors that inflate the figure: 16.10.
 - **Moves**: Use an LTV-to-acquisition-cost ratio only as orientation (about 3:1 is a commonly quoted reference) and check it per channel next to payback time; the ratio depends on margins and costs and does not suit every business. Estimates stay assumptions until measured on your own cohorts ([ch06](ch06-paid-advertising-and-measuring-return.md) 6.11).
 - **Evidence**: platform-statement for the formula and ratio as quoted in a metrics guide; general.
 
@@ -73,7 +73,7 @@ A promotion or a launch is an **event with its own arithmetic**: it changes reve
 
 ## 16.12 Repeat purchase, channel ceilings and post-purchase flows
 - **Principle**: Acquisition alone is not enough: a shop should measure who returns, not only who arrives, and read the two together per channel and per flow.
-- **How it works (Fact)**: Customer lifetime value = average order value x purchase frequency x length of the relationship; multiplied by gross margin it gives the value that stays with the business. Illustration: 50 x 3 x 2 years = 300; at 60% gross margin, 180. The repeat-customer rate is repeat customers in a period divided by all customers (general practice). Measure lifetime value by acquisition cohort: customers won through heavy discounting may be worth less. If a customer costs 50 to acquire and yields 60 of margin over their life, acquisition is profitable; a revenue-based figure overstates it.
+- **How it works (Fact)**: For the lifetime value formula and the worked example (50 x 3 x 2 = 300; at 60% gross margin, 180) see 16.5; the margin version is the one that stays with the business. The repeat-customer rate is repeat customers in a period divided by all customers (general practice). Measure lifetime value by acquisition cohort: customers won through heavy discounting may be worth less. If a customer costs 50 to acquire and yields 60 of margin over their life, acquisition is profitable.
 - **Moves**:
   - Pick one primary and one secondary acquisition channel, set a ceiling on acquisition cost as a share of customer value, and check actual cost against it every month.
   - Levers for lifetime value: a broader catalogue, subscriptions and loyalty, upsell and cross-sell, a frictionless checkout. Before offering a loyalty reward or discount, compare the extra margin it creates with its cost.

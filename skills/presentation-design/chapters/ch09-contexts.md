@@ -199,3 +199,28 @@ Evidence labels: **practitioner**, **general**. Sales-guide sources are written 
 - **Evidence**: general.
 - **Trade-off**: some audiences get a tailored version of the same report.
 - **Does not hold when**: the report is a formal document with a fixed template; then follow the template.
+
+## Investor Deck Sequence, Customer Words and Team Slide (additions)
+Evidence labels: **practitioner**, **general**. The content logic of an investor pitch (what to argue) is in `public-speaking-persuasion` ch12; here is the slide-by-slide sequence and the design consequences. Related slide recipes above: problem, competitor and team slides.
+
+### Standard investor deck sequence
+- **Principle**: A standard investor deck follows a fixed, familiar order, so that readers find what they look for and judge the gaps.
+- **How it works**: purpose, problem, solution, why now, market, competition, business model, team, financials if available, five-year vision. A traction slide with real numbers and a closing request (amount and use of funds) are generally added to it.
+- **Moves**: open with the company's purpose stated as a mission. Describe the customer's pain, how it is solved today and where current solutions fail. Show the differentiator and why it lasts. Put traction in numbers that can be shown; close with the amount asked and what the funds will be used for. One slide per step; the titles, read in order, tell the story.
+- **Evidence**: practitioner (based on a venture firm's business-plan guide; the traction and request slides are general practice, not from that guide).
+- **Trade-off**: a fixed order is predictable but can bury what is unusual about the company; reorder only when the unusual part is the reason to invest.
+- **Does not hold when**: the audience asked for a different format, or the deck is a teaser sent without a call.
+
+### Problem first, in the customer's words
+- **Principle**: Decks fail when they use internal jargon or show the product before the problem.
+- **Moves**: describe the problem in the customer's own words; place the product after the problem and the team, not before; replace internal names and acronyms with what the customer would say.
+- **Evidence**: practitioner (forum observations, not measured).
+- **Does not hold when**: the audience is a specialist panel that shares the jargon.
+- **Trade-off**: the order differs by audience (investor deck vs the buyer-facing sales deck above); keep the problem before the product in both.
+
+### Team slide
+- **Principle**: A team slide shows the competences that matter for this project, not a full organisation chart.
+- **Moves**: include the people and experience that show you can deliver, each with name, role and one line of relevant experience, chosen for relevance (a concrete achievement rather than years of service). Use photos of similar quality, size and crop. Mention only companies or results that can be verified. If key roles are still to be hired, say which roles and when.
+- **Evidence**: practitioner.
+- **Trade-off**: a limit on the number of people per slide is a common convention, not a rule; a second slide for advisers is acceptable.
+- **Does not hold when**: the team is the product (a studio or consultancy); then more space per person is justified.

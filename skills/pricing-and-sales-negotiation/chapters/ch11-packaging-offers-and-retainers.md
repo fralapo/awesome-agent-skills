@@ -68,6 +68,18 @@ Short training videos on how the work runs; a pre-work assignment before kickoff
 - Say upfront what you do not do. Set a hard line on execution-only work: the premium price or go elsewhere.
 - Target clients with budget; very early-stage clients rarely fit a premium process.
 
+## 9. Four Service Formats and the Offer Sentence
+- **Principle**: An offer is a specific result for a specific client with a clear scope and price, not a list of services; and four formats fit four different goals. (Practitioner; the formula is a synthesis and not every kind of work standardises well.)
+- **How it works**: The formats are (1) an **entry offer**: quick, low in price, such as an audit, built to earn trust; (2) a **standalone fixed-price package** for a defined result (ch02); (3) a **demand-based service** for irregular requests, paid per request; (4) a **retainer** with recurring prepaid payment. They are different tools, not a ladder every client must climb.
+- **Moves**:
+  - Choose by the situation: with recurring clients, turn their repeated work into a retainer; when you need new clients, create a low-risk entry offer; keep a demand-based service only if you accept being constantly available for it.
+  - A retainer stabilises income but reserves capacity; a demand-based service keeps flexibility but income and availability both swing. Say which one you are selling.
+  - **Offer sentence**: "I help [client type] achieve [result] with [deliverable] in [time]; this is included, that is excluded." Choose one service and one niche first. If a client must ask what exactly you do, it is not yet an offer. Test the wording with real prospects.
+- **Sources disagree:** an entry offer is priced low on purpose, while ch12 treats a low price as a filter that attracts demanding buyers and ch08 warns against discounting the main work. Reconcile by what is priced low: a **smaller, separate product with its own scope and end**, never the main work at a discount, and never open-ended.
+- **Evidence**: practitioner.
+- **Trade-off**: An entry offer brings volume and proof and can attract price-only buyers; a retainer needs capacity you may later want for better work.
+- **Does not hold when**: the work cannot be bounded into a result (open-ended advisory); then use a capped hourly or retainer structure with an explicit monthly allowance.
+
 ## Example Phrasings
 - "Here is what you will have at the end: [result in their words]. Here is how we get there, and here is what happens if it does not fit: [exit clause]."
 - "If you want more rounds or a faster timeline, here are the two options and their prices."
@@ -88,6 +100,7 @@ Short training videos on how the work runs; a pre-work assignment before kickoff
 - [ ] Bonus ready instead of a discount?
 - [ ] Guarantee conditional, measurable and survivable?
 - [ ] Onboarding and pre-work defined?
+- [ ] Offer sentence names client type, result, deliverable, time, inclusions and exclusions?
 
 ## Connects To
 - ch02 (models), ch04 (tiers), ch08 (discounts), ch12 (client mix); `freelance-designer-ops` ch01 (service formats such as consultations and training).

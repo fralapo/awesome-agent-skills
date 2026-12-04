@@ -50,9 +50,18 @@ A funnel is a sequence of **small, low-risk, attractive steps** that fits the vi
 - Track **per stage**: entry, conversion to the next stage, time spent, drop-outs, by source. Use parameters on links to know which channel produced a lead. Judge email by clicks and results, not opens alone. Watch churn separately from new sales.
 
 ## 5.9 Product-finder quiz and opt-in page
-- A product-finder quiz works when it starts from a purchase decision customers find hard, asks three to five closed questions, shows at most two or three products with the reason for each, and asks for an email only with explicit consent; use the answers to segment follow-up. Details in [ch15](ch15-shop-pages-checkout-and-offer-audit.md) 15.10; the opt-in page structure and the thank-you page are in [ch14](ch14-single-action-landing-pages.md) 14.8 and 14.9.
+- Product-finder quiz: rules and consent in [ch15](ch15-shop-pages-checkout-and-offer-audit.md) 15.10 (use the answers to segment follow-up); the opt-in page structure and the thank-you page are in [ch14](ch14-single-action-landing-pages.md) 14.8 and 14.9.
 - **Evidence**: general.
 - **Regulated topic** (consent, Italy/EU, snapshot 2026-12-04): verify the current text.
+
+## 5.10 Webinars: offer timing, reminders, replay and open versus gated recordings
+- **Principle**: Place the offer where viewers still are, remind people several times, and use the replay as a second chance.
+- **How it works / sequence**: (1) If average viewing time is short, an offer made late in the session reaches few people: make the offer while most of the audience is still watching. (2) Send several reminders: many registrations arrive at the last minute and many registrants do not attend live. (3) Offer the replay afterwards with a second opportunity to buy. (4) After the event, email attendees and non-attendees with different messages.
+- **Moves**: Plan questions and answers and at least one poll in every session, since chat and questions are the most common interaction tools. Choose the replay policy by the goal: publish the recording openly if the goal is reach (a public recording tends to get far more views than one reserved for registrants), and reserve it for registrants only if the goal is to collect contacts.
+- **Evidence**: general for the timing and reminder logic; vendor-benchmark for the interaction-tool and replay-view patterns (platform-wide usage figures from one vendor are not reused). Check the effect of gated and open replays on your own audience; compare with 5.7, where live versus replay conversion figures conflict between sources.
+- **Trade-off**: An open replay reaches more people and collects fewer contacts; a gated one does the opposite.
+- **Does not hold when**: The audience is a handful of named accounts; then follow up with a personal message instead.
+- **Regulated topic** (consent to marketing contact from registration, recording of attendees, Italy/EU, snapshot 2026-12-04): verify the current text.
 
 ## Common Mistakes
 - Identical broadcasts to the whole list.

@@ -32,6 +32,15 @@ Goal -> audience -> key messages -> outlets the audience reads -> calendar -> me
 | Disclosure | Plain words, start of caption and on video, free products included |
 | Tracking | Unique code or link per creator; test a purchase; agree which number settles disputes |
 
+## Concepts, challenges, contests
+- Concept test: remove the product; if the story still holds, it is the creator's. Hypothesis: target struggles with X, so a creator showing X in use should move a named KPI; test small first.
+- Brief test: swap the creator's name; if the post is identical, the brief is too prescriptive.
+- Content set-up: hook, real use, creator's language, subtitles, one call to action; plan paid use before the shoot.
+- Challenge: audience first, minimal gesture, tag, duration, plan for the day after, safety review, third-party music rights in the contract.
+- Contest: judge after the peak (do followers stay?); publish rules and draw method, commit to the list before the draw, state the official announcement channel.
+- Ambassadors: seed first, extend only if first results hold; B2B: measure over the sales cycle.
+- Event promotion: one call to action and one link per post; align posts with the live schedule.
+
 ## Customer content
 Ask first; credit; organic repost = simple message; ads or email = written consent and defined right.
 

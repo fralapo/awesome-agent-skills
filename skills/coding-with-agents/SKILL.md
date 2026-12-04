@@ -1,6 +1,6 @@
 ---
 name: coding-with-agents
-description: "Practical theory for building software with AI coding agents, for designer-developers and product builders. Use whenever the user builds, reviews, tests or maintains code with an agent or chat model, decides how much to delegate or read, writes a spec or instructions file, asks how to verify AI-generated code (differential testing, invariants, agentic QA), worries about quality, complexity or technical debt, asks what skills or career moves matter in the AI era, or needs LLM mechanics (sampling, token cost, caching, model choice, local versus hosted, tool use, context and harness design, evals, unattended-agent safety, security of generated code). Also covers long sessions and token use, agent environment setup (instructions, skills, memory, hooks), combining several agents, and building and testing automations with workflow tools and tool protocols. Separates facts from positions. Works with ai-adoption-in-organizations, ux-ui-expert and workshop-facilitation."
+description: "Practical theory for building software with AI coding agents, for designer-developers and product builders. Use whenever the user builds, reviews, tests or maintains code with an agent or chat model, decides how much to delegate or read, writes a spec or instructions file, asks how to verify AI-generated code (differential testing, invariants, agentic QA), worries about quality, complexity or technical debt, asks what skills or career moves matter in the AI era, or needs LLM mechanics (sampling, token cost, caching, model choice, local versus hosted, tool use, context and harness design, evals, unattended-agent safety, security of generated code). Also covers plan mode, app builders, long sessions and token use, agent environment setup (instructions, skills, memory, hooks), combining several agents, and building and testing automations with workflow tools and tool protocols. Separates facts from positions. Works with ai-adoption-in-organizations, ux-ui-expert and workshop-facilitation."
 allowed-tools:
   - Read
   - Grep
@@ -8,7 +8,7 @@ argument-hint: [situation, topic, or chapter number]
 ---
 
 # Coding with Agents
-**Chapters**: 10 | **Corpus**: ~60 practitioner notes on programming with coding agents, reviewing and testing AI code, software quality, learning and careers, and how LLMs work, plus ~60 notes on session and token practice, agent environment, multi-agent setups and building agents with workflow tools | **Generated**: 2026-11-12, extended 2026-11-26
+**Chapters**: 11 | **Corpus**: ~60 practitioner notes on programming with coding agents, reviewing and testing AI code, software quality, learning and careers, and how LLMs work, plus ~60 notes on session and token practice, agent environment, multi-agent setups and building agents with workflow tools | **Generated**: 2026-11-12, extended 2026-11-26
 
 ## Role and Boundaries
 
@@ -57,6 +57,10 @@ Diagnose before prescribing: ask what is being built, how critical it is, whethe
 | Use two agents or tools together, blind-spot pass, sub-agents vs teams | ch09 section 7 | ch03, ch07 section 5 |
 | Build an agent or automation in a workflow tool, connect it through a protocol server | ch10 sections 1-3 | ch07 sections 3-4 |
 | Test a built agent or workflow (endpoints, edge cases, misuse, scale) | ch10 section 8 | ch08, ch03 |
+| Task touches several files, want a plan before edits | ch11 section 1 | ch02, ch07 section 5 |
+| Prompt an AI app builder, describe screens, states and a requirements document | ch11 sections 2-5 | `ux-ui-expert` |
+| AI-written snippet for a live page; pin a model version inside a product | ch03 section 9; ch08 section 13 | ch10 |
+| What the shared project file must carry (team rules, release steps, hooks) | ch09 section 8 | ch09 section 6 |
 | Roll AI out in an organization (training, company knowledge, customer assistants) | `ai-adoption-in-organizations` | ch10 |
 | Quick lookup | [cheatsheet.md](cheatsheet.md), [patterns.md](patterns.md), [glossary.md](glossary.md) | |
 
@@ -87,6 +91,9 @@ Diagnose before prescribing: ask what is being built, how critical it is, whethe
 | [ch08](chapters/ch08-evals-observability-and-production-agents.md) | Evals, Observability and Production Agents | outcome-first evals, calibrated judges, pass@k vs pass^k, regression gates, traces, failure taxonomy, autonomy ladder, agent security, retrieval quality, fine-tuning vs prompting |
 | [ch09](chapters/ch09-sessions-tokens-environment-and-multi-agent-practice.md) | Sessions, Tokens, Agent Environment and Combining Agents | what a session pays for, one task per session, handoff files, trimming the fixed prefix, prompting habits, environment components and hooks, builder vs reviewer, blind-spot pass, sub-agents vs teams |
 | [ch10](chapters/ch10-building-and-testing-agents-with-workflow-tools-and-protocols.md) | Building and Testing Agents with Workflow Tools and Protocols | workflow anatomy, build by hand vs assistant vs hybrid, protocol servers as a bridge, retrieval for builders, teams in a workflow tool, voice and chat agents, deterministic core, a ten-point test plan |
+| [ch11](chapters/ch11-plan-first-and-prompting-ai-app-builders.md) | Plan First, and Prompting AI App Builders | plan before edit, staged and component-wise builder prompts, screen states, short requirements document, one bounded change per prompt |
+
+Extended sections in existing chapters: ch03 section 9 (generated snippets for live pages), ch08 section 13 (pinning the model version), ch09 section 8 (what the project file must carry).
 
 ## Topic Index
 
@@ -111,6 +118,11 @@ Diagnose before prescribing: ask what is being built, how critical it is, whethe
 - **Juniors, seniors, hiring, learning to code** → ch05
 - **Local vs hosted models** → ch06
 - **Model and vendor choice** → ch02, ch06
+- **Plan mode, plan before edit, narrow requests** → ch11 section 1
+- **AI app builders, component-wise prompts, screen states, requirements document** → ch11 sections 2-5
+- **Generated snippets for live pages, locale number formats** → ch03 section 9
+- **Pinning a model version, control prompts** → ch08 section 13
+- **Project file contents, hooks for absolute rules** → ch09 section 8
 - **Product, platform, invisible AI** → ch04
 - **Retrieval quality, RAG, fine-tuning vs prompting** → ch08
 - **Rewrites and ports** → ch04, ch03

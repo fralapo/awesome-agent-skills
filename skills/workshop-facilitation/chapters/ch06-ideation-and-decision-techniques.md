@@ -45,6 +45,36 @@ Structured ideation separates generating from judging: frame the challenge as a 
 | Concept heat map | many / unlimited |
 Rule: size the dots so votes differentiate; vote silently and simultaneously.
 
+## Why Individual First, Judgement Later, HMW Calibration and the Six Hats (additions)
+Evidence labels: **primary-source**, **general**, **practitioner**. These sections add the reasons behind the silent-first rule and two framing tools; they do not change the sequences above.
+
+### Individual idea generation first
+- **Principle**: Group brainstorming tends to produce fewer ideas than the same people working alone, so individual generation comes first.
+- **How it works**: the usual causes named for the loss are production blocking (only one person speaks at a time and others forget or drop their idea), conformity, fixation on ideas already shared, and an illusion of productivity (the group feels productive without being so). Silent writing removes most of these at once.
+- **Moves**: give each person a few minutes to write ideas alone and in silence; then share, group and combine, building on others' ideas; then vote. Delay evaluation until the list is long enough to compare. Methods of this kind (nominal-group) are reported to outperform free group brainstorming, and electronic brainstorming reduces production blocking, which is a reason to use a shared board with simultaneous posting.
+- **Evidence**: primary-source for the principle that many options before judging give better ideas; general for the list of causes (a secondary summary of research, without figures).
+- **Trade-off**: silent work gives up the energy of free talk; restore it in the sharing and combining step.
+- **Does not hold when**: the goal is bonding rather than ideas, or the group is two or three people who already build well on each other.
+
+### No criticism in the idea phase: a habit, not a proven fact
+- **Principle**: The rule "no criticism during the idea phase" has no clear empirical support; fear of judgement matters mainly when people expect a personal evaluation.
+- **Moves**: present the rule as a facilitation habit, not as a proven fact. Separate idea generation from evaluation with a set phase for each, announced in advance, so people know when judgement is due and that it will not be about them as persons.
+- **Evidence**: general (the research summary on this point is mixed).
+- **Trade-off**: separate phases cost time but reduce early filtering.
+
+### Calibrating a How-might-we question
+- **Principle**: Research insight becomes more useful when rewritten as a "How might we" question, which implies that a solution exists without naming one.
+- **Moves**: if the question points to a single answer, widen it; if it is too broad to start from, narrow it. A workshop of about an hour with notes and sticky notes is enough to produce several questions; keep the best few visible for the ideation round (see HMW above).
+- **Evidence**: primary-source (the time estimate comes from a platform's own method description).
+- **Does not hold when**: the problem is already a settled requirement; then skip reframing and go to solutions.
+
+### Six thinking hats as a discussion structure
+- **Principle**: The six hats structure a group discussion so that people think in one mode at a time: process (blue), facts (white), feelings (red), caution (black), optimism (yellow) and alternatives (green).
+- **Moves**: for a set of requirements, review the facts with white, ask the value of each with yellow, find where it breaks with black, react as a user with red, look for alternatives with green; open and close with blue. Use the sequence to keep a discussion orderly and to separate enthusiasm from criticism.
+- **Evidence**: practitioner. One review of the method found little research evidence that the training improves general thinking, so treat the hats as a structure for the conversation, not as a guarantee of better thinking, and do not present the output as a quality check.
+- **Trade-off**: colour roles can feel artificial to some groups; use them as time slots only.
+- **Does not hold when**: the group needs silent, parallel work; use note-and-vote instead (ch03).
+
 ## Common Mistakes
 - Starting with open discussion; no time limit on any step; jumping to solutions before problems are ranked.
 - Limiting research to direct competitors; long demo presentations that eat the box.

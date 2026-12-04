@@ -46,6 +46,13 @@ Growth is cumulative and delayed: the first dozens of pieces cost the most effor
 ## 5.7 Delivery format
 - Short pieces of a few minutes on one question help build the routine; move to longer formats when the process is stable; for television viewing consider session length and larger framing (do not crop too tight), check on a big screen; keep the main link or QR where it is usable.
 
+## 5.8 A written strategy and a brief per piece (addition)
+- **Principle**: Repeatable production comes from a strategy written once and a brief for each piece.
+- **Moves**: Write objectives, channels, audience, frequency and metrics once. Give each piece a brief with audience, call to action, deadline and one indicator. Then standardise title templates, predefined shot lists and mapped production steps; outsource specialist skills and keep high-volume, fast work in-house.
+- **Evidence**: general; the steps are common practice, not measured results.
+- **Trade-off**: Templates speed production and can flatten the voice; keep the idea and the opening (ch03, ch04) outside the template.
+- **Does not hold when**: A one-off piece with no repetition; a short note is enough.
+
 ## Common Mistakes
 - Refining the first five to ten pieces endlessly.
 - Batching four or five at once as a beginner.

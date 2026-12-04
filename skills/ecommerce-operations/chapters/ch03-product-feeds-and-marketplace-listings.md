@@ -93,7 +93,33 @@ Ad platforms and marketplaces read your catalogue as data, not as a page. This c
 - **Evidence**: practitioner (agency guidance and forum testimonies, not an official rule); general.
 - **Does not hold when**: You are one of many sellers on a shared page and cannot edit the content.
 
+## 3.15 Building a keyword list for a listing
+- **Principle**: Marketplace search works on individual words more than on exact phrases, so covering the important words matters more than repeating every combination. A keyword must also describe what the product really is: a popular term that does not fit brings clicks that do not convert, and weak conversion is reported to weaken the position for that search.
+- **How it works**: Build the list from several independent sources and keep the terms that appear in at least two: the search box suggestions, the recurring phrases in the top competitors' listings, and any performance reports you can access. Third-party volume figures are estimates, and tools that extract a competitor's keywords give inspiration, not data.
+- **Moves**: Choose one primary keyword and three to five secondary keywords per product and give each a place (title, bullets, description, hidden field). Mix generic terms with longer, more specific phrases; group synonyms, plurals and usage variants; search in the market language and check the English category terms users often type. Before adding a term ask whether it describes the product and whether a shopper typing it could buy it: a well-fitting long-tail term is often better than a popular but vague one. Check each term with the platform's own tools where available.
+- **Evidence**: practitioner (seller guides, agency advice and seller discussions; the link between conversion and position is their observation, not a published rule); general (multi-source method).
+- **Risk**: Keyword stuffing hurts readability and can be penalised, and long walls of words are cut on mobile. Safe alternative: write each keyword where it fits naturally and use each word once.
+- **Trade-off**: Coverage of words against a text that still reads like a human wrote it.
+- **Does not hold when**: The listing sits on a shared page you cannot edit, or the category has its own mandatory title format.
+
+## 3.16 Placing keywords, and indexing versus ranking
+- **Principle**: Being indexed for a search and ranking well for it are different things. Keywords get a product into the results; its position depends mostly on how well the product sells on that search compared with competitors on price, main image and reviews.
+- **How it works**: Place each keyword where it does the most work: main words in the title, related words in the bullet points, secondary words in the description, and synonyms or abbreviations in the hidden field. In the hidden field leave out articles and prepositions and do not repeat what is already visible.
+- **Moves**: After publishing, search for the brand and part of the title and confirm the product appears for the main keywords; if it appears but sits low, compare it with the competitors on price, image and reviews before rewriting words.
+- **Evidence**: platform-statement (placement layers); practitioner (ranking depends on sales, discussion testimony, not a platform figure).
+- **Sources disagree**: the hidden field has a size limit that varies by platform and category; one source says the whole field is ignored when the limit is exceeded, another says it is indexed up to the limit. Verify in the seller dashboard, and stay well under the limit.
+- **Trade-off**: Effort on words against effort on price, images and reviews, which move the position more once the product is indexed.
+- **Does not hold when**: The product does not appear at all for its main words; then the problem is indexing, not ranking.
+
+## 3.17 Feed images must show the real product
+- **Principle**: Feed images must show the real product faithfully. Platform image rules are strict: no placeholders, no artificial enlargement, no promotional text, watermarks or borders. A generated image must keep its origin metadata so the platform can recognise it as AI-made (see 3.12).
+- **Moves**: Use real product photos on a clean background and check each against the platform's size and content rules before submitting. Minimum sizes and metadata requirements change, and a size requirement can start on a dated deadline: re-check the specification.
+- **Evidence**: platform-statement.
+- **Risk**: AI-generated images that change the product's shape, colour, logo or details. Safe alternative: use AI only for backgrounds and context, and check every detail against the real product.
+- **Does not hold when**: The platform's rules for your category allow illustrations or renders; follow that rule.
+
 ## Common mistakes
+- Stuffing keywords or choosing a high-volume word that does not describe the product.
 - Feed price differing from the page.
 - Placeholder brand names.
 - Promoting a product that is out of stock.

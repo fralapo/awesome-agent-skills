@@ -67,3 +67,8 @@ Italian term -> English meaning, with chapter. Educational, not advice. Rules ar
 **Snowball / avalanche** - debt repayment orders: smallest balance first, or highest rate first (ch14)
 **Scalping** - very short-horizon trading; also a fraud where an advisor sells into the rise it promoted (ch17)
 **Disposition effect** - selling winners too early and holding losers too long (ch17)
+
+**Best execution (migliore esecuzione)** - broker duty to take all steps for the best outcome of an order, not only the best price (ch18)
+**Beneficiary designation** - person named on a life insurance policy to receive the benefit; to be checked in estate planning (ch18)
+**Estate inventory** - current list of assets, liabilities and document locations (ch18)
+**Suitability (adeguatezza)** - broker duty to assess whether a product fits the client, based on truthful answers (ch11, ch18)

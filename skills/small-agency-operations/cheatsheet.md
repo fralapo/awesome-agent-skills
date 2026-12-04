@@ -59,3 +59,6 @@ Arithmetic: goal / ticket = sales; sales / close rate = proposals; sales x deliv
 
 ## Evidence Labels
 Practitioner consensus · position · contested · unverified. Numbers in these chapters are illustrative.
+
+## Team shape, sales hiring, utilisation (ch12)
+Utilisation = billable / available hours, per role, same denominator; vendor ranges (about 65-80 healthy, above about 85 no slack) are orientation only; stay high for months -> hire. Six functions (offer, performance, content, email/CRM, platform, operations/support) each with a named owner; consultant vs hire by workload. First support hire: document processes while done by hand, writing skill, one channel, launch checklist with one owner per item. Sales hire: founder knows cycle, deal value, price, lead sources; honest job description; same interview + practical test + past-deal review; scorecard checked at six months; senior leader only after a working process. Commission follows the goal (margin kept where margins vary); specialise a sales role only where one link loses most.

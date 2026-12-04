@@ -56,3 +56,11 @@ This chapter covers the day itself (logistics, run-of-show, capacity), how to ke
 **Evidence**: general.
 **Trade-off**: Speed against completeness.
 **Does not hold when**: Results arrive months later (long sales cycles); issue a first report and an update.
+
+## 9.8 Promoting the event and following a live schedule on social channels
+**Principle**: Social media builds anticipation and visibility and leads people to the registration page; each post or video carries one call to action and one link. An account that follows a scheduled live event aligns its posts with the schedule, because the audience comments in real time.
+**How it works**: Before the event use content such as speaker teasers, behind-the-scenes preparation, questions to the audience and countdowns, with the essential details and the registration link in each post or video. During a live broadcast, plan posting around the broadcast time, answer comments while it runs and reshare the key moments as they happen.
+**Moves**: Put the posting slots and the person who answers comments into the run-of-show (9.2) as rows with owners.
+**Evidence**: general (the content types are one practitioner's choice, not a verified finding; the live alignment is a deduction from how live formats work, not a measured result).
+**Trade-off**: Real-time replies need a dedicated person during the event.
+**Does not hold when**: The event is closed to the public or has no live component.

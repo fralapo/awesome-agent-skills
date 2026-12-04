@@ -82,6 +82,24 @@ It complements, not replaces, the deterministic suite. Agents can also build tes
 ## 8. Agent-Friendly Codebase Practices (reported by one team)
 Descriptive greppable file names and namespaces (the file system is the agent's navigation interface); many small files; strong typing and generated typed API clients (remove degrees of freedom); cheap, fast checks (lint, type-check, tests) run constantly; fully automated, ephemeral parallel dev environments; end-to-end tests of user-level behaviour. Principle: **solid constraints matter more than prompts**; with firm limits the agent bounces until the only way out is correct. The file-count advice is only partly endorsed.
 
+## 9. Generated Snippets for Live Pages
+**Principle.** Code an assistant writes for a live site or page stays the owner's responsibility; small size does not make it safe.
+
+**How it works.** Short snippets (tracking, form handling, page tweaks) run in the visitor's browser on a page you do not fully control, so wrong selectors, missing elements and locale differences fail silently.
+
+**Moves.**
+- Give the assistant the **real HTML of the element** it must act on, not a description.
+- Specify the output exactly (for example a named data-layer push) and **forbid collecting personal data**.
+- Require handling of a **missing element** (no error, no side effect).
+- Test edge cases: empty values and locale number formats (a price written with a thousands point and a decimal comma parses wrongly if treated as English format).
+- Review line by line, run it on a **staging copy**, and check the browser console before publishing.
+
+**Evidence.** practitioner. Practitioners disagree on how safe generated snippets are; testing on a staging copy is the one point they agree on.
+
+**Trade-off.** Review time on small code; avoids silent data errors that surface weeks later in reports.
+
+**Does not hold when.** The snippet is a throwaway for a private page. Personal-data collection can raise legal duties: verify the current rules with a professional.
+
 ## Common Mistakes
 - "Looks good to me" on complex code (rubber stamp).
 - Fixed-data tests that exercise few states; trivial insert/remove tests that test nothing.

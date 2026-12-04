@@ -5,7 +5,7 @@ On video the same clarity and presence are needed as in a room, but the channel 
 
 ## 20.1 Online is different, not weaker
 - **Principle**: On video everyone watches everyone up close, and the cues that are automatic in a room (posture, eye contact, silences) must be produced and read consciously. Video and phone carry less non-verbal information, and delays can distort the cues that remain.
-- **Moves**: Use pauses, voice and framing on purpose instead of copying the way you would speak in a room. Give short verbal confirmations where in person you would nod. Wait a moment before answering and avoid overlapping.
+- **Moves**: Use pauses, voice and framing on purpose instead of copying the way you would speak in a room. Give short verbal confirmations where in person you would nod. Avoid overlapping (see 20.5 on waiting for audio delay).
 - **Evidence**: general (secondary summaries; the "less information" finding comes from selection-interview research with no equivalent for other formats).
 - **Trade-off**: Over-signalling can sound mechanical.
 - **Does not hold when**: the call is audio-only (20.6).
@@ -18,7 +18,7 @@ On video the same clarity and presence are needed as in a room, but the channel 
 
 ## 20.3 Voice and presence on camera
 - **Principle**: Delivery that sounds flat, bored or like reading loses listeners quickly on camera. Speaking as if you are interested in what you are saying is the main fix.
-- **Moves**: Record yourself on a topic you care about and ask whether you would trust or buy from the person you hear. Reformulate sentences as if sharing something you are proud of. End statements with a falling tone and a short pause; online a rising ending is easily heard as doubt (ch18.4). Give a deliberate pause a visual signal (a steady look at the lens, a still face, a breath) so a long silence is not read as a dropped connection. First-time speakers speed up: slow down on purpose.
+- **Moves**: Record yourself on a topic you care about and ask whether you would trust or buy from the person you hear. Reformulate sentences as if sharing something you are proud of. Apply the falling endings and slower pace of ch18.4 and ch18.2; online a rising ending is easily heard as doubt. What is new here: give a deliberate pause a visual signal (a steady look at the lens, a still face, a breath) so a long silence is not read as a dropped connection.
 - **Evidence**: practitioner (one discussion of opinions, consistent with ch06 and ch18).
 - **Trade-off**: Strong energy on camera can read as performance; match the audience.
 - **Does not hold when**: the call is a quiet one-to-one where a calmer register fits.
@@ -26,7 +26,7 @@ On video the same clarity and presence are needed as in a room, but the channel 
 ## 20.4 Before, during and after a call
 - **Principle**: A video call is won or lost at three moments: before, during and after.
 - **Moves**:
-  - **Before**: test the technology, light and audio; silence notifications; prepare a backup plan.
+  - **Before**: run the technical checklist in 20.5 and prepare a backup plan.
   - **During**: few slides, pauses for questions, invitations to interact; open with one line inviting people to write in the chat if audio or video fails.
   - **After**: close with one clear request for action (ch13).
 - **Evidence**: general.
@@ -39,7 +39,7 @@ On video the same clarity and presence are needed as in a room, but the channel 
 - **Does not hold when**: the call is on a managed room system with its own setup.
 
 ## 20.6 Audio-only
-- **Principle**: Audio-only is a format of its own and suits content carried by the voice: consultations, interviews, short updates, weak connections, or a person who is not in a place suited to a camera. For one-to-one talks, especially at the end of the day or with someone you do not know well, phone or audio is the usual recommendation.
+- **Principle**: Audio-only is a format of its own and suits content carried by the voice: consultations, interviews, short updates, weak connections, or a person who is not in a place suited to a camera. For one-to-one talks, especially at the end of the day or with someone you do not know well, phone or audio is the usual recommendation. Sources disagree for a first meeting: audio-only is easier when the aim is a plain exchange of information, while video is better when the aim is to build rapport and see a face (20.8). Decide by the purpose of the call.
 - **Moves**: Carry tone, pauses and clear sentence endings with the voice. Say what you are doing out loud ("I am opening the document"). Use headphones, a quiet room and a constant distance from the microphone.
 - **Evidence**: general. Early research on videophones, as summarised in a reference work, reported that adding video did not always improve communication; original studies were not checked. Claims that the voice conveys emotion more accurately than face and voice together were not verified and are not used.
 - **Does not hold when**: you must show something visually.
@@ -54,6 +54,6 @@ On video the same clarity and presence are needed as in a room, but the channel 
 
 ## 20.8 Reducing the load of a call
 - **Principle**: Video calls amplify non-verbal signals and add load: a full-size window of faces, one's own image, parallel tasks.
-- **Moves**: Prefer shorter meetings to default slots. Hide your own self-view, shrink the call window and look away from the screen now and then. Do not multitask during the call; use a plain background; switch to phone or email when video is not needed. Pause slightly longer than usual to allow for audio delay. Reducing the window also helps others feel less watched.
+- **Moves**: Prefer shorter meetings to default slots. Hide your own self-view, shrink the call window and look away from the screen now and then. Do not multitask during the call; use a plain background; switch to phone or email when video is not needed. Allow for audio delay as in 20.5. Reducing the window also helps others feel less watched.
 - **Evidence**: general (business article and common sense; no controlled study checked).
-- **Does not hold when**: the purpose of the call is to see a face (a first meeting, a sensitive conversation).
+- **Does not hold when**: the purpose of the call is to see a face (a first meeting where rapport matters, a sensitive conversation); see the note in 20.6.

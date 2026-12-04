@@ -49,6 +49,13 @@ Judge a shop by what each order leaves after all variable costs, not by revenue 
 - **Trade-off**: Willingness to pay for acquisition against cash tied up while it is recovered.
 - **Does not hold when**: Too few repeat purchases exist to estimate frequency or duration.
 
+## 6.8 Hidden costs in the cost base
+- **Principle**: Hidden costs are often missed in store budgets. Platform and payment options should be compared by total monthly cost (subscription, extra transaction fees when a non-native payment provider is used, recurring costs of paid apps), and payment fees can apply to the whole amount paid, shipping included. The cost of moving goods and insuring stock is also easy to forget.
+- **Moves**: Estimate the monthly cost at your expected sales volume, adding fees and apps, before comparing options (see 1.2). Apply payment fee rates to the full order total including shipping, and add handling and stock-insurance costs to the cost base before setting prices.
+- **Evidence**: general (total-cost comparison); practitioner (the fee base and the forgotten costs are one practitioner's observation).
+- **Trade-off**: A fuller cost base lowers the apparent margin, which is the honest figure.
+- **Does not hold when**: The provider's fee rules differ; fee bases depend on the provider and the country. Read them from your own statements.
+
 ## Common mistakes
 - Ignoring returns and payment fees in margin.
 - Raising AOV while conversion falls.

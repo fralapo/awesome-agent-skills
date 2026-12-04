@@ -88,3 +88,8 @@
 **TVL (total value locked)** - dollar value of tokens deposited in a protocol; moves with prices (ch14)
 **Wash trading** - one party trading with its own wallets to fake volume (ch15)
 **Whitelist (withdrawal)** - list of pre-approved destination addresses (ch03, ch10)
+**Fundamental analysis (crypto-assets)** - reading network utility, users, issuance, governance and security to judge what drives demand and supply (ch16)
+**Investment versus trading capital** - a framework that keeps long-term holdings apart from a small, declared pool used for trading (ch16)
+**Stress correlation** - co-movement of assets during a market-wide sell-off, usually higher than in calm periods (ch16)
+**Technical reading** - use of price and volume history, mainly for timing an entry or exit (ch16)
+**Trend (definition)** - the up, down or sideways direction over a stated window, named before other analysis (ch16)

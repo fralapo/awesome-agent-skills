@@ -68,6 +68,19 @@ In a shop, three things come before traffic: **conversion rate, average order va
 - For the top products write deeper unique content and place reviews and photos near the purchase decision. One guide suggests descriptions up to about a thousand words for the top tens of products: an indication, not a threshold.
 - **Evidence**: practitioner.
 
+## 7.13 Free-shipping threshold versus discount, tiers and gifts with purchase
+- **Principle**: A free-shipping threshold changes the size of the basket, while a percentage discount changes only the price; they can be tested against each other. A gift or a discount on slower products can beat a discount on the best seller, which often sells anyway.
+- **Moves**:
+  - Test free shipping above a set order value against a percentage discount and compare average order value and margin per order for each, not conversion alone. Keep a threshold only if conversion and profit per order both hold.
+  - Base the threshold on the order-value distribution (the median is less distorted by a few large orders than the mean), try a level slightly above it, and show the amount still missing in the cart so that buyers can reach it.
+  - Tiered discounts (a small discount above one spend level, a larger one above a higher level) work when the first level sits just above the current typical order, so the upgrade is reachable. Compare the cost of the discount or shipping offered with the extra margin on orders that reach the threshold.
+  - Instead of discounting the best seller, compare a free gift above a cart threshold, or a discount on slower products, by the cost of each per unit sold.
+  - A gift has high perceived value at low cost when the item is cheap to produce and ship and relevant to what is in the cart; generic gifts unrelated to the cart add clutter without raising purchases.
+- **Evidence**: practitioner (one merchant's suggestions and a discussion consensus, not measured here); platform-statement for the rule that the threshold sits near the typical order value and is kept only if conversion and profit hold. The right level depends on margin and shipping cost.
+- **Sources disagree:** this skill gives the threshold as slightly above the most frequent basket (7.6) and slightly above the average order value ([ch15](ch15-shop-pages-checkout-and-offer-audit.md) 15.12); this section adds the median. Decision rule: read the distribution (median, mean, mode), pick a level just above the typical order that still looks reachable, and test it.
+- **Risk**: A gift that devalues the brand, or offers unrelated to the cart. *Safe alternative*: a small, relevant item whose cost you have compared with the discount it replaces.
+- **Regulated topic** (promotional offers, gifts and price reductions, Italy/EU, snapshot 2026-12-04): verify the current text.
+
 ## Common Mistakes
 - Mandatory registration; final price only after the address.
 - Thin or manufacturer-copied product text.

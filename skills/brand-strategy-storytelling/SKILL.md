@@ -1,6 +1,6 @@
 ---
 name: brand-strategy-storytelling
-description: "Brand strategy, positioning and storytelling: what a brand is and how to measure it, client discovery, positioning statements and niche choice, brand frameworks (value proposition, mission, prism, archetypes, equity, architecture), voice and messaging, distinctive assets and guidelines, story arcs and story jobs, personal brand, employer brand, audience trust, case studies and portfolios, copy that sells, brand audits, provable claims and naming. Use whenever someone asks to position a brand, person or small studio, write a brand story, positioning statement, value proposition or tagline, set a voice or guideline, audit a brand or its consistency, check a sustainability or origin claim, review landing-page copy, or explain why a brand feels generic. Not for pricing, visual identity, ad concepts, platform mechanics or email craft, which it hands off."
+description: "Brand strategy, positioning and storytelling: what a brand is and how to measure it, client discovery, positioning statements and niche choice, brand frameworks (value proposition, mission, prism, archetypes, equity, architecture), voice and messaging, distinctive assets and guidelines, story arcs and story jobs, personal brand, employer brand, audience trust, case studies and portfolios, copy that sells, brand audits, provable claims and naming, stable messaging core, local claims, AI-assisted names. Use whenever someone asks to position a brand, person or small studio, write a brand story, positioning statement, value proposition or tagline, set a voice or guideline, audit a brand or its consistency, check a sustainability or origin claim, review landing-page copy, or explain why a brand feels generic. Not for pricing, visual identity, ad concepts, platform mechanics or email craft, which it hands off."
 allowed-tools:
   - Read
   - Grep
@@ -8,7 +8,7 @@ argument-hint: [task, topic, or chapter number — e.g. "positioning statement",
 ---
 
 # Brand Strategy & Storytelling
-**Chapters**: 18 | **Corpus**: theoretical notes on branding, positioning, personal branding, storytelling and copywriting, distilled and de-duplicated | **Generated**: 2026-11-06 | **Extended**: 2026-12-04
+**Chapters**: 19 | **Corpus**: theoretical notes on branding, positioning, personal branding, storytelling and copywriting, distilled and de-duplicated | **Generated**: 2026-11-06 | **Extended**: 2026-12-04
 
 This skill holds only what the neighbouring skills do not already teach, or teach less deeply. Where a neighbour owns the topic, this file points to it instead of repeating it.
 
@@ -58,6 +58,7 @@ The brand strategist **decides what the brand stands for, to whom, and how it sa
 | Auditing an existing brand, identity versus image, brand manual size, personality and values, purpose versus mission, brand community | [ch16](chapters/ch16-brand-audit-identity-image-purpose-and-community.md) |
 | Finding a voice from real texts, anti-tone words, forced-tone test, voice package, tone into visual criteria, blind check | [ch17](chapters/ch17-voice-packages-tone-tests-and-visual-translation.md) |
 | Testing perceived positioning, premium earned, value proposition method, freelancer promise, brand versus personal brand sentence | [ch18](chapters/ch18-positioning-in-practice-value-proposition-and-personal-brand-sentence.md) |
+| Stable core under changing messages, champion versus objection materials, local USP, AI-generated names and slogans, values seen by candidates, purpose first | [ch19](chapters/ch19-stable-core-local-claims-ai-names-and-purpose-first.md) |
 | Scoring a draft story, headline or claim quickly | cheatsheet, then the matching chapter checklist |
 
 ## Core Principles
@@ -96,6 +97,7 @@ The brand strategist **decides what the brand stands for, to whom, and how it sa
 | [ch16](chapters/ch16-brand-audit-identity-image-purpose-and-community.md) | Brand Audit, Identity versus Image, Purpose and Community | Identity versus image, three-coherence audit, decision chain, personality from behaviour, purpose-mission-vision split, community |
 | [ch17](chapters/ch17-voice-packages-tone-tests-and-visual-translation.md) | Voice Packages, Tone Tests and Visual Translation | Voice-tone-style layers, real-text voice, anti-tone words, four-tone aloud test, voice package, payoff, blind check |
 | [ch18](chapters/ch18-positioning-in-practice-value-proposition-and-personal-brand-sentence.md) | Positioning in Practice and Value Proposition Method | Perceived-difference test, product-message-brand consistency, premium earned, value proposition steps, personal brand sentence |
+| [ch19](chapters/ch19-stable-core-local-claims-ai-names-and-purpose-first.md) | Stable Core, Local Claims, AI-Assisted Names and Purpose First | Three-question core, champion versus objection materials, local substitution test, generate-then-screen names, values walked through, purpose-first (contested) |
 
 Personal-brand additions (uniqueness, boundaries, honest self-promotion, one-person fragility) are the last section of ch06.
 

@@ -1,6 +1,6 @@
 ---
 name: seo-practice
-description: "Practical classic SEO method for sites, shops, small businesses and client projects: search intent and keyword research, prioritising keywords by business value and realistic difficulty, content and on-page work, site structure and internal links, large sites and catalogues (templates, facets, pagination), technical SEO, indexing controls and status codes, launch and migration hygiene, language versions, link building with safer alternatives to risky tactics, measurement, audits, diagnosis of drops and updates, client reporting, assistant-supported workflows with evidence and human approval, and a list of errors, myths and penalty risks. Use when the user plans, audits, writes for, diagnoses or reports on organic search, picks keywords, fixes indexing, builds links or reviews an SEO vendor's proposal. Labels evidence levels; no legal advice, no ranking promises. Map and listing work, AI-answer visibility, tracking setup, paid search and social search go to neighbour skills."
+description: "Practical classic SEO method for sites, shops, small businesses and client projects: search intent and keyword research, prioritising keywords by business value and realistic difficulty, content and on-page work, site structure and internal links, large sites and catalogues (templates, facets, pagination), technical SEO, indexing controls and status codes, launch and migration hygiene, language versions, link building with safer alternatives to risky tactics, measurement, audits, diagnosis of drops and updates, client reporting, roadmap, assistant-supported workflows with evidence and human approval, and a list of errors, myths and penalty risks. Use when the user plans, audits, writes for, diagnoses or reports on organic search, picks keywords, fixes indexing, builds links or reviews an SEO vendor's proposal. Labels evidence levels; no legal advice, no ranking promises. Map and listing work, AI-answer visibility, tracking setup, paid search and social search go to neighbour skills."
 allowed-tools:
   - Read
   - Grep
@@ -8,7 +8,7 @@ argument-hint: [site, goal, topic, or chapter number]
 ---
 
 # SEO Practice
-**Chapters**: 15 | **Corpus**: practitioner notes, platform statements | **Generated**: 2026-11-30 | **Extended**: 2026-12-04
+**Chapters**: 16 | **Corpus**: practitioner notes, platform statements | **Generated**: 2026-11-30 | **Extended**: 2026-12-04
 
 ## Role and Boundaries
 
@@ -58,6 +58,7 @@ Diagnose first: what the business sells, who searches for it and where, what exi
 | Launch, rebuild, downtime, address changes, language versions, speed and markup monitoring | ch12 | ch05, ch11 |
 | Topic plan, volumes read honestly, long-tail kinds, clusters, programmatic pages, local keywords | ch14 | ch01, ch02, ch04 |
 | Titles, descriptions, headings, alt text, quality questions, page lifecycle | ch15 | ch03 |
+| Return on organic traffic, funnel stages, roadmap, impact vs effort, report structure | ch16 | ch07, ch13 |
 | AI answers and citations | `geo-ai-visibility` | ch05 section 5.7 |
 | Quick lookup | [cheatsheet.md](cheatsheet.md), [glossary.md](glossary.md) | |
 
@@ -93,8 +94,9 @@ Diagnose first: what the business sells, who searches for it and where, what exi
 | [ch13](chapters/ch13-how-search-works-and-what-to-expect.md) | How Search Works and What to Expect | three levels of SEO, goals and baseline, phasing, organic vs paid, ranking-factor lists, entities and natural language, results page per query |
 | [ch14](chapters/ch14-topics-keywords-and-page-roles.md) | Topics, Keywords and Page Roles | topics before keywords, volumes as orders of magnitude, three kinds of long-tail, overlap clustering, competitor comparison, local keywords, programmatic pages |
 | [ch15](chapters/ch15-page-elements-quality-and-content-lifecycle.md) | Page Elements, Quality and the Content Lifecycle | starter elements, answer-first copy, quality questions, scaled content, lifecycle stages, topic-to-page flow |
+| [ch16](chapters/ch16-strategy-funnel-roadmap-and-return.md) | Strategy, Funnel Stages, Roadmap and Return | return on organic traffic, funnel stage per cluster, three-speed roadmap, impact against effort, report structure, four skill areas |
 
-Chapters 1-8 also gained later sections: ch01 1.8-1.13 (result-page steps, autocomplete, trend tools, seed groups, brand vs non-brand, question boxes); ch02 2.8-2.11 (SEO competitors, platforms, expansion order, check what exists); ch03 3.9-3.13 (experience and information gain, freshness, titles and snippets, brief, on-page list); ch04 4.8-4.9; ch05 5.10-5.16; ch06 6.8-6.12 (6.12: link experiments, authority scores, register of paid links); ch07 7.10-7.13; ch08 8.5.
+Chapters 1-8 also gained later sections: ch01 1.8-1.13 (result-page steps, autocomplete, trend tools, seed groups, brand vs non-brand, question boxes); ch02 2.8-2.11 (SEO competitors, platforms, expansion order, check what exists); ch03 3.9-3.13 (experience and information gain, freshness, titles and snippets, brief, on-page list); ch04 4.8-4.9; ch05 5.10-5.16; ch06 6.8-6.12 (6.12: link experiments, authority scores, register of paid links); ch07 7.10-7.13; ch08 8.5. Also extended: ch03 3.14 (editorial audit sheet, one pillar per quarter), ch10 10.12 (flat product addresses, category pages, product markup), ch12 12.10 (native tools before an app).
 
 ## Topic Index
 
@@ -127,6 +129,7 @@ Chapters 1-8 also gained later sections: ch01 1.8-1.13 (result-page steps, autoc
 - **What SEO is, expectations, organic vs paid, market share, ranking-factor lists, entities, feeds** -> ch13
 - **Topics before keywords, volume bands, long-tail kinds, clusters by overlap, local keywords, programmatic pages** -> ch14
 - **Title, description, headings, alt text, quality questions, scaled content, lifecycle** -> ch15
+- **Return on organic traffic, funnel stage per cluster, roadmap, impact vs effort, report structure** -> ch16
 
 ## Related Skills
 

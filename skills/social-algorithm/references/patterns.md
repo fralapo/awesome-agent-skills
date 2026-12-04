@@ -1,6 +1,6 @@
 # Patterns
 
-Operational techniques extracted from the 7 sections.
+Operational techniques extracted from the 34 chapters.
 
 ## 1. The 4 Elements of Indirect Selling
 **When to use**: every piece of content has to touch at least 1-2 of these
@@ -508,3 +508,118 @@ With both in place the CTA is optional; people reach the link and act unprompted
 **When**: turning public comments or mentions into decisions
 **How**: collect and clean; group by theme with a model, count, quote three per theme, separate complaints, requests and customer language; re-read every group by hand and compare a sample with originals; treat sentiment labels as a first sort
 **Trade-off**: grouping merges distinct complaints; check personal-data rules (Ch 27)
+
+## 72. Promise-and-Proof Post Check
+**When**: a professional-network post headline promises an action and a result
+**How**: write the headline as an action with a measurable outcome; give three steps and one real case or number; close with a question about the reader's own experience; if the body has no case, change the headline, not the other way round
+**Trade-off**: a proven promise needs real material and takes longer to write (Ch 28)
+
+## 73. Position Share, Few Tags, New-Hook Republish
+**When**: sharing others' content, tagging people or bringing back an old post
+**How**: reshare with one sentence on what it says plus your own position and credit; one to three tags, each with a one-line reason; republish a best performer only with a new hook, example or data and months of gap
+**Trade-off**: rewriting and commenting cost more than passing things along (Ch 28)
+
+## 74. First-Hours Reply Routine
+**When**: a post is published and you want to read its early reaction
+**How**: be present early to answer comments with a specific detail, a fact or a question; keep replying for a day or two; review after about a week; ask for reactions only through a concrete question, never "comment yes" or engagement groups
+**Trade-off**: early presence ties up a slot of the day; the window is a convention, not a platform fact (Ch 28)
+
+## 75. Calm Backlash Response
+**When**: criticism, trolling or a public backlash
+**How**: answer substantive criticism once with a fact and admit real errors; ignore insults; report harassment and keep screenshots; in a backlash rate severity one to five, pause scheduled posts, post a short holding reply, apologise for real errors and do not delete everything
+**Trade-off**: public answers give the criticism visibility; legal matters go to a lawyer (Ch 28)
+
+## 76. Account Classification Check
+**When**: a new short-video account does not reach the right people
+**How**: one main theme with two or three sub-themes; the same key terms in speech, on-screen text and caption; keep your own viewing on the same topic; check that the feed of a work account suggests your sector; only matching hashtags; no reposts, watermarks or quota filler
+**Trade-off**: a narrow topic limits range; no threshold or weight is published (Ch 29)
+
+## 77. Series Launch Plan
+**When**: turning views into followers on a short-video account
+**How**: tie the series to a pillar; plan about six episodes before launch (episodic, serial or hybrid); recognisable cover and numbering; end with a specific invitation to follow; produce in batches; evaluate after two or three episodes
+**Trade-off**: a rigid format lowers cost and can bore the audience (Ch 29)
+
+## 78. Trend Four-Check
+**When**: a trend or sound looks tempting
+**How**: ask whether it is safe for the brand, consistent with the voice, personalisable and still current; if any answer is no, skip it; translate the topic into your own field; keep a dated list with an estimated end and a short approval step
+**Trade-off**: skipping trends gives up early reach (Ch 29, Ch 34)
+
+## 79. Spike Mechanism Review
+**When**: one video suddenly performs far above the account's norm
+**How**: judge over 30 to 90 days; read the retention curve; list likely drivers (hook, format, topic, length, shares, source); repeat the mechanism while changing one variable; check who the spike attracted; keep the usual cadence
+**Trade-off**: long windows delay decisions; small accounts give unreadable curves (Ch 29, Ch 33)
+
+## 80. Account Type and Revenue Route Map
+**When**: choosing an account type or planning creator income
+**How**: write what the account must do; compare account types in the app and test on a spare profile; map each revenue route (programme, live gifts, affiliate, brand deals) with its own eligibility and payout; plan with a range and the multi-month average, never a per-view rate
+**Trade-off**: a test profile starts with no audience (Ch 30)
+
+## 81. Recurring Live Appointment
+**When**: using live sessions for community
+**How**: fixed weekly slot announced a few days ahead; one recurring format; questions collected in advance; one or two moderators; filters and pinned comments before starting; nothing personal in frame; compare new followers per session
+**Trade-off**: a fixed slot ties up the host; gifts are volatile upside, not budget (Ch 30)
+
+## 82. Attention Capacity Check
+**When**: a post may spike or a face is about to carry a product
+**How**: before publishing decide where traffic goes, what is sold and how much stock or capacity exists; keep person and product coherent; build one channel you control; decide whether you sell your own products or work with creators
+**Trade-off**: preparing capacity slows the first launch (Ch 30)
+
+## 83. One Role per Platform and a Lean Calendar
+**When**: too many channels or a calendar that goes stale
+**How**: give each platform one job (discover, converse, serve); start with one or two channels and add a third after a quarter; track only calendar fields the team will update; checklist before publishing (objective, first second, copy, identity, call to action, facts)
+**Trade-off**: one role leaves some segments uncovered (Ch 31)
+
+## 84. Reactive Content Readiness
+**When**: an unexpected event invites a quick post
+**How**: before any event define who approves, how fast, which topics and tone; react only where the message fits the brand; keep one or two free slots a week; know when to stay silent
+**Trade-off**: preparation costs time with no guaranteed use (Ch 31)
+
+## 85. Messaging Window Flow
+**When**: a keyword comment triggers a direct message flow
+**How**: keep every message inside the window opened by the user's last action; approved labels only for their purpose; useful resource, short first message, short sequence to an offer; explicit opt-in; no follow condition
+**Trade-off**: opt-in lists grow slowly; verify current policy and consent rules (Ch 31)
+
+## 86. Profile Search-Surface Setup
+**When**: a profile should convert and be found
+**How**: headline names whom you help; summary in the client's words with an invitation; keyword in the name field, short username; recognisable photo tested at avatar size; banner with the lower-left clear; highlights by topic; a next step on every element; stranger test on the bio
+**Trade-off**: keywords read less like personality (Ch 32)
+
+## 87. Findable-Words Script
+**When**: writing a short video that should be found by search
+**How**: write the script in customers' words and read it aloud; key terms spoken, on screen and in the caption itself; check the automatic captions; a few specific tags; reuse search terms from analytics
+**Trade-off**: keyword-heavy captions can read flat (Ch 32)
+
+## 88. Post Hypothesis Log
+**When**: every post
+**How**: write the hypothesis before publishing; wait about 24 hours; log title, platform, date, opening and result; change one variable at a time; test versions on non-followers where possible
+**Trade-off**: one variable at a time is slow (Ch 33)
+
+## 89. Recipient Card
+**When**: before filming or writing a piece
+**How**: complete "this is for [person] who is [situation] and wants [result]"; one-line card with audience, promise, memorable moment, action and metric; if it cannot be filled in a minute, the piece is not ready
+**Trade-off**: an extra step for quick reactive clips (Ch 33)
+
+## 90. Ten People and a Comment List
+**When**: starting a channel with almost no audience
+**How**: send content to ten real people from the target and ask for a reply; list fifteen to twenty accounts the target follows and comment with added value; one specific comment per post; check which profile visits follow
+**Trade-off**: slow and uncertain; generic comments look like spam (Ch 33)
+
+## 91. Volume-to-Quality Switch
+**When**: running an early volume phase
+**How**: decide in writing the number of pieces after which you compare by topic, format, hook and length; then reduce cadence and deepen what drew attention or contacts, without stopping
+**Trade-off**: the switch can come too early or too late (Ch 33)
+
+## 92. Format Four-Check
+**When**: deciding whether a short-video format is worth keeping
+**How**: recognisable in two seconds, repeatable twenty times, valuable to the target, distinctive; explain it in one sentence; script three episodes in ten minutes; test five to ten videos, then change one variable at a time
+**Trade-off**: can reject a format that needed time to find its voice (Ch 34, Ch 21)
+
+## 93. Shop Purchase-Path Content Map
+**When**: an online shop uses social content
+**How**: one content type per step (discovery video, consideration carousel, customer proof, time-limited offer); every call to action to the specific product page matching the video; clear delivery terms; measure orders, not views
+**Trade-off**: tuning product pages costs shop work (Ch 34)
+
+## 94. Honest Vote
+**When**: asking the community to choose
+**How**: offer two or three real options, announce the result as the community's decision, credit contributors with permission, honour the vote
+**Trade-off**: honouring votes limits control of the outcome (Ch 34)

@@ -166,5 +166,21 @@ How to separate what a platform credits from what advertising caused. The chapte
 
 **Does not hold when.** There is too little history, spend or variation in spend for a model to separate effects (new product, flat budget).
 
+## 7.10 Inputs of a mix model and generalising tested lift
+
+**Principle.** A mix model needs a sales series as the outcome and explanatory variables, and each channel carries its own carryover and saturation curve; randomised tests on a sample of tactics can train a second model that carries measured lift to campaigns never tested, provided its predictions are checked.
+
+**How it works.** Inputs: the outcome series (sales over time); spend per channel; promotions, price and distribution; external factors such as season. Two transformations shape each channel effect: adstock (the lingering effect of past advertising) and saturation (diminishing returns), usually one curve per channel (7.9). For generalisation, run randomised experiments on a sample of tactics, fit a model that predicts lift from campaign features, then compare its predictions with new tests.
+
+**Moves.**
+- Build the input set from these elements before fitting and confirm each channel has its own two curves.
+- Treat the lift-prediction model as a hypothesis until new tests confirm it; do not use it for untested campaigns before that.
+
+**Evidence.** general (inputs and transformations); the generalisation method comes from a secondary reference, not verified in a primary source, and needs validation.
+
+**Trade-off.** More inputs fit history better and need more data to stay stable.
+
+**Does not hold when.** There is too little history or variation in spend (7.9), or tested tactics differ too much from untested ones.
+
 ## Handoffs
 - Signals feeding the platform: chapter 6. Reconciliation: chapter 2.9. Paid-media economics: chapter 8; `paid-media-management`, `conversion-and-paid-growth`.

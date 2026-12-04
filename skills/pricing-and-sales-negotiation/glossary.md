@@ -85,3 +85,10 @@
 **Value proposition positions** — more for less, same for less, more for the same, more for more (ch20)
 **What versus how** — sharing outcomes and keeping the detailed method until scope and fee are agreed (ch19)
 **Win rate** — won deals divided by opportunities (ch23)
+
+**Demand-based service** — service sold per irregular request, with constant availability and swinging income (ch11)
+**Discounted first job** — a low-fee first engagement limited in time and scope, in writing, for this job only (ch12)
+**Entry offer** — quick, low-priced smaller product, such as an audit, built to earn trust (ch11)
+**Named lighter offer** — separate offer with its own name and smaller scope for a lower budget, instead of cutting the main price (ch21)
+**Offer sentence** — I help [client type] achieve [result] with [deliverable] in [time]; included, excluded (ch11)
+**Success criteria** — what counts as done and as worked, written beside the expected results in a proposal (ch07)

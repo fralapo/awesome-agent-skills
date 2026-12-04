@@ -44,3 +44,7 @@
 - **Slate (clapperboard)**: board and clap that aligns sound and picture and labels the take; a tail slate is filmed at the end.
 - **Whip pan**: a fast pan whose blur hides a cut when both clips move alike.
 - **Window (power window)**: a soft-edged geometric shape isolating part of the frame for a correction.
+- **Characters per second (subtitles)**: reading-speed limit of a subtitle line; one platform guide states up to 20 for adults in English (chapter 4.9).
+- **Opening sound**: a short recognisable sound or spoken line that starts every episode of a show (chapter 13).
+- **Register (show)**: the chosen formal or informal form of address, kept the same across episodes (chapter 13).
+- **Show glossary**: a short list of the show's name, audience name, part names and pronunciations (chapter 13).

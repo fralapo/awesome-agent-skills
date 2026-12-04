@@ -73,4 +73,8 @@ Audio, then light, then image. Phone, microphone, soft light, tripod. Buy only t
 - Mix: dialogue, music, effects, final; room tone fills pauses; listen on phone and cheap headphones; listen to the exported file.
 - Documentary: question plus one person or place; interviews first, then B-roll with purpose. Derive other formats from the main edit.
 - Export once with the destination preset at the capture frame rate; watch the whole file; re-check the platform guide.
+- Subtitles: one platform's English guide states about 42 characters per line, two lines, up to 20 characters per second; break after punctuation, never split article from noun or first name from surname; adapt to Italian; second person proofreads [ch04.9].
+- Upload starting values from one platform page: MP4, H.264 High, 4:2:0, AAC 48 kHz, frame rate as footage; bitrate figures vary by guide and date, so compare with the current guide [ch04.10].
+- Series identity: opening sound short (five to fifteen seconds) and tested on repetition; check the music licence; keep a glossary of show name, audience name, part names, pronunciation, and one register [ch13].
+- Craft product video: opening, process detail with B-roll, finished product and brand; note the wide-to-detail shot ratio of references [ch13].
 - Short vertical: format over three to five videos before a series; hook types: promise, question, result, image, conflict; text guides, explains without sound, carries keywords; proofread auto captions; tool by repetition and shelf life; run the readiness check with sound off.

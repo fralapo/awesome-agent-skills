@@ -1,6 +1,11 @@
 # Glossary: YouTube Channel Growth
 
 - **Affiliate link**: a tracked link that pays the owner a commission on a sale; must be disclosed (ch07).
+- **Brief (per piece)**: a short note with audience, call to action, deadline and one indicator for one piece (ch05.8).
+- **Evergreen content**: a piece on a lasting question that keeps producing views or sales over years (ch12.6).
+- **Entry requirement (income)**: the audience or eligibility condition a source needs before it opens; changes by dated announcement (ch12.2).
+- **Public/member split**: what stays open for discovery versus what is given to paying members (ch12.7).
+- **Starting ceiling**: the limit that the size of a topic's audience puts on a new channel (ch01.6).
 - **Audience stage (awareness)**: how much a viewer knows of the problem and the solution; early-stage pieces attract, late-stage pieces convert (ch07).
 - **B-roll**: supporting footage laid over the spoken track (ch05).
 - **Batching**: doing one kind of task for several pieces in one session (ch05).

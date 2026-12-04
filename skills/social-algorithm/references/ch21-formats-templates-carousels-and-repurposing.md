@@ -35,8 +35,9 @@ Production capacity is the scarce resource of almost every account. Three ideas 
 - **Does not hold when**: your niche is very small and the sample of comparable videos is too thin to read a structure.
 
 ## 5. Ideas From a Method, Not From Inspiration
-- **Principle**: ideas come from a repeatable flow: thematic pillars, then micro-themes, then formats (Ch 19). Everyday life is raw material for short video, but a whole day is not a video: a single moment that is useful or curious to a stranger is.
-- **Moves**: for a week, keep a list of five things: a question you were asked, a mistake, a discovery, work in progress, a sentence you heard. Collect without filtering, then filter by who the recipient is. If you cannot say in one sentence why a stranger would care, the idea is not yet a video. Content that invites participation (questions in captions, polls, Q&A, customer content) usually works better than pure broadcasting.- **Evidence**: practitioner (no measured effect).
+- **Principle**: ideas come from a repeatable flow, set out in Ch 26 section 2 (collect, filter, develop, package) and fed by pillars, micro-themes and formats (Ch 19). Everyday life is raw material for short video, but a whole day is not a video: a single moment that is useful or curious to a stranger is.
+- **Moves**: for a week, keep a list of five things: a question you were asked, a mistake, a discovery, work in progress, a sentence you heard. Collect without filtering, then filter by who the recipient is. If you cannot say in one sentence why a stranger would care, the idea is not yet a video. Content that invites participation (questions in captions, polls, Q&A, customer content) usually works better than pure broadcasting.
+- **Evidence**: practitioner (no measured effect).
 - **Trade-off**: filtering by stranger-relevance discards personal moments that may serve loyalty rather than reach.
 - **Does not hold when**: the audience is a closed community that wants the inside view.
 

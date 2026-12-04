@@ -1,12 +1,12 @@
 ---
 name: lead-generation-and-crm
-description: "Practical theory for finding, qualifying and managing leads: ideal customer profile and segments, qualification scorecards and lead scoring, lead forms, lead magnets, quizzes and application or demo funnels, paid lead campaigns and feeding CRM outcomes back to ad platforms, response speed, outbound prospecting and its platform and deliverability limits, referrals and partnerships, pipeline stages and CRM design and hygiene, automation of follow-up and nurturing, list health, messaging channels, AI assistants working on CRM records, and data-protection basics for lead data (dated Italy/EU snapshot). Use when the user plans a lead flow, designs or fixes a CRM or pipeline, qualifies or scores leads, automates follow-up, or asks whether a contact practice is safe. Scope note: pricing and negotiation go to pricing-and-sales-negotiation, page conversion and paid return to conversion-and-paid-growth, solo service offers to client-acquisition-and-service-offers; no legal advice."
+description: "Practical theory for finding, qualifying and managing leads: ideal customer profile and segments, qualification scorecards and lead scoring, lead forms, lead magnets, quizzes and application or demo funnels, paid lead campaigns and feeding CRM outcomes back to ad platforms, response speed, outbound prospecting and its platform and deliverability limits, referrals and partnerships, pipeline stages and CRM design, playbooks and hygiene, automation of follow-up and nurturing, list health, messaging channels, AI assistants working on CRM records, and data-protection basics for lead data (dated Italy/EU snapshot). Use when the user plans a lead flow, designs or fixes a CRM or pipeline, qualifies or scores leads, automates follow-up, or asks whether a contact practice is safe. Scope note: pricing and negotiation go to pricing-and-sales-negotiation, page conversion and paid return to conversion-and-paid-growth, solo service offers to client-acquisition-and-service-offers; no legal advice."
 allowed-tools: Read
 argument-hint: [lead source, funnel step, CRM problem, outreach plan, or chapter number]
 ---
 
 # Lead Generation and CRM
-**Chapters**: 10 (parts 1 and 2 written) | **Corpus**: practitioner notes, platform statements and general practice on lead capture, outbound, pipelines, CRM and follow-up automation | **Generated**: 2026-12-04
+**Chapters**: 12 (parts 1 to 3 written) | **Corpus**: practitioner notes, platform statements and general practice on lead capture, outbound, pipelines, CRM and follow-up automation | **Generated**: 2026-12-04
 
 ## Role and Boundaries
 
@@ -47,6 +47,8 @@ Diagnose first: B2B or consumer, deal size, sales cycle length, who owns follow-
 | Consent, opt-out, scraping, data protection | [ch08](chapters/ch08-data-protection-and-consent-basics.md) | ch02, ch04 |
 | CRM set-up, migration, integrations, tool audit | [ch09](chapters/ch09-crm-implementation-migration-and-stack-governance.md) | ch06 |
 | Flow layout, frequency, RFM, first-party data cycle, bots and callbacks | [ch10](chapters/ch10-automation-patterns-segments-and-first-party-data.md) | ch07, ch08 |
+| CRM strategy, sales playbook, RevOps, handoffs | [ch11](chapters/ch11-crm-strategy-playbook-and-revenue-operations.md) | ch06, ch09 |
+| Channel choice, sequence design, warm calls | [ch12](chapters/ch12-outbound-sequence-design-and-channel-choice.md) | ch04, ch08 |
 | Quick rules | [cheatsheet](cheatsheet.md) | glossary |
 
 ## The Core Principles
@@ -76,6 +78,8 @@ Diagnose first: B2B or consumer, deal size, sales cycle length, who owns follow-
 | 08 | [Data Protection and Consent Basics](chapters/ch08-data-protection-and-consent-basics.md) | Minimisation, consent proof, opt-out, messaging and calls, scraping, tracking, pointers along the lead path |
 | 09 | [CRM Implementation, Migration and Stack Governance](chapters/ch09-crm-implementation-migration-and-stack-governance.md) | Account/contact structure, minimal start, stages and closing, data migration, integrations, customisation owners, tool audit |
 | 10 | [Automation Patterns, Segments and First-Party Data](chapters/ch10-automation-patterns-segments-and-first-party-data.md) | Flow layout and shadow runs, frequency caps, sending setup, segment lines, RFM, preferences as data, incrementality, messaging tiers, callbacks |
+| 11 | [CRM Strategy, Sales Playbook and Revenue Operations](chapters/ch11-crm-strategy-playbook-and-revenue-operations.md) | Four-line CRM strategy, integrate-segment-automate order, playbook, lost-deal material, RevOps axes, handoff service levels, shared credit for product-qualified leads |
+| 12 | [Outbound Sequence Design and Channel Choice](chapters/ch12-outbound-sequence-design-and-channel-choice.md) | Channel per segment, sequence exits, channel and trigger classes, warm call, five-point review |
 
 ## Topic Index
 
@@ -89,6 +93,7 @@ Diagnose first: B2B or consumer, deal size, sales cycle length, who owns follow-
 - **Decision roles, discard reasons**: ch01 (1.8), ch09 (9.1, 9.3). **Calls-funnel qualification**: ch02 (2.9). **Raw lead check, offline sales, stage values**: ch03 (3.8, 3.9).
 - **Outbound numbers and stage diagnosis**: ch04 (4.10, 4.11). **Referral guardrails**: ch05 (5.7).
 - **CRM migration, integrations, tool audit**: ch09 (9.4, 9.5, 9.7). **Flow testing, frequency, RFM, incrementality, callbacks**: ch10.
+- **CRM strategy lines, data-then-segments-then-automation order, playbook, RevOps, handoff service levels**: ch11. **Sequence exits, channel and trigger, warm call, sequence review**: ch12. **Measuring the CRM-to-ads link**: ch03 (3.11).
 
 ## Related Skills
 

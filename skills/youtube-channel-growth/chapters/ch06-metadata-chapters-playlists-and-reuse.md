@@ -38,6 +38,12 @@ Pin a comment with one action (a question, a resource or an invitation); a viewe
 - Check licences for music, stock, templates, logos and clips before reuse; give credit where required; use client brand files only with permission; clips of third parties need rights, never "it is on the platform so it is free".
 - Record that you have the consent of people appearing and of clients whose cases, testimonials or data you show.
 
+## 6.7 Optimise for the query, not for view count (addition)
+- **Principle**: Search results are not a list of the most viewed pieces; a piece is found for the query a viewer types, and search only brings viewers if the piece keeps its promise (platform-statement).
+- **Moves**: Start from the real query. Use it naturally in the title and in the first lines of the description. Add chapters that describe sections, with keyword-rich titles. Use search suggestions and recurring comment questions as free research. Put the keyword at the start of the title, the important information at the start of the description, then links to your other pieces. Tags are a minor factor, useful for variants and misspellings.
+- **Sources disagree**: on title length. One industry guide suggests under sixty characters, another sixty to seventy, while ch03.2 gives a rule of thumb in words; the figures come from industry guides, not official documentation. Keep titles readable in full on your own phone and test. (Recorded in the conflicts file.)
+- **Evidence**: platform-statement for the query logic and the minor role of tags (re-check the wording); practitioner for lengths.
+
 ## Common Mistakes
 - Metadata written after upload as an afterthought; keyword stuffing.
 - Too many links, or no clear action.

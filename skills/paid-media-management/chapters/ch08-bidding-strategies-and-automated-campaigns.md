@@ -76,6 +76,14 @@ How to choose a bidding strategy by data volume, and how discovery-style and aut
 - **Does not hold when:** Volume is below thresholds; run controlled manual campaigns.
 - **Sources disagree:** Two practitioner experiences contradict each other and the platform documentation on how much spend to give automated campaigns; the share is one person's view, not a rule.
 
+## 8.10 Final-URL expansion
+- **Principle:** Final-URL expansion lets the platform send users to the most relevant page of your domain and generate headlines to match. You remain responsible for reviewing those pages and assets.
+- **How it works:** It is one of the switchable features described in 8.7 and 8.9; the settings and the list of generated asset types are dated platform defaults. Its effect can be read in a native experiment (ch13.4).
+- **Moves:** Start with the pages you care about and widen later, excluding pages such as login pages or pages covered by other campaigns. Check the generated assets before accepting them.
+- **Evidence:** platform-statement (dated).
+- **Trade-off:** Reach and less manual work against control of where traffic lands.
+- **Does not hold when:** The site has few pages or tracking templates break on dynamic pages (8.7).
+
 ## Checklist
 1. Strategy matches the conversion history and volume.
 2. Value basis declared; target recalibrated if it changes.

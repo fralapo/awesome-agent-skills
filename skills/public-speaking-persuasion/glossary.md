@@ -58,7 +58,7 @@
 **Surface objection** — the stated complaint, which is rarely the actual decision driver (Ch10)
 **Unification move** — with a friendly audience, shifting the goal from persuading to deepening connection (Ch9)
 **Unit economics** — the concrete revenue made per unit/visitor/sale proving a business model works (Ch12)
-**Upward inflection** — a pitch rise at a sentence's end signaling doubt or a question (Ch6)
+**Upward inflection (uptalk)** — a pitch rise at a sentence's end signaling doubt or a question; on a statement it can sound like uncertainty, though some research describes it as a rapport tool (Ch6, Ch18)
 **Vague feedback trap** — generic praise that feels safe to give but provides zero usable information (Ch11)
 **Zooming in** — staying inside one physical moment of a story instead of summarizing a stretch of time (Ch2)
 
@@ -83,4 +83,4 @@ See [cheatsheet.md](cheatsheet.md) for the full cognitive-bias and logical-falla
 **Restating** — repeating a question in your own words to gain time and set the frame; not a way to avoid it (Ch19)
 **Schwa** — the neutral unstressed vowel that gives English its rhythm (Ch21)
 **Signpost** — a spoken marker ("later we will see...") that does the job of a heading for listeners who cannot go back (Ch19)
-**Uptalk** — a rising ending on a statement; can sound like doubt, though some research describes it as a rapport tool (Ch18)
+**Uptalk** — see Upward inflection (Ch6, Ch18)

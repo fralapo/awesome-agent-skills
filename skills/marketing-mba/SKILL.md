@@ -1,14 +1,14 @@
 ---
 name: marketing-mba
-description: "MBA-level marketing and startup knowledge base — segmentation, positioning, pricing, the 4Ps, value proposition design (Four U's, Three D's, MVS), business models, B2B sales pipeline, negotiation, pitching, founder frameworks, marketing-plan order and objective chains, funnel and channel roles, competitor grids, positioning statements, value curves, launch, promotion and event calendars, strategy documents, content strategy, offer ladders and retention, campaign concepts, go-to-market, market sizing, B2B accounts, funnel reading. Use when defining a value proposition, segmenting a market, setting pricing strategy, writing a marketing plan or content strategy, planning a launch or campaign, building a pitch deck, structuring a sales process, or reasoning through startup decisions. Scope: strategy and planning theory; page conversion and paid-ads execution go to conversion-and-paid-growth, platform ranking to social-algorithm, brand claims to brand-strategy-storytelling."
+description: "MBA-level marketing and startup knowledge base — segmentation, positioning, pricing, the 4Ps, value proposition design (Four U's, Three D's, MVS), business models, B2B sales pipeline, negotiation, pitching, founder frameworks, marketing-plan order and objective chains, funnel and channel roles, competitor grids, positioning statements, value curves, launch, promotion and event calendars, strategy documents, content strategy, offer ladders and retention, campaign concepts, go-to-market, market sizing, B2B accounts, funnel reading, brand metrics. Use when defining a value proposition, segmenting a market, setting pricing strategy, writing a marketing plan or content strategy, planning a launch or campaign, building a pitch deck, structuring a sales process, or reasoning through startup decisions. Scope: strategy and planning theory; page conversion and paid-ads execution go to conversion-and-paid-growth, platform ranking to social-algorithm, brand claims to brand-strategy-storytelling."
 allowed-tools:
   - Read
   - Grep
-argument-hint: [topic, framework name, or ch01-ch24]
+argument-hint: [topic, framework name, or ch01-ch25]
 ---
 
 # Marketing MBA — Theory & Startup Execution Knowledge Base
-**Chapters**: 24 | **Generated**: 2026-07-15 | **Extended**: 2026-12-04 (ch10-ch24)
+**Chapters**: 25 | **Generated**: 2026-07-15 | **Extended**: 2026-12-04 (ch10-ch25)
 
 ## How to Use This Skill
 - **No args** → read the Core Frameworks below
@@ -96,6 +96,9 @@ A funnel is a model, not behaviour: read one step at a time, largest loss first;
 ### Launch Formats and Readiness (Ch22), Social and Editorial Plans (Ch23), Uncertainty and Expansion (Ch24)
 Format follows audience (seed, internal, relaunch); deadlines must be real; ready = goal, metrics, channels, owners, offers, review date written. Editorial plan = strategy that also says no. Scenarios decide better, they do not predict; expand one market at a time and localise.
 
+### Brand Metrics, Buyer Choice and Extensions (Ch25)
+Judge awareness on attention and recall, not same-week sales; experiential reach comes from shared content; buyers weigh quality and reassurance, not only price; competitor engagement is attention, not return; a post-promotion dip needs a comparison; line extensions start from existing demand.
+
 ### Positioning Statement and Value Curve (Ch12)
 "For [target], [brand] is the [category] that [benefit], because [proof]"; swap in a competitor to test it. Eliminate, reduce, raise, create: a new profile must differ from rivals and fit in one sentence.
 
@@ -129,6 +132,7 @@ Format follows audience (seed, internal, relaunch); deadlines must be real; read
 | [ch22](references/ch22-launch-formats-phases-and-readiness.md) | Launch Formats, Phases & Readiness | Four launch questions, seed/internal/relaunch, audience prerequisite, phases, evergreen with real deadlines, partner launches, debrief, readiness checklist |
 | [ch23](references/ch23-social-strategy-and-editorial-plans.md) | Social Strategy & Editorial Plans | Objective and audience first, content as exchange, test loop, editorial plan contents, content cost vs objective, niche breadth |
 | [ch24](references/ch24-uncertainty-expansion-and-transfer.md) | Planning Under Uncertainty, Expansion & What Transfers | Scenario planning, localisation vs internationalisation, expand in sequence, contested 60:40 rule, cases that do not transfer, branded campaigns beyond visits |
+| [ch25](references/ch25-brand-metrics-buyer-choice-and-extensions.md) | Brand Metrics, Buyer Choice Signals & Extensions | Awareness measures, experiential marketing, decision shortcuts, reverse trial, competitor content chain, post-promotion dip, local ideal customer, first-party data, line extension |
 
 ## Topic Index
 
@@ -200,6 +204,10 @@ Format follows audience (seed, internal, relaunch); deadlines must be real; read
 - **Social strategy, editorial plan, content cost vs objective, niche breadth** → ch23
 - **Scenario planning, localisation, international expansion, contested budget split, cases that do not transfer** → ch24
 - **Retention campaign target sentence, journey exit condition, loyalty checklist, uplift targeting** → ch16
+- **Awareness and branding campaign measures, experiential marketing** → ch25 (see also ch14.6)
+- **Decision shortcuts, "best" versus "cheap", reverse trial** → ch25 (see also ch3, ch8)
+- **Competitor free-content chain, post-promotion dip, local ideal customer** → ch25
+- **People-based marketing, first-party and zero-party data, line extension** → ch25
 
 ## Supporting Files
 

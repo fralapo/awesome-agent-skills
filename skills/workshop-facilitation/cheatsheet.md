@@ -85,6 +85,9 @@ Icebreaker -> 45 s drawing demo -> stages -> empathy map (3 + 7 min) -> POV and 
 ## Ice-Breakers and Energisers
 My first job (name, first job, one lesson) · 45-second drawing of a neighbour · find something blue and touch it · guess who wrote which fun fact · short walk · high-five after milestones. Skip forced ice-breakers with senior leaders in high-stakes rooms.
 
+## Ideation Reasons and Framing (ch06 additions)
+Alone first (writing in silence), then share, combine and build on others' ideas, then vote; evaluation waits until the list is long enough to compare. Reasons: production blocking, conformity, fixation, illusion of productivity. "No criticism" is a facilitation habit, not a proven fact: give judgement its own announced phase. HMW: too narrow (points to one answer) widen, too broad narrow. Six hats: one mode at a time (blue process, white facts, yellow value, black risk, red user reaction, green alternatives); a discussion structure, not a quality check.
+
 ## Voting Quick Table
 Goal 1 dot (decider apart) · Questions 3 · Problems 2 · Solutions 6 · 10-for-10: 10 · Retro 8 · Experiments 3 · Concepts many/unlimited · Decider: no vote, or extra dots, or super vote (announce which).
 

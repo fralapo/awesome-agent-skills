@@ -19,7 +19,7 @@ Platforms follow a recurring life cycle, and each stage changes what a creator c
 - **Sustainable production**: a simple set-up that allows recording every day, a backup plan, and not confusing effort with result. The idea matters more than equipment; audio and light come before extra cameras.
 - **Luck can be enabled**: constant output creates the occasions in which luck can occur (the setter who keeps passing the ball).
 - **Format language differs per platform**: the same clip can perform very differently on separate short-form surfaces. On an interest-led platform the single piece counts more than the follower count and old pieces can be revived. For brands: native content, not an advertisement transplanted onto the platform.
-- **Narrated clip**: go to the point at once; the first seconds decide (a first 30 seconds is often cited); combine a hook (a challenge, an interesting person) with a place or topic; the format "I did this, here is the result" follows a hero-journey shape.
+- **Narrated clip**: go to the point at once; the first seconds decide (a first 30 seconds is often cited; Sources disagree: Ch 29 section 6 puts the hook within about the first three seconds, so open with the hook at once and use the 30 seconds for the promise); combine a hook (a challenge, an interesting person) with a place or topic; the format "I did this, here is the result" follows a hero-journey shape.
 
 ## 3. A Practitioner's Four Rules (hypotheses to test)
 1. **Daily publishing** as the default rhythm.

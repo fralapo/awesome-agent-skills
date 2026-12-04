@@ -63,6 +63,13 @@ Ch06 covers consent, rights and phased approval for avatars, voice and video. Th
 - **Moves**: Record the model name and version in the brief, note the maximum clip or output length it supports, and keep the model choice in **one configuration line** so it can be swapped without redoing the workflow.
 - **Evidence**: platform-statement (vendor documentation states that preview versions can be closed on a published date). Names, limits and availability are a snapshot of 2026-12-04: re-check.
 
+## 9.11 Prompt anatomy and style strength
+- **Principle**: A good image prompt names the subject, the medium, the style, the light, the colours and the texture. Early text-to-image models handle negation poorly, so describe what you want rather than what you do not want.
+- **Moves**: Start with a simple prompt as a baseline, then add one element at a time. Generate many simple variants before refining one.
+- **Style strength**: A style-strength setting trades fidelity to the text against the generator's own aesthetic: low values follow the prompt closely, high values look more stylised. For client work with a precise brief start low; raise it only to explore.
+- **Evidence**: general.
+- **Does not hold when**: Behaviour depends on the model and its version, and parameter names and ranges are version-specific. Re-test on the one you use and check its current documentation.
+
 ## Common Mistakes
 - Prompting before there is a concept.
 - Comparing methods on demo prompts.

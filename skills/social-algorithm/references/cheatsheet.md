@@ -22,7 +22,7 @@
 ## Bio That Converts — 3-4 Lines (~150 chars)
 | Line | Job | Rule of thumb |
 |------|-----|---------------|
-| 1 | Clarity + specificity | who+what+what's DIFFERENT, in target's words. **Kill "help"** → imperative / first-person verb / "They call me when…" / "You find me when…" |
+| 1 | Clarity + specificity | who+what+what's DIFFERENT, in target's words. **Kill "help"** (still name the audience, Ch 32) → imperative / first-person verb / "They call me when…" / "You find me when…" |
 | 2 | Differentiation | deepen L1, show *how* you impact them. No fillers, no uncertified method names. Distinctive clause = core of method |
 | 3 | Authority | case studies / years / client numbers (uncopyable). No case yet → drop it, be more specific above |
 | 4 (opt) | CTA | "write INFO in DM" (mass B2C) · book-now (short window) · "click" + arrow |
@@ -115,7 +115,7 @@ ROI = €_generated_from_the_channel / hours_invested
 
 ## Repost Strategy (Ch 7)
 - Feature launched **August 7, 2025**
-- **Repost within 3 hours** of the initial publication
+- **Repost within 3 hours** of the initial publication (practitioner hypothesis; no official window, Ch 28 section 7)
 - Publish at the time your audience is online (insights / analytics)
 - Repost = new post (not Story) to YOUR followers → bypasses topic-centric distribution
 - Influences distribution in the following hours (cascade effect)
@@ -338,9 +338,11 @@ ROI = €_generated_from_the_channel / hours_invested
 | Watch time high, shares low | Give a reason to send it to someone |
 | Posts reduced after reuse | Check watermark, resolution, sound, text weight, originality |
 | Comment prompts | Promise of the content in line one; never "comment to receive" when nothing is sent |
-| Search | Keywords in caption, bio and name; hashtags are a weak lever |
+| Search | Keywords in caption, bio and name; hashtags are a weak lever: few, specific, in the caption itself, count disputed so test it |
 | Format claims | Vendor correlations: test one format at a time on your own account |
 | Platform statements | Categories, never weights; re-check wording; third-party multipliers unverified |
+
+Platform statements added (Ch 20 section 10): skip is a negative signal; long videos not penalised; metric per platform; ignore "update" blogs.
 
 ## Format and Repurposing Checks (Ch 21)
 - Format test: could I make twenty videos with this recipe? Is the distinctive element noticed without explanation?
@@ -387,7 +389,6 @@ ROI = €_generated_from_the_channel / hours_invested
 - Comments add a figure, a counterexample or a question; never one line under many posts
 - Listening: keywords with variants, public posts only, sentiment is a first sort, re-read every theme by hand
 - Trend seen for about two weeks in one sector is a fad; test one that recurs across brands
-- Platform statements added (Ch 20 section 10): skip is a negative signal; long videos not penalised; metric per platform; ignore "update" blogs
 
 ## Professional Network Practice Checks (Ch 28)
 - Headline promises an action and a result; the body must hold a case, a number or steps
@@ -404,7 +405,6 @@ ROI = €_generated_from_the_channel / hours_invested
 | New account, no reach | Relevance not follower count; one clear topic; same key terms in speech, text and caption |
 | Reach outside the niche | Variety is inserted on purpose; not proof of account strength |
 | Video not recommended | Check eligibility, watermark, resolution, sound, duplicates, guidelines |
-| Hashtags | Few, relevant, in the caption; count is disputed: test it |
 | Hook fails | Long intro or unkept promise; deliver within the first seconds |
 | Ideas run dry | Audience questions, in-app search, close creators, one archive with the reason each works |
 | Trend | Four checks: safe, in voice, personalisable, current; keep a dated list |
@@ -433,7 +433,7 @@ ROI = €_generated_from_the_channel / hours_invested
 - Photo readable at thumbnail size, same on every channel; banner lower-left clear; highlights by topic, outdated sections removed
 - Bio slots: for whom, result, proof or personality, invitation; stranger test (what do I do, for whom?)
 - Keyword in the profile name, short username; first caption line works like a page title
-- Words a video is found by: spoken, on screen, in the caption itself, in the voiceover vocabulary of customers; check automatic captions; few specific hashtags
+- Words a video is found by: spoken, on screen, in the caption itself, in the voiceover vocabulary of customers; check automatic captions (hashtag rule: Ch 20 table)
 - Check the setting for indexing by outside search; business details complete and identical everywhere (verify the current text)
 
 ## Posts as Tests and Starting Small (Ch 33)
@@ -448,7 +448,7 @@ ROI = €_generated_from_the_channel / hours_invested
 - Batch: one filming day, one editing day, a log of title, platform, date, opening, result
 
 ## Format, Brand and Shop Checks (Ch 34, Ch 21 section 9, Ch 22 section 10)
-- Format checks: recognisable in two seconds, twenty videos from one recipe, value for the viewer, distinctive trait; three-episode script in ten minutes
+- Format checks: recognisable in two seconds, repeatable (twenty-videos test above, Ch 21), value for the viewer, distinctive trait; three-episode script in ten minutes
 - Format build: objective and metric, one-person target, promise in one sentence, structure, one distinctive element, test five to ten, then change one variable
 - Goal chooses metric: views and shares, comments and follows, clicks and orders
 - Brand short video: awareness, credibility, conversion; person to person voice; written permission for staff and customers on camera

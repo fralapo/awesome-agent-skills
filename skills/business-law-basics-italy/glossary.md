@@ -38,3 +38,18 @@
 **Term sheet** — a mostly non-binding list of economic and control terms of an investment (ch12)
 **TFR** — Italian severance pay accruing yearly and revalued by statutory formula (ch12)
 **URL passthrough** — carrying campaign information in links when analytics storage is denied (ch04)
+
+## Added terms (ch13, alphabetical)
+
+**Capitalisation table** — a table of who holds which shares and instruments, used to simulate rounds (ch13)
+**Cliff (vesting)** — a date before which nothing vests, after which a block vests (ch13)
+**Convertible note** — debt, usually with interest and a maturity date, that converts into shares in a later round (ch13)
+**Dilution** — the fall in existing holders' percentage when new shares or instruments are issued (ch13)
+**Non-participating preference** — a liquidation preference paying the greater of the preference or the pro-rata share (ch13)
+**Option pool** — shares reserved for employee options; pre-money or post-money timing shifts who bears the dilution (ch13)
+**Participating preference** — a liquidation preference paying the preference and then also the pro-rata share (ch13)
+**Post-money** — valuation after the investment: pre-money plus capital invested (ch13)
+**Preferred shares** — shares ranking ahead of common for dividends and liquidation, behind creditors (ch13)
+**Pre-money** — valuation before the investment (ch13)
+**Stock option** — a right to buy shares at a price fixed at grant, usually earned through vesting (ch13)
+**Vesting** — gradual earning of options or shares over time (ch13)

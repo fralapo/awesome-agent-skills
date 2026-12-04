@@ -17,7 +17,7 @@ Ch06 gives the five voice mechanics. This chapter adds the observable cues that 
 - **Moves**:
   - Mark the points to emphasise and place one deliberate pause after each key point. Do not fill a pause only because it feels long.
   - Vary pace and pitch on purpose; listen to a recording to hear whether the voice stays flat.
-  - A short pause (two to three seconds, practitioner advice) before answering a hard question gives time to think (ch19).
+  - A short pause (two to three seconds, three if in doubt; practitioner advice) before answering a hard question gives time to think (ch19).
   - Check the key sentences separately from their wording: when voice and words conflict, tone, rhythm and pauses often weigh more than the words.
 - **Evidence**: general and practitioner. Exact pause lengths and pace figures in popular summaries were not verified and are not used.
 - **Trade-off**: Long pauses in a live conversation can be read as the end of your turn, and on video as a dropped connection (see ch20).
@@ -28,6 +28,7 @@ Ch06 gives the five voice mechanics. This chapter adds the observable cues that 
 - **How it works**: Short fillers and connectors ("well, let me think") hold the floor while you plan; many in one sentence break the rhythm. One reported study found that one filler helped listeners anticipate the next words while another showed no clear effect; this is a single result, not a rule.
 - **Moves**: Do not try to remove every filler. Count them in a recording and act only when they cluster or crowd out the message. Replace clusters with a pause.
 - **Evidence**: general.
+- **Sources disagree**: some advice says to eliminate fillers (ch06, ch15) and some says they are fine (here, ch21.7). Decision rule: in prepared delivery (a talk, a formal statement) use a pause instead of a filler; in live conversation, and when thinking aloud in a second language, a short connector ("well, let me think") is acceptable. In both cases act only when fillers cluster.
 - **Trade-off**: Suppressing all fillers can make speech stilted.
 - **Does not hold when**: the speaker is delivering a formal statement; there, pauses are better than fillers.
 

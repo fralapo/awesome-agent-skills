@@ -56,6 +56,9 @@ Mechanism first: contest (chance, skill, judgment, speed) or operation (purchase
 ## Company and Employment (ch12)
 Four questions for the legal form: personal risk, investors, partners, compliance cost · simplified versus ordinary company model · startup status is conditional and time-limited · term sheet: valuation, preference, anti-dilution, vesting, pool, drag and tag · SAFE: cap, discount, no interest, no maturity · law, collective agreement and contract: contract improves, never worsens · written probation clause · written disconnection windows in remote-work agreements.
 
+## Equity Arithmetic and Funding (ch13)
+State pre-money or post-money first · post-money = pre-money + investment · share ceded = investment / post-money · dilution compounds: multiply remaining shares by (1 - new share) · option pool before the investment dilutes existing holders; compute both versions · SAFE is not debt (no interest, no maturity); note is debt · keep a table of every SAFE with cap and discount · preferred ranks ahead of common, behind creditors; participating versus non-participating changes the payout · vesting: gradual or cliff · compare term sheets in one table, not by valuation alone · less diluting sources first · incentive conditions are read in the current law · partnerships rarely fit venture funding · verify the current text.
+
 ## Sustainability and Origin (ch06, ch09)
 Climate commitments reach firms through EU and national law · map exposure to carbon trading and border adjustment · check delegated acts before promising an ecological product · double materiality · benefit corporation is a legal form, certification is voluntary · origin claim is a legal statement · green claims in consumer marketing: check the directive and its transposition.
 

@@ -89,6 +89,11 @@
 | Shadows | one direction and intensity per project, matching the light, tinted and soft |
 | AI images | add text and logos by hand; check hands and details at full size; real product photo as reference |
 | Pre-export | contrast, resolution, bleed, margins, 2-3 text sizes, few colours, format and weight |
+| Illustrated look | less detail, stronger outlines, fewer colours; smart filters, mask off faces, vary strength front to back; settings are starting points |
+| Watercolour look | painterly colour, outline in multiply, paper texture in multiply under it, textured-brush mask with irregular edge after the filters |
+| Safe area | test a draft upload on more than one phone; keep a generous bottom margin; do not memorise figures |
+| Brand kit | logo in colour, white and black (PNG and SVG); palette with roles; two fonts with styles; two or three templates; a generated image is not a brand system |
+| Design thinking (poster) | empathise (where, how long), define in one sentence, three sketched directions, rough drafts, test with a few viewers |
 
 ## Logo Types
 Lettermark (long names) · Wordmark (startups, short names) · Brandmark (language-free) · Combination (flexible) · Emblem (authority) · Mascot (personality, hard to keep timeless).

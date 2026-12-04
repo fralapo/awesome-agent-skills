@@ -113,6 +113,27 @@ Sources disagree on repeating the call to action: one suggests one goal per emai
 **Trade-off.** Reviewing others finds patterns and can push you toward imitation.
 **Does not hold when.** You have too little time to record two issues; read your own reader replies instead.
 
+## 6.11 Send timing: regularity over a magic hour
+**Principle.** No open source identifies a universal best day or hour to send, so any figure claiming one is unverified. Regularity matters more than a magic hour: mailbox providers recommend a steady sending rhythm and gradual volume growth, avoiding spikes.
+**How it works.** A steady rhythm builds a sending reputation and a reader habit; a hypothesis tied to the audience (for example professionals on a weekday morning, consumers in the evening or at weekends) gives a first slot to test.
+**Moves.** Start from that hypothesis, test one slot against another on the same list (6.4), and judge on clicks and conversions, not opens.
+**Evidence.** platform-statement (steady rhythm, gradual growth); opens are unreliable because some mailbox privacy features preload content.
+**Trade-off.** A fixed slot is easy to run and may miss segments with different habits; segment before changing slot.
+**Does not hold when.** The mail is tied to an event or a deadline; then time follows the event.
+
+## 6.12 Brand consistency: recognisable without the sender name
+**Principle.** Brand consistency in email is tested by whether a reader would recognise the brand without seeing the sender name. Voice should match the site and social channels, and stories about the product and how it is made should appear alongside promotions.
+**How it works.** Recognisable images, layout and tone carry identity; a strong visual identity with generic text is forgettable.
+**Moves.** Subscribe to the brand yourself, note what catches you in the first three emails, and translate two of those elements into your own project. Test the result: a short, concrete subject line should still be recognisable without the sender's name.
+**Evidence.** general; vendor claims about image speed or authentication uplift are unverified and not stated.
+**Does not hold when.** The brand is new and has no signature yet (4.7).
+
+## 6.13 A launch subject names the problem and the change
+**Principle.** The subject of a launch is the problem and the change the audience wants, not the product itself.
+**Moves.** Take the words users use in poll answers and write, in one sentence, the result they get in their own terms. If you cannot say what users would lose without the solution, the subject is weak.
+**Evidence.** practitioner heuristic, not a measured rule.
+**Does not hold when.** The product name is already the reason people open (a known brand or series).
+
 ## Checklist
 1. Receiver, action, reason now.
 2. Subject: key words first, a fact, a promise the body keeps.

@@ -41,7 +41,7 @@ When you ask about a topic not covered in Core Frameworks below, I will read the
 
 **Pitching leads with the problem, not the solution.** The **7 Elements of an Entrepreneurial Pitch**: Problem, Who, Product, Competition, Make Money, Resources, Capture Value — never open on Product. Climb the **4 Levels of Question** (Fact → Opinion → Impact → Change) to surface real motivation.
 
-**Client conversations are fit checks.** Frame a pitch or discovery call as "are we a good fit?" so the pressure shifts to the listener; ask first, answer later. Good questions are open, neutral, concise and single; use **PROACT** (Problem, Objective, Alternatives, Consequences, Trade-offs) to frame a problem. Pause about three seconds before replying, say so when you need time to think, and answer a question with a curious question. A 30-second intro runs Problem, Solution, Proof (ch12 additions).
+**Client conversations are fit checks.** Frame a pitch or discovery call as "are we a good fit?" so the pressure shifts to the listener; ask first, answer later. Good questions are open, neutral, concise and single; use **PROACT** (Problem, Objective, Alternatives, Consequences, Trade-offs) to frame a problem. Pause two to three seconds (three if in doubt) before replying, say so when you need time to think, and answer a question with a curious question. A 30-second intro runs Problem, Solution, Proof (ch12 additions).
 
 **Criticism is answered with a sequence, not a defence.** Pause, find common ground, concede the true part, move to a principle, show evidence (ch16). Give feedback privately, about behaviour, tied to the person's aspiration; learn the pressure patterns of influence as warning signs, not as tools.
 
@@ -79,7 +79,7 @@ When you ask about a topic not covered in Core Frameworks below, I will read the
 | [ch18](chapters/ch18-delivery-cues-pace-pauses-and-closing.md) | Delivery Cues: Pace, Pauses, Fillers, Gaze, Slips and the Close | Pause use, filler counting, rising endings, gaze, pratfall effect, closing sequence, delivery myths |
 | [ch19](chapters/ch19-questions-answers-interviews-and-audio-scripts.md) | Q&A, Tough Questions, Interviews and Scripts for the Ear | Tough-question techniques, "I don't know", guest and host roles, scripts for the ear |
 | [ch20](chapters/ch20-video-calls-and-remote-speaking.md) | Speaking on Video Calls, Audio-Only and Remote Audiences | Lens gaze, before/during/after, technical checklist, audio-only, low-effort participation |
-| [ch21](chapters/ch21-spoken-english-for-work.md) | Spoken English for Work | Intelligibility goal, high-impact sounds, stress and rhythm, phrase sets, repair phrases |
+| [ch21](chapters/ch21-spoken-english-for-work.md) | Spoken English for Work: Intelligibility, Pronunciation and Phrase Sets | Intelligibility goal, high-impact sounds, stress and rhythm, phrase sets, repair phrases |
 
 ## Topic Index
 

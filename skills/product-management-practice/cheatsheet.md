@@ -53,5 +53,8 @@ Target and reason to win agreed first. One primary metric, 2 to 3 supporting, th
 ## Delivery choice (ch08)
 Predictable cadence: Scrum. Continuous unplanned requests: Kanban. Fixed date plus uncertain need: hybrid. Delivery indicators: own baseline, never team targets. Close only on accepted deliverables; unfinished goes to out-of-scope with owner. Build the differentiator, buy the commodity; compare about three-year total cost.
 
+## Added checks
+Design thinking writes the problem, lean testing puts a threshold on the answer; stop if the problem is not felt. Score each idea on desirability, feasibility, viability; test the weakest first. Growth experiments: agree measurement with data, run an A/A test to check it, choose a meaningful metric (saved profile, not a click on "next"). Small-company objectives: company and team levels only, cycle follows how often direction changes, real planning inside the framework. Promise must match what the product sustains; measure progress, not time spent. B2B: map approvers, procurement and legal review as dated milestones; keep charter with out-of-scope and change process.
+
 ## Traps
 Theme = container for features; one-customer feature; high adoption but no outcome; vanity metrics; sunk-cost pressure in onboarding; hats or scores sold as quality proof.

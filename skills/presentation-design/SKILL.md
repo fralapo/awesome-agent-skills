@@ -1,6 +1,6 @@
 ---
 name: presentation-design
-description: "Guidelines for designing effective presentations: message-first process (audience, goal, script, storyboard), deck structure and slide types, layout, a type scale for 1920×1080 slides, message titles, color roles, images, charts, tables, timelines, animation timings, multimedia learning, contexts (school, thesis, corporate, pitch, sales deck, results report, launch, portfolio, training, webinar), redesign method, templates and brand, agent-generated decks (sources, data files, checks), accessible and exportable files. Use whenever you create, generate, review, redesign or critique a slide deck, pitch deck, PowerPoint, Keynote, Google Slides or Canva deck (including .pptx by code or DeckCraft), even if the user only says 'make me a ppt'. Scope: slide design; delivery and persuasion go to public-speaking-persuasion, software clicks to slide-software-techniques."
+description: "Guidelines for designing effective presentations: message-first process (audience, goal, script, storyboard), deck structure and slide types, layout, a type scale for 1920×1080 slides, message titles, color roles, images, charts, tables, timelines, animation timings, multimedia learning, contexts (school, thesis, corporate, pitch, sales deck, results report, investor deck sequence, team slide, launch, portfolio, training, webinar), redesign method, templates and brand, agent-generated decks (sources, data files, checks), accessible and exportable files. Use whenever you create, generate, review, redesign or critique a slide deck, pitch deck, PowerPoint, Keynote, Google Slides or Canva deck (including .pptx by code or DeckCraft), even if the user only says 'make me a ppt'. Scope: slide design; delivery and persuasion go to public-speaking-persuasion, software clicks to slide-software-techniques."
 allowed-tools:
   - Read
   - Grep
@@ -105,7 +105,7 @@ When generating files programmatically (python-pptx, DeckCraft, etc.), encode th
 | [ch14](chapters/ch14-generated-decks-with-agents.md) | Generated Decks with an Agent | brand rules as files, staged generation, source sentence per claim, figures from a data file, rebuild from source, per-type "verified", machine vs human checks, dated versions |
 | [ch15](chapters/ch15-accessible-exportable-and-checked-decks.md) | Accessible, Exportable and Checked Decks | layouts and placeholders, minimum size and contrast, real lists and reading order, simple tables, status beyond colour, export checks, links and QR, sent-version record |
 
-Also extended: ch01 (message tests, slides only for what words render poorly, outline and storyboard pacing, time slot and slide count, room and online prep), ch02 (closing slide during questions), ch07 (one-point charts, table use, milestone slides), ch08 (animation test question and live-event risk), ch09 (sales deck, pitch checks, results report).
+Also extended: ch01 (message tests, slides only for what words render poorly, outline and storyboard pacing, time slot and slide count, room and online prep), ch02 (closing slide during questions), ch07 (one-point charts, table use, milestone slides), ch08 (animation test question and live-event risk), ch09 (sales deck, pitch checks, results report, investor deck sequence, problem in the customer's words, team slide), ch08 (static design first, then automatic animation), ch11 (dated notes on tool features).
 
 ## Topic Index
 
@@ -142,6 +142,7 @@ Also extended: ch01 (message tests, slides only for what words render poorly, ou
 - **Number of slides** → ch01
 - **Pitch deck (investors, startup)** → ch09 (slide design), ch07 (numbers, tables), `public-speaking-persuasion` ch12 (content sequence)
 - **Market size, traction, business model numbers** → ch07 (big numbers, charts, highlighting)
+- **Investor deck order, team slide** → ch09
 - **Portfolio decks** → ch09
 - **Redesigning existing slides** → ch10
 - **School, thesis, internship (PCTO)** → ch09

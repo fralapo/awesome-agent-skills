@@ -1,12 +1,12 @@
 ---
 name: influencer-pr-and-events
-description: "Earned and relationship-led promotion: PR strategy and newsworthiness, media mapping, media lists and press kits, releases, pitches, media alerts, embargoes and exclusives, launch calendars; creator and influencer campaigns (job definition, tiers, deal types, budget, scouting, vetting, outreach, briefs, usage rights, disclosure, tracking, affiliates, crisis plans); and events (planning document, timeline, venue, risk, run-of-show, engagement, community events, networking, final report). Use when the user plans press outreach, works with creators or customer content, prepares a brief or contract checklist, or plans, runs or reports on an event. Disclosure, copyright and consumer rules are dated Italy/EU theory (snapshot 2026-12-04), not legal advice. Platform mechanics go to social-algorithm; paid amplification to paid-media-management; positioning to marketing-mba."
+description: "Earned and relationship-led promotion: PR strategy and newsworthiness, media mapping, media lists and press kits, releases, pitches, media alerts, embargoes and exclusives, launch calendars; creator and influencer campaigns (concepts, challenges, contests, ambassadors, job definition, tiers, deal types, budget, scouting, vetting, outreach, briefs, usage rights, disclosure, tracking, affiliates, crisis plans); and events (planning document, promotion, timeline, venue, risk, run-of-show, engagement, community events, networking, final report). Use when the user plans press outreach, works with creators or customer content, prepares a brief or contract checklist, or plans, runs or reports on an event. Disclosure, copyright and consumer rules are dated Italy/EU theory (snapshot 2026-12-04), not legal advice. Platform mechanics go to social-algorithm; paid amplification to paid-media-management; positioning to marketing-mba."
 allowed-tools: Read
 argument-hint: [campaign goal, outlet or creator question, event type, or chapter number]
 ---
 
 # Influencer, PR and Events
-**Chapters**: 9 | **Corpus**: practitioner notes, platform guidance and vendor material on media relations, creator work and event management | **Generated**: 2026-12-04
+**Chapters**: 10 | **Corpus**: practitioner notes, platform guidance and vendor material on media relations, creator work and event management | **Generated**: 2026-12-04
 
 ## Role and Boundaries
 
@@ -41,6 +41,8 @@ This skill **structures how earned attention is planned**: which story, which ou
 | Disclosure, codes and tracking, affiliates, creator crisis | [ch07](chapters/ch07-disclosure-tracking-affiliates-and-creator-crises.md) | ch06 |
 | Plan an event, venue, tools, risks, contingency | [ch08](chapters/ch08-event-planning-venue-and-risk.md) | ch09 |
 | Run the day, engagement, community events, networking, report | [ch09](chapters/ch09-event-operations-engagement-community-and-reporting.md) | ch08 |
+| Build a creator concept, challenge, contest, ambassador plan, set content up to work | [ch10](chapters/ch10-creator-concepts-challenges-contests-and-ambassadors.md) | ch04, ch06, ch07 |
+| Promote an event on social channels, follow a live schedule | [ch09](chapters/ch09-event-operations-engagement-community-and-reporting.md) (9.8) | ch08 |
 | Quick rules | [cheatsheet](cheatsheet.md) | glossary |
 
 ## The Core Principles
@@ -67,12 +69,14 @@ This skill **structures how earned attention is planned**: which story, which ou
 | 06 | [Briefs, Contracts, Usage Rights and Content Ownership](chapters/ch06-briefs-contracts-usage-rights-and-content-ownership.md) | Brief, approvals, rights, creator posts as ads, customer content |
 | 07 | [Disclosure, Tracking, Affiliates and Creator Crises](chapters/ch07-disclosure-tracking-affiliates-and-creator-crises.md) | Disclosure, codes, commissions, crisis plan |
 | 08 | [Event Planning, Venue and Risk](chapters/ch08-event-planning-venue-and-risk.md) | Project document, timeline, venue, tech, risk, contingency |
-| 09 | [Event Operations, Engagement, Community and Reporting](chapters/ch09-event-operations-engagement-community-and-reporting.md) | Logistics, run-of-show, engagement, community, networking, report |
+| 09 | [Event Operations, Engagement, Community and Reporting](chapters/ch09-event-operations-engagement-community-and-reporting.md) | Logistics, run-of-show, engagement, community, networking, report, event promotion |
+| 10 | [Creator Concepts, Challenges, Contests and Ambassadors](chapters/ch10-creator-concepts-challenges-contests-and-ambassadors.md) | Audience-led concept, hypothesis, real-use proof, content set-up, challenges, contests, collaboration types, ambassadors, branding formats |
 
 ## Topic Index
 - **News values, angles**: ch01 (1.2, 1.3). **Media list, press kit**: ch02. **Pitch, follow-up**: ch03 (3.4, 3.6). **Embargo, exclusive**: ch03 (3.8).
 - **Tiers, deal types, budget**: ch04. **Vetting, fake followers**: ch05 (5.4). **Brief**: ch06 (6.1). **Usage rights**: ch06 (6.3).
 - **Disclosure**: ch07 (7.1). **Tracking codes**: ch07 (7.2). **Risk register**: ch08 (8.6). **Run-of-show**: ch09 (9.2). **Report**: ch09 (9.7).
+- **Creator concept, hypothesis**: ch10 (10.1-10.3). **Content set-up, real-use proof**: ch10 (10.4, 10.5). **Challenge, safety review**: ch04 (4.6), ch10 (10.6, 10.7). **Contest, draw**: ch10 (10.8). **Ambassadors, B2B cycles**: ch10 (10.10). **One-page brief**: ch06 (6.6). **Publisher media data**: ch05 (5.7). **Event promotion, live schedule**: ch09 (9.8).
 
 ## Related Skills
 - `social-algorithm`: how platforms rank and distribute content.

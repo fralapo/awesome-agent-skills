@@ -44,6 +44,15 @@ Evidence labels: primary-source, platform-statement, vendor-benchmark, practitio
   3. Check at thumbnail size: if the title still reads, the cover works (ch14 squint and thumbnail checks).
 - **Caveat**: cover-selection options in the app vary by version.
 
+## 25.6 Test the Safe Area in the App
+- **Principle**: Platform interface elements (caption, account name, buttons) cover parts of the screen, so key text, faces and buttons belong where the interface does not hide them; the only reliable way to see that area is to look at it in the app. (platform-statement; the exact measurements are not given here)
+- **Moves**:
+  1. Export a test version and upload it as a draft or preview in the app.
+  2. Check where the caption, the account name and the buttons land over the piece.
+  3. Keep subtitles in the centre-lower area but above the caption; leave a generous bottom margin, because most interface elements sit there.
+  4. Repeat on more than one phone.
+- **Caveat**: Third-party guides disagree on safe-area figures and the platform's official specifications change. Do not memorise a number; read the current specification and test in the app.
+
 ## Common Mistakes
 - A long headline whose key words come at the end.
 - Several colour or layout "difference" cues at once.
@@ -58,3 +67,4 @@ Evidence labels: primary-source, platform-statement, vendor-benchmark, practitio
 4. Message lives in the visual and first lines of text; overlays short?
 5. Safe zones for interface overlays; brand elements in the same place across formats?
 6. Cover sharp, recognisable and readable at thumbnail size?
+7. Safe area tested in a draft upload on more than one phone, not taken from a remembered figure?

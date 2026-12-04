@@ -77,6 +77,7 @@ Jump straight to the right file by topic.
 - **Staged idea pipeline (clarify, saturate, incubate, capture), originality as cross-field remix, big/small, team innovation systems** → [references/idea-pipeline-originality-and-team-systems.md](references/idea-pipeline-originality-and-team-systems.md)
 - **Concept-generation methods (problem sprint, reverse engineering a competitor, word association and keyword boxes, journey mapping, reverse brainstorming, tension statements, quote-to-image, pattern collision, constraints, 3-3-3 feedback)** → [references/concept-generation-methods.md](references/concept-generation-methods.md)
 - **Perception gap, message levels, persuasion and brand-psychology levers (loss aversion, FOMO, mere exposure, anchoring, faces, memory encoding), symbolic communication and its ethics** → [references/persuasion-and-visual-communication.md](references/persuasion-and-visual-communication.md)
+- **Concept as a one-line sentence, four phases (discover, define, develop, deliver), separating idea production from choosing, problem exaggeration, pertinent surprise, awareness as memory, one idea adapted per medium** → [references/concept-sentence-phases-and-cross-media-adaptation.md](references/concept-sentence-phases-and-cross-media-adaptation.md)
 - **Judging whether a visual piece is good enough (five levels, swap test, three-second test), colour and shape psychology for the look, criteria-first presenting and approval** → `art-director` ch10, ch11, ch12
 - **Brand positioning, brand voice, personal-brand character, brand story arcs, case-study narrative** → `brand-strategy-storytelling` (this skill keeps the concept, headline and campaign craft)
 - **Selling and pricing the concept (proposals, pitch structure, budget conversations)** → `pricing-and-sales-negotiation` ch07
@@ -129,6 +130,7 @@ Give the art director the concept in one sentence, the audience and the single f
 - **[references/idea-pipeline-originality-and-team-systems.md](references/idea-pipeline-originality-and-team-systems.md)** — staged idea pipeline, originality as remix, team innovation systems
 - **[references/concept-generation-methods.md](references/concept-generation-methods.md)** — method chooser, problem sprint, competitor reverse engineering, journey mapping, reverse brainstorming, metaphor and constraint exercises
 - **[references/persuasion-and-visual-communication.md](references/persuasion-and-visual-communication.md)** — perception gap, message levels, brand-psychology levers, symbolic communication, ethics
+- **[references/concept-sentence-phases-and-cross-media-adaptation.md](references/concept-sentence-phases-and-cross-media-adaptation.md)** — concept sentence, creative phases, making versus choosing, problem exaggeration, pertinent surprise, per-medium versions
 
 ---
 

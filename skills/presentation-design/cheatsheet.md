@@ -203,5 +203,12 @@ All sizes in pt on a 1920×1080 px, 16:9 canvas (pt ≈ px). Scale proportionall
 - Review: titles in sequence tell the story; proof on every slide; buyer knows what to decide; balance "we" and "you".
 - Results report: what must this audience decide? One-page summary of three results vs objectives; missed objective stated at once; defensible estimate.
 
+## Investor Deck, Team Slide, Animation Order (Ch09, Ch08, Ch11 additions)
+- Investor order: purpose (as mission), problem (in the customer's words, how solved today, where it fails), solution, why now, market, competition, business model, team, financials if available, five-year vision; add traction with real numbers and a closing request (amount, use of funds).
+- Problem before product; no internal jargon.
+- Team slide: name, role, one relevant achievement each; photos of equal quality and crop; verifiable claims only; name the roles still to hire and when.
+- Animation: finish the static layout first, then animate; logical order (title, image, text); remove redundant effects; test the export on the target device.
+- Tool features: dated note, re-check after updates; do not promise a feature before checking the plan.
+
 ## Slide Count and Time (Ch01 additions)
 - Sources disagree (about 10 per 20 min, about 1 per minute, about 15 per 10 min). Time the content with two rehearsals; cut an example, not the closing; end a few minutes early; backup slides after the close.

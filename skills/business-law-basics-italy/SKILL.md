@@ -1,12 +1,12 @@
 ---
 name: business-law-basics-italy
-description: "Dated Italy/EU theory snapshot (2026-12-04) of business-law basics for marketing, design and small digital work: personal data (bases, notices, controller and processor roles, rights), consent and proof, email, SMS and telemarketing, cookies, EU AI Act, advertising and creator disclosure, claims, prize promotions, distance selling and withdrawal, B2B contract clauses, signatures, licences, portraits, trademark procedure, company forms, term sheets, employment basics, flat-rate tax, permits, sustainability rules. Use when asked what a rule provides in general terms, how to read a legal-sounding requirement, or how to organise records and questions for a professional. Every section ends with verify the current text; general information, not advice. Hands off AI governance in teams to ai-adoption-in-organizations, personal tax and investing to personal-finance-italy, agency operations to small-agency-operations."
+description: "Dated Italy/EU theory snapshot (2026-12-04) of business-law basics for marketing, design and small digital work: personal data (bases, notices, controller and processor roles, rights), consent and proof, email, SMS and telemarketing, cookies, EU AI Act, advertising and creator disclosure, claims, prize promotions, distance selling and withdrawal, B2B contract clauses, signatures, licences, portraits, trademark procedure, company forms, term sheets, dilution and share classes, employment basics, flat-rate tax, permits, sustainability rules. Use when asked what a rule provides in general terms, how to read a legal-sounding requirement, or how to organise records and questions for a professional. Every section ends with verify the current text; general information, not advice. Hands off AI governance in teams to ai-adoption-in-organizations, personal tax and investing to personal-finance-italy, agency operations to small-agency-operations."
 allowed-tools: Read
 argument-hint: [topic, rule, channel, or chapter number]
 ---
 
 # Business Law Basics (Italy / EU)
-**Chapters**: 12 | **Snapshot**: 2026-12-04 | **Status**: dated theory, Italy and EU
+**Chapters**: 13 | **Snapshot**: 2026-12-04 | **Status**: dated theory, Italy and EU
 
 ## Role and Boundaries
 
@@ -42,6 +42,7 @@ This skill **describes, in general terms, what Italian and EU texts and guidance
 | B2B clauses, exits, liability, signatures, rights transfer | [ch11](chapters/ch11-contracts-signatures-and-rights-transfer.md) | ch08 |
 | Licences, portraits, trademark procedure, fonts | [ch08](chapters/ch08-ip-licences-and-image-rights.md) | ch06, ch11 |
 | Company form, term sheet, SAFE, employment | [ch12](chapters/ch12-company-forms-startup-finance-and-employment.md) | ch09 |
+| Pre-money and post-money, dilution, option pool, SAFE versus note, preferred shares, funding sources | [ch13](chapters/ch13-equity-instruments-dilution-and-funding-sources.md) | ch12 |
 | Flat-rate tax, permits, accessibility, sustainability, crypto marketing | [ch09](chapters/ch09-business-tax-and-other-regimes.md) | ch12 |
 | Checklists and one-liners | [cheatsheet](cheatsheet.md) | glossary |
 
@@ -75,6 +76,7 @@ This skill **describes, in general terms, what Italian and EU texts and guidance
 | 10 | [Data Roles, Rights, Security, Transfers](chapters/ch10-data-roles-rights-and-security.md) | Roles, processor contract, seven principles, age 14, rights, security, transfers |
 | 11 | [Contracts, Signatures, Rights Transfer](chapters/ch11-contracts-signatures-and-rights-transfer.md) | B2B clauses, exits, liability, signatures, unfair terms, NDA, copyright transfer |
 | 12 | [Company Forms, Startup Finance, Employment](chapters/ch12-company-forms-startup-finance-and-employment.md) | Legal forms, startup status, invoicing, term sheet, SAFE, employment layers |
+| 13 | [Equity Instruments, Dilution, Funding Sources](chapters/ch13-equity-instruments-dilution-and-funding-sources.md) | Pre/post-money, dilution and option pool, SAFE versus note, share classes, preferences, options, term sheet table, funding sources, incentives |
 
 ## Related Skills
 

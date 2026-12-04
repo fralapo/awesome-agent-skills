@@ -1,6 +1,6 @@
 ---
 name: small-agency-operations
-description: "Practical theory for running and growing a small marketing, design or digital agency with a team: hiring and evaluating people, delegation and documented processes, culture and accountability, community and events as a channel, founder-led content (with cautions), growth, margins and acquisitions, plus client operations: onboarding, written scope and change control, approvals, access by role, deliverable handover, remote asynchronous communication, appointment booking flows, quotes, contracts and usage rights (dated Italy/EU outline), retainers, capacity arithmetic, retention and referrals, and a diagnosis table. Use when the user owns, manages or advises a small agency, plans hires, wants to stop scope creep, set client terms, or weighs buying an agency. Labels evidence levels and flags unverified figures. Gives no legal, tax, employment or financial advice; solo practice goes to freelance-designer-ops."
+description: "Practical theory for running and growing a small marketing, design or digital agency with a team: hiring and evaluating people, delegation and documented processes, culture and accountability, community and events as a channel, founder-led content (with cautions), growth, margins and acquisitions, plus client operations: onboarding, written scope and change control, approvals, access by role, deliverable handover, remote asynchronous communication, appointment booking flows, quotes, contracts and usage rights (dated Italy/EU outline), retainers, capacity arithmetic, retention and referrals, utilisation, sales and support hiring, and a diagnosis table. Use when the user owns, manages or advises a small agency, plans hires, wants to stop scope creep, set client terms, or weighs buying an agency. Labels evidence levels and flags unverified figures. Gives no legal, tax, employment or financial advice; solo practice goes to freelance-designer-ops."
 allowed-tools:
   - Read
   - Grep
@@ -8,7 +8,7 @@ argument-hint: [situation, topic, or chapter number]
 ---
 
 # Small Agency Operations
-**Chapters**: 11 | **Corpus**: practitioner notes on running, staffing and growing small agencies | **Generated**: 2026-11-30
+**Chapters**: 12 | **Corpus**: practitioner notes on running, staffing and growing small agencies | **Generated**: 2026-11-30
 
 ## Role and Boundaries
 
@@ -53,6 +53,7 @@ Diagnose first: team size, share of revenue from the largest client, margin per 
 | Client accounts, access, handover, remote or asynchronous work, booking flow | ch09 | ch08 |
 | Quote, contract, usage rights, creator content (Italy/EU, dated) | ch10 | professional advice |
 | Revenue goal versus hours, retainers, margin leaks, retention, referrals | ch11 | ch06 |
+| Utilisation as a hiring signal, team functions, first support or sales hire, commission | ch12 | ch01, ch11 |
 | Quick lookup | [cheatsheet.md](cheatsheet.md), [glossary.md](glossary.md) | |
 
 ## The Core Principles (recurrence order)
@@ -83,6 +84,7 @@ Diagnose first: team size, share of revenue from the largest client, margin per 
 | [ch09](chapters/ch09-client-delivery-access-and-remote-communication.md) | Client Delivery, Access, Handover and Remote Communication | space per client, role-based access, locked deliverables, social production stages, site handover, asynchronous default, booking flow |
 | [ch10](chapters/ch10-quotes-contracts-and-usage-rights.md) | Quotes, Contracts and Usage Rights (dated Italy/EU) | quote contents, offer and acceptance, determinable object, withdrawal, rights chain, creator sourcing, partner terms |
 | [ch11](chapters/ch11-capacity-unit-economics-and-retention.md) | Capacity, Unit Economics and Client Retention | goal-to-hours arithmetic, hourly-cost denominator, margin leaks, retainers, concentration, monthly report, reactivation, referrals |
+| [ch12](chapters/ch12-team-shape-sales-hiring-and-utilisation.md) | Team Shape, Sales and Support Hiring, and Utilisation | utilisation signal, six team functions, first support hire, sales hiring process, commission follows goal, specialise by chain stage |
 
 ## Topic Index
 
@@ -101,6 +103,7 @@ Diagnose first: team size, share of revenue from the largest client, margin per 
 - **Client access, passwords, handover, deliverables, async, double booking** -> ch09
 - **Quote, contract, withdrawal, usage rights, creator content, referral terms** -> ch10
 - **Hourly cost, effective rate, retainer, capacity, reactivation, referrals** -> ch11
+- **Utilisation, sales hiring, support hire, commission, team functions** -> ch12
 
 ## Related Skills
 

@@ -97,3 +97,12 @@
 **Uplift modelling** — separating persuadable customers from sure things, lost causes and those who react badly to contact (Ch16)
 **Value map** — offers scored on few customer factors with data, then redesigned with eliminate-reduce-raise-create (Ch20)
 **Value matrix** — per buying role: problem, value of the product, message (Ch18)
+
+## Brand Metrics, Buyer Choice, Extensions (Ch25)
+
+**Decision shortcuts** — category, social proof, scarcity, authority, a free extra: simple cues that shape choice during evaluation (Ch25)
+**Experiential marketing** — making a brand felt in person; reach comes from the content people share, judged on one metric chosen in advance (Ch25)
+**First-party / zero-party data** — data you collect directly / data people declare on purpose; the base of people-based marketing (Ch25)
+**Line extension (from existing demand)** — a new variant launched from customers who already buy the nearest product, inheriting the parent's values (Ch25, Ch1)
+**People-based marketing** — addressing identified people rather than cookies or devices (Ch25)
+**Reverse trial** — starts on the paid plan and steps down to free, so users feel what they would lose (Ch25)

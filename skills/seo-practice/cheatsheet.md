@@ -104,8 +104,18 @@ Helps the searcher? Showable to the engine and the client? Any bought or automat
 - Title matches main heading; alt text describes; link text names the target. Quality questions: original? goal reached? worth saving? named author? Page by lifecycle stage: new, growing, plateaued, declining.
 - Links (6.12): hypothesis with control pages; authority scores only as a first filter; keep a register of paid links and mark them.
 
+### Strategy, return and roadmap (ch16; ch03 3.14; ch10 10.12; ch12 12.10)
+- Return = (value of organic conversions minus SEO costs) divided by SEO costs; all costs counted, organic-only conversion tracking, cautious and expected scenario over 12-24 months, assumptions written down.
+- Each cluster gets a funnel stage; content must exist at all three (discover, compare, decide); compare conversions by stage.
+- Roadmap at three speeds: quick fixes (technical, titles), medium (clusters), long (authority); owner, dependency, indicator, date; estimates as ranges.
+- Priority: quick wins (positions 2-10 first), then high-impact long projects, then backlog.
+- Report: summary written last, placed first; trend month on month and year on year; winners and losers, not every keyword; each observation paired with an action.
+- Audit sheet: address, type, funnel stage, results; keep / update / merge / delete; one pillar per quarter.
+- Shop: one stable address per product, hierarchy through links and breadcrumbs; category name as heading, hand-written text for the key categories; review markup only for visible reviews.
+- Before an app: native tool first, one stated problem, total cost, clean uninstall.
+
 ## Reading a claim
 What was measured, by whom, on how many cases, when, and what does the author sell? Single cases and tool estimates are hypotheses.
 
 ## Chapters
-[ch01](chapters/ch01-search-intent-and-keyword-research.md) | [ch02](chapters/ch02-choosing-and-prioritising-keywords.md) | [ch03](chapters/ch03-content-and-on-page.md) | [ch04](chapters/ch04-site-structure-and-internal-links.md) | [ch05](chapters/ch05-technical-seo-and-indexation.md) | [ch06](chapters/ch06-link-building-and-outreach.md) | [ch07](chapters/ch07-measurement-audit-and-reporting.md) | [ch08](chapters/ch08-errors-and-risky-practices.md) | [ch09](chapters/ch09-assistant-supported-workflows.md) | [ch10](chapters/ch10-templates-catalogues-and-large-sites.md) | [ch11](chapters/ch11-crawling-indexing-controls-and-status-codes.md) | [ch12](chapters/ch12-launch-change-international-and-field-monitoring.md) | [ch13](chapters/ch13-how-search-works-and-what-to-expect.md) | [ch14](chapters/ch14-topics-keywords-and-page-roles.md) | [ch15](chapters/ch15-page-elements-quality-and-content-lifecycle.md)
+[ch01](chapters/ch01-search-intent-and-keyword-research.md) | [ch02](chapters/ch02-choosing-and-prioritising-keywords.md) | [ch03](chapters/ch03-content-and-on-page.md) | [ch04](chapters/ch04-site-structure-and-internal-links.md) | [ch05](chapters/ch05-technical-seo-and-indexation.md) | [ch06](chapters/ch06-link-building-and-outreach.md) | [ch07](chapters/ch07-measurement-audit-and-reporting.md) | [ch08](chapters/ch08-errors-and-risky-practices.md) | [ch09](chapters/ch09-assistant-supported-workflows.md) | [ch10](chapters/ch10-templates-catalogues-and-large-sites.md) | [ch11](chapters/ch11-crawling-indexing-controls-and-status-codes.md) | [ch12](chapters/ch12-launch-change-international-and-field-monitoring.md) | [ch13](chapters/ch13-how-search-works-and-what-to-expect.md) | [ch14](chapters/ch14-topics-keywords-and-page-roles.md) | [ch15](chapters/ch15-page-elements-quality-and-content-lifecycle.md) | [ch16](chapters/ch16-strategy-funnel-roadmap-and-return.md)

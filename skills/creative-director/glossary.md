@@ -312,6 +312,8 @@ Concept-generation and visual-persuasion terms from the design-practice referenc
 
 **Competitor Reverse Engineering** — Study, deconstruct, find the positioning gap, build a differentiated identity. *(Concept methods / Idea Generator)*
 
+**Concept Sentence** — One line, "For [person] who [problem], we show [idea] in [format] with [voice]", that holds every visual and text choice; written before any template. *(Concept sentence reference / Idea Generator)*
+
 **Five Levels of Design** — Aesthetics, organization, communication, persuasion, memory; most work stops at level 1 or 2. *(Persuasion reference / Evaluator)*
 
 **Loss Aversion (in messaging)** — Avoiding a loss feels more urgent than gaining an equal benefit; show the pain, then the relief. *(Persuasion reference / Copywriter)*
@@ -321,6 +323,10 @@ Concept-generation and visual-persuasion terms from the design-practice referenc
 **Mere Exposure** — Repeated contact with the same elements builds trust; repeat with variation. *(Persuasion reference / Copywriter)*
 
 **Perception Gap** — Difference between the intended and the perceived message; tested by asking what viewers remember, in order. *(Persuasion reference / Evaluator)*
+
+**Pertinent Surprise (Wow Effect)** — A surprise that is unexpected yet consistent with the brand's promise; memorable gesture must lead back to the brand. *(Concept sentence reference / Idea Generator)*
+
+**Problem Exaggeration** — Push the audience's real discomfort to an extreme with humour or drama, then show the brand as the solution. *(Concept sentence reference / Idea Generator)*
 
 **Problem Sprint** — List the problems in a brief or design; each fix is a candidate concept. *(Concept methods / Idea Generator)*
 

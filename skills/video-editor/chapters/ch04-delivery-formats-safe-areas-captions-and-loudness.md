@@ -62,3 +62,18 @@ What leaves the editor must survive the destination: the right shape, readable t
 - **Evidence**: general. Hold duration and size are rules of thumb; verify on the target device.
 - **Trade-off**: A longer hold costs runtime.
 - **Does not hold when**: the call to action is spoken and also in the caption, with no on-screen text.
+
+## 4.9 Subtitle line length and line breaks
+- **Principle**: Subtitles follow line-length and line-break rules that keep them readable at the speed of speech. (platform-statement)
+- **Moves**: One streaming platform's English style guide states about 42 characters per line, at most two lines, and up to 20 characters per second for adults. Break lines after punctuation and before conjunctions or prepositions, and never separate a noun from its article or a first name from a surname. Have someone other than the editor proofread the text (see also 4.2 and 12.5).
+- **Evidence**: platform-statement. The figures are for English; adapt the rules to Italian and re-check the current style guide, since guides change over time.
+- **Trade-off**: Strict limits force more cuts of the text and can drop nuance from the spoken line.
+- **Does not hold when**: the subtitles are a styled kinetic-caption layer (one to three words per beat), where these limits do not apply.
+
+## 4.10 Upload starting values from one platform guide
+- **Principle**: Platform encoding guidance gives starting values for uploads, and practitioner opinions on export settings diverge. (platform-statement)
+- **Moves**: One video platform's help page states a starting point: MP4 container, H.264 High profile, 4:2:0, variable bitrate, AAC audio at 48 kHz, frame rate equal to the footage, and about 8 Mbps for 1080p SDR up to 30 fps or 12 Mbps for 48 to 60 fps. Compare your export against the current guide before uploading, and watch the whole exported file (11.10).
+- **Sources disagree:** 4.5 states that sources disagree on target bitrates and restates no figure; this platform page does give figures, as starting values for one platform only. Both are kept: the figures are orientation, not a standard.
+- **Evidence**: platform-statement. These are starting values from one platform's help page and may change. Practitioners report that platforms re-encode uploads, so the result will not match the editing software exactly, and their opinions on settings vary widely.
+- **Trade-off**: Following one platform's numbers may not suit another destination.
+- **Does not hold when**: the destination publishes its own specification (broadcast, cinema, another platform).

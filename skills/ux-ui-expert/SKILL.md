@@ -1,6 +1,6 @@
 ---
 name: ux-ui-expert
-description: "UX research and UI design knowledge base. Research: study plans, sample sizes, experiments, ethics, ROI of UX, Double Diamond. Design: user flows, hierarchy, grids, component states, design systems and tokens, typography laws, UX writing and microcopy (forms, errors, chat, voice), color systems (60-30-10, contrast), accessible markup basics, UX psychology. Practice: portfolios, job search, research buy-in, recruiting, personas, prototyping, design sprints. Product UX: trust and premium feel, onboarding, paywall and cancellation, ethical retention, AI-assisted UI, handoff, UX audits, site structure and findability. Use when the user plans user research, critiques a UI, app, landing page or dashboard, picks fonts or colors, writes button, error or empty-state copy, maps a flow, builds a UX business case, or asks why users behave a certain way. Scope: interface and research practice; conversion experiments go to conversion-and-paid-growth, visual identity to art-director."
+description: "UX research and UI design knowledge base. Research: study plans, sample sizes, experiments, ethics, ROI of UX, Double Diamond. Design: user flows, hierarchy, grids, component states, design systems and tokens, typography laws, UX writing and microcopy (forms, errors, chat, voice), color systems (60-30-10, contrast), accessible markup basics, image handling, UX psychology. Practice: portfolios, job search, research buy-in, recruiting, personas, prototyping, design sprints. Product UX: trust and premium feel, onboarding, paywall and cancellation, ethical retention, AI-assisted UI, handoff, UX audits, site structure and findability. Use when the user plans user research, critiques a UI, app, landing page or dashboard, picks fonts or colors, writes button, error or empty-state copy, maps a flow, builds a UX business case, or asks why users behave a certain way. Scope: interface and research practice; conversion experiments go to conversion-and-paid-growth, visual identity to art-director."
 allowed-tools:
   - Read
   - Grep
@@ -8,7 +8,7 @@ argument-hint: [task, topic, framework name, or chapter number]
 ---
 
 # UX/UI Research & Design Expert
-**Chapters**: 56 | **Supporting files**: cheatsheet, patterns, glossary
+**Chapters**: 58 | **Supporting files**: cheatsheet, patterns, glossary
 
 **Role boundary.** This skill is the UX/UI designer: screens, flows, interaction, usability evidence. Concept and insight → `creative-director`; visual direction and identity rules → `art-director`; print, poster, logo and layout craft → `graphic-designer`. Adapt their direction to interfaces and report back when it fails on screen (ch23, ch29 mood board handoff). Workshops, design sprints and group alignment exercises (agenda, timing, voting, facilitation) → `workshop-facilitation`.
 
@@ -100,6 +100,10 @@ argument-hint: [task, topic, framework name, or chapter number]
 **Order the design artefacts, choose fidelity or study reference products**: flow, sitemap, wireframe, mock-up, prototype each answer one question; neutral style while open; copy sequences, not looks (ch55, with ch16, ch30).
 
 **Detail a shop or small-site homepage, listing, filter or checkout form**: theme test, widgets, footer, swatches, filters, guest checkout (ch56, with ch49, ch44).
+
+**Place images, video or translucent panels on a page**: informative images, cover versus contain, colour alpha versus element opacity, video with text (ch57, with ch35, ch43).
+
+**Brief a design tool, write a small design-system folder, give revision feedback, start a personal site or test a page builder**: tokens with usage rules, first-prompt order and two variants, one comment per element, reader-action-feeling, requirements list (ch58, with ch40, ch48); read eye-tracking maps as gaze only (ch34).
 
 **Run a workshop or design sprint with stakeholders**: hand off the process design, exercises and timing to `workshop-facilitation` (ch01, ch07); keep the research questions and usability evidence here (ch05, ch08).
 
@@ -209,8 +213,14 @@ argument-hint: [task, topic, framework name, or chapter number]
 | [ch54](chapters/ch54-visual-hierarchy-checks-grouping-and-readable-measure.md) | Visual Hierarchy Checks, Grouping, Measure | squint test, three levers, spacing unit, line-length ranges, real-content tests |
 | [ch55](chapters/ch55-from-map-to-prototype-artefacts-fidelity-and-references.md) | From Map to Prototype | artefact questions, sitemap first, fidelity dimensions, studying references |
 | [ch56](chapters/ch56-shop-and-homepage-interface-details.md) | Shop and Homepage Interface Details | theme test, widgets, footer, swatches, filters, checkout form practices |
+| [ch57](chapters/ch57-images-media-and-translucency-on-the-page.md) | Images, Media and Translucency on the Page | informative images, cover vs contain, alpha vs opacity, video with text |
+| [ch58](chapters/ch58-briefing-design-tools-small-systems-and-small-sites.md) | Briefing Design Tools, Small Systems, Small Sites | token folder, first prompt, point-by-point revisions, personal-site decisions, builder requirements |
 
 ## Topic Index
+
+- **Image fit (cover, contain) / informative vs decorative images / enlargement size / video with text / colour alpha vs opacity** → ch57
+- **Small design-system folder / first design prompt / revision feedback / personal site first decisions / page-builder requirements** → ch58
+- **Eye tracking (gaze is not attention)** → ch34
 
 - **Abandonment / drop-off rate** → ch13, ch38, ch41
 - **AI-generated UI / prompts / design-to-code / MCP** → ch40

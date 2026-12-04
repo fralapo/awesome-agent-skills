@@ -38,6 +38,12 @@ A niche is not a topic; it is **a specific person with a specific problem and a 
 - **Account hygiene**: Use a dedicated account for a business or client channel, not a personal account; ownership of the channel and of the domain or name stays with the client; record who is owner and keep at least two trusted people with access; grant the minimum role needed; never transfer ownership by assigning owner role first (invite as manager, accept, then promote); never use someone else's phone number or credentials for verification; get written consent for any account change.
 - **Evidence**: Practitioner consensus; exact menus and thresholds are in ch08 as dated items.
 
+## 1.6 Topic size and the viewer's situation (addition)
+- **Principle**: A channel's starting ceiling is set by how large the audience of its topic is. A very narrow topic can run out of viewers; a popular topic has more viewers but more established competitors.
+- **Moves**: A new channel usually needs a well-defined niche and steady output. Describe the viewer by their situation (for example, someone opening a shop who does not know where to start) and use the words that person would type: a specific description produces better titles than a broad category. For an audio show, study about five similar shows (length, frequency, tone, structure, what they leave out); the gap is usually an angle on a topic, not a new topic (see ch10.11).
+- **Evidence**: platform-statement for the ceiling pattern (general analytics guidance, re-check the wording; no market size verified); practitioner for the rest.
+- **Does not hold when**: A client's topic is fixed by the business; then widen the angle, not the subject.
+
 ## Common Mistakes
 - Starting from a broad topic against huge channels.
 - Choosing a niche for what you like, without checking that anyone looks for it.

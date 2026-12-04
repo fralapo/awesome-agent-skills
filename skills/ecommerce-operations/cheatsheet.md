@@ -35,6 +35,12 @@ Figures are orientation from platform guides or vendors; use your own data. Veri
 | Drop or countdown | Real stock and real deadlines only |
 | Before a peak | Confirm stock, freeze one to two weeks, plan the return wave |
 | Funnel drop | The report shows where, not why: test the cause |
+| Keyword for a listing | Must describe the product; keep terms found in two sources; one primary, three to five secondary |
+| Listed but low | Indexed is not ranked: compare price, main image and reviews with competitors |
+| Feed image | Real product, no text or borders, keep metadata; AI only for background |
+| Payment fees | Apply to the full total including shipping; add handling and stock insurance to costs |
+| Crowded peak | Consider a different date with a credible reason; goal and cost per customer set first |
+| Dearer paid traffic | Grow an opt-in list, offer early access and gifts, segment by intent (consent first) |
 
 ## Reorder point
 daily sales x lead time (days) + safety stock; order before stock reaches it. Monthly granularity.

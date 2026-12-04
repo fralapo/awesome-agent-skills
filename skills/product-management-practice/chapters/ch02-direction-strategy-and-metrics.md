@@ -82,3 +82,12 @@ This chapter covers the layer above the roadmap: the long-term measure, how visi
 - **Evidence**: primary-source (outcome versus output; the method's own definition); practitioner (objective design, initiatives).
 - **Trade-off**: Outcome targets give freedom but are slower to show progress than a shipped list.
 - **Does not hold when**: Practitioners disagree on whether outputs alone count as outcomes; treat it as a framing. The description of the objective format was not checked against its original guide; example figures from it are not reused.
+
+## 2.11 Objectives in small companies
+- **Principle**: An objectives framework can help a small company once coordination becomes the problem, not only when the company is mature. The trigger is growing teams that depend on each other, where nobody sees the whole picture any more.
+- **How it works**: Start at company and team levels only; individual levels can wait. The cycle length follows how often the business changes direction: a company that turns every few weeks may need a cycle shorter than a quarter (one testimony reports six weeks).
+- **Moves**: Before adopting, ask whether coordination is actually the pain. Put the real planning inside the framework, so the objectives are the plan and not a copy of it; review at the chosen cycle end and drop objectives that no longer matter.
+- **Evidence**: practitioner (single cases).
+- **Trade-off**: A short cycle follows change but multiplies review meetings and may cut off work that needs longer.
+- **Does not hold when**: Sources disagree: 2.10 describes a quarterly review as usual, while this testimony favours shorter cycles for fast-changing businesses; both are practitioner views, so choose by how fast direction changes. A fast-changing startup may need a different rhythm altogether.
+- **Risk**: Adopting the framework as a façade while the real planning happens elsewhere (one adoption failed this way). Safe alternative: move the real planning inside the framework, or drop the framework.

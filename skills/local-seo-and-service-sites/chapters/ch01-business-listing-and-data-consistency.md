@@ -56,6 +56,18 @@ For most local searches the map pack and the business listing come first, and th
 - **Evidence**: vendor-benchmark. **Sources disagree:** one vendor study places citation consistency among the top local factors in specialist surveys, while other practitioners report that its weight has declined; no independent experiment isolated the effect. See also ch04.2 (Contested).
 - **Also**: Old promotions and dormant or impostor accounts that use the name make a business look abandoned; remove expired material and verify ownership where the platform allows (ch08).
 
+## 1.10 Listing details: category intent, service wording, photos, posts and the site link (snapshot 2026-12-04)
+- **Principle**: A listing counts as authorised only after verification, and its fields should say what the business is, in the words the website uses, with proof from real work.
+- **Moves**:
+  1. Verify first, then edit; use the name on the real signage; keep the description free of links, HTML, prices and promotions and focused on what is offered; review the listing whenever hours or services change.
+  2. **Primary category = what the business is**, not the keywords it wants to rank for: pick the most specific category for the main activity and do not pick categories that imitate nearby or related businesses. Check the category list again when editing, because it changes.
+  3. **Services in the site's words**: add each service with a short description and, where possible, a price range, and align the terms with the service pages (ch03). Show photos of real completed jobs; where clients cannot be photographed, use the premises and materials.
+  4. **Posts have a content policy**: phone numbers, emails or social profiles typed into a post that are not verified may get the post removed. Use the listing's verified call button, and keep posts about real updates (completed work, special hours, events).
+  5. **Link listing and site both ways**: the link from the listing to the website contributes to prominence, so link them and keep name and details identical in both (1.7).
+- **Evidence**: platform-statement for verification, description rules, post policy and the link as a prominence input; practitioner (forum opinion) for the photo and service-wording advice, where the weight of photos in ranking is not declared.
+- **Sources disagree**: 1.3 advises choosing the primary category from what the top three competitors use and what customers type; the platform wording is that the category should describe the business, not the keywords wanted. Read both as a check: start from what the business is, then confirm that customers and competitors use that category name.
+- **Does not hold when**: field rules and length limits change; they are set by the platform, so re-check the current text before editing.
+
 ## Common Mistakes
 - One generic listing with one category and no services.
 - Services on the listing with no matching page on the site (ch03).

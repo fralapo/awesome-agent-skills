@@ -12,7 +12,7 @@ For Italian speakers who use English in calls and meetings, the goal is to be un
 - **Does not hold when**: the context is formal writing, a legal text or a test; there accuracy is the goal.
 
 ## 21.2 Conditions of the call
-Intelligibility depends on the conditions of the call, not only on the speaker: a weak signal, background noise or room echo make even clear speech harder to follow. On a weak connection slow down and articulate more (ch20.5).
+Signal, noise and echo affect intelligibility as much as the speaker does; see ch20.5.
 
 ## 21.3 Sounds that most often block intelligibility
 Each item: **Principle / Moves**. Evidence: general, with the caveat above.
@@ -46,7 +46,7 @@ Each item: **Principle / Moves**. Evidence: general, with the caveat above.
 
 ## 21.7 Holding the turn and repairing
 - **Principle**: Fillers and connectors hold the turn while you think, so the other speaker does not take the floor. Use them sparingly (ch18.3).
-- **Moves**: Use short formulas such as "Well, let me think" or "What I mean is", which sound more polished than a bare pause. Have repair phrases ready for when you lose the thread or cannot recall a word: "Let me rephrase that"; "I don't know the exact word, but it's something like..." and explain the word by describing it.
+- **Moves**: Use short formulas such as "Well, let me think" or "What I mean is", which help when you are thinking aloud in a second language and a bare pause could be read as lost words or a dropped line. When delivering prepared content, a deliberate pause is stronger than a phrase (ch18.2, ch18.3). Have repair phrases ready for when you lose the thread or cannot recall a word: "Let me rephrase that"; "I don't know the exact word, but it's something like..." and explain the word by describing it.
 - **Evidence**: general.
 - **Does not hold when**: the other person is waiting for a yes or no; give it, then explain.
 

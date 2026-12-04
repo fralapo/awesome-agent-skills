@@ -102,3 +102,8 @@
 **Replacement rate** - pension as a share of earnings before retirement (ch17)
 **Statutory versus economic incidence** - the party legally paying a tax versus the party who ends up bearing its cost (ch10)
 **Stablecoin** - privately issued token meant to hold a fixed value through reserves and redemption rights (ch15)
+**Business cycle** - alternation of expansion and contraction; not strictly periodic and hard to forecast (ch18)
+**First print (statistic)** - the first published value of a figure, later revised (ch18, ch14)
+**GDP** - total market value of final goods and services produced within a country in a period; excludes unpaid work and says nothing on distribution (ch18)
+**Inflation aim (euro area)** - stated aim of inflation near 2% over the medium term, measured symmetrically (ch18)
+**Recession dating** - official declaration by a committee weighing depth, breadth and duration, announced months after the turn (ch18)

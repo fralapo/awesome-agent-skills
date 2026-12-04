@@ -63,5 +63,18 @@ Small spaced steps; duplicate the winner; watch frequency, click-through, cost p
 - Out-of-home and programmatic: role, metric, exit criterion; verify visibility and viewability.
 - Never fix limited learning by optimising for a shallower event; never pause automatically on early data.
 
+## Added in the reroute pass
+- Loop: measure, one hypothesis, one change, measure; weekly quick check, monthly review, written reason per budget move.
+- Test budget = variants x days x minimum spend per variant; fewer variants, more budget each; small spend is inconclusive, not a loss.
+- Order of levers: creative on fixed audience, then audience with the winner, then offer or format; the winner becomes the control (new hook same body, or same hook new body).
+- Native experiments: split traffic not budget at 50%, discard first week, four to six weeks, one variable, one metric (dated platform rules).
+- Cost per winner = (test spend + production) / winners; expect most creatives not to win; rotate creators every few weeks.
+- Vertical = more budget on the winner; horizontal = more groups, audiences, copies; define the terms in the team (sources reverse them).
+- Sponsor only posts with a signal beyond likes; compare organic results in equivalent windows before and after.
+- Creative matches objective: price and product early for sales; call to action identical in video, text, button.
+- Competitor log: one row per concept, with a test idea; a competitor ad is a hypothesis, never a template.
+- Product listing campaigns: the feed is the ad; check price, image and availability before cutting a product; negatives exact or phrase.
+- Marketplace launch: judge the listing on the first 40-50 clicks against break-even before restocking (rule of thumb).
+
 ## Never
 Judge by clicks alone; trust ad-strength scores as performance; pin all assets; share customer lists without a consent basis; evade a rejection; let automation change spend unreviewed.

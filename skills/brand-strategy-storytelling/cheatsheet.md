@@ -153,3 +153,12 @@ Red flags: positioning with no alternative; guideline with only colour codes; "d
 Formulas: **Value proposition test**: for whom, which problem, which result, compared with what. **Voice package**: three traits with examples, three never-dos, four scales, one payoff. **Claim audit**: claimed, evidence, scope, verifier. **Personal sentence**: who you work for, on which problem, with what proof; ten-second test.
 
 Red flags: all content one story type; a slogan with no monthly behaviour; "eco-friendly" with no scope; a name checked only by a web search; staff posting by order; values listed with no counter-proof; purpose that changes no decision; a premium price with no references; a voice described only by adjectives.
+
+## Stable Core, Local Claims, AI Names, Purpose First (Ch19)
+
+- **Core to messages**: three answers (who it is for, how it differs, what it does for customers) stay; campaign messages re-express them.
+- **Champion vs objections**: differentiated value to the champion; IT, procurement, legal, security objections in their own materials.
+- **Local USP**: substitution test against the shop next door; show it at every touchpoint (signage, colours, tone, email address, social).
+- **AI names and slogans**: generate wide, screen for prior use, other-language meanings and factual claims, then professional clearance.
+- **Values walked through**: three columns (declared value, where the candidate meets it, what they see); confirm and date every reply.
+- **Purpose first (contested)**: why, then how, then what for internal direction; start from audience for market-facing claims.

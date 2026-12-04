@@ -66,7 +66,7 @@ A call to action (CTA) converts when the **value looks high, the risk looks low,
 
 ## 3.9 Exit-intent pop-ups
 - **Principle**: Exit-intent detection depends on the device. On desktop it watches the pointer moving toward browser controls; on mobile it relies on fast upward scrolling, inactivity or the back button, which are noisier signals.
-- **Moves**: Show it on high-intent pages (cart, checkout, pricing) and only after obvious usability problems are fixed. Give the close button the same visual weight as the offer, keep touch targets at least 44 by 44 pixels, allow one per session, test with the keyboard, and measure views and closes with events.
+- **Moves**: Show it on high-intent pages (cart, checkout, pricing) and only after obvious usability problems are fixed. Give the close button the same visual weight as the offer, keep touch targets at least 44 by 44 pixels, allow one per session, test with the keyboard, and measure views and closes with events. Mobile is usable only under these rules, with a noisier trigger and a test against a no-pop-up control: the blanket warning against exit pop-ups on mobile in 3.3 applies to aggressive, identical, hard-to-close versions, not to ones that follow these rules.
 - **Evidence**: practitioner; vendor figures are not reproduced.
 - **Does not hold when**: The pop-up collects an email without valid consent; consent is a regulated topic (data protection, Italy/EU, snapshot 2026-12-04): verify the current text.
 - **Hand-off**: Experiment design for any of these is in [ch10](ch10-experiment-design-and-statistics.md).

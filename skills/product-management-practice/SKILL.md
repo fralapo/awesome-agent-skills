@@ -1,6 +1,6 @@
 ---
 name: product-management-practice
-description: "Product management practice for digital products: jobs to be done, discovery, North Star metrics, strategy construction, trade-offs and objectives, requirements and story maps, premortems, MVPs, design sprints, value proposition fit and product-market fit signals, outcome-based roadmaps, prioritisation (MoSCoW, RICE, ICE), product marketing, onboarding and activation, launch planning and gates, staged rollouts, migrations, delivery methods (Scrum, Kanban), project closure and build-versus-buy. Use when the user shapes what to build and why, defines a strategy, writes requirements, builds a roadmap, ranks work, plans a launch or rollout, or closes a project. Labels practitioner views versus primary sources; platform rules are dated snapshots to verify. Interface craft goes to ux-ui-expert, engineering to software-engineering-practice, workshops to workshop-facilitation, business models to startup-and-business-models."
+description: "Product management practice for digital products: jobs to be done, discovery, North Star metrics, strategy construction, trade-offs and objectives, requirements and story maps, premortems, MVPs, design sprints, value proposition fit and product-market fit signals, outcome-based roadmaps, prioritisation (MoSCoW, RICE, ICE), product marketing, onboarding and activation, launch planning and gates, staged rollouts, migrations, delivery methods (Scrum, Kanban), project closure, build-versus-buy, growth experiments, small-team OKRs, B2B approvals. Use when the user shapes what to build and why, defines a strategy, writes requirements, builds a roadmap, ranks work, plans a launch or rollout, or closes a project. Labels practitioner views versus primary sources; platform rules are dated snapshots to verify. Interface craft goes to ux-ui-expert, engineering to software-engineering-practice, workshops to workshop-facilitation, business models to startup-and-business-models."
 allowed-tools:
   - Read
 argument-hint: [product question, requirement, roadmap, ranking or rollout problem, or chapter number]
@@ -40,6 +40,11 @@ This skill structures **what to build, for whom, in what order and how to know i
 | Write a strategy, objectives, trade-offs | ch02 (2.7 to 2.10) | ch05 |
 | Plan or review a launch | ch07 (7.3 to 7.6) | ch04 (4.11) |
 | MVP, design sprint, value fit | ch04 (4.7 to 4.10) | ch07 |
+| Design thinking with lean tests, desirability-feasibility-viability | ch04 (4.12, 4.13) | ch01 |
+| Growth experiments, A/B and A/A tests | ch04 (4.14) | ch05 (5.8) |
+| Objectives in a small company | ch02 (2.11) | ch02 (2.10) |
+| Promise versus what the product delivers | ch07 (7.8) | ch07 (7.7) |
+| B2B project approvals and stakeholders | ch08 (8.12) | ch03 (3.2) |
 | Quick rules | [cheatsheet](cheatsheet.md) | glossary |
 
 ## Core Principles
@@ -59,13 +64,13 @@ This skill structures **what to build, for whom, in what order and how to know i
 | # | Chapter | Covers |
 |---|---|---|
 | 01 | [The Product, the Job and Discovery](chapters/ch01-product-jobs-and-discovery.md) | Product definition, one user/action/outcome, jobs to be done, discovery, benchmark, feature checks |
-| 02 | [Direction, Strategy, Positioning and Metrics](chapters/ch02-direction-strategy-and-metrics.md) | North Star, vision-strategy-roadmap, positioning grid, innovation kinds; role and lifecycle, vision and mission, building a strategy, focus and trade-offs, competitors and assumptions, objectives and initiatives |
+| 02 | [Direction, Strategy, Positioning and Metrics](chapters/ch02-direction-strategy-and-metrics.md) | North Star, vision-strategy-roadmap, positioning grid, innovation kinds; role and lifecycle, vision and mission, building a strategy, focus and trade-offs, competitors and assumptions, objectives and initiatives, objectives in small companies |
 | 03 | [Requirements, Context and Story Maps](chapters/ch03-requirements-and-story-maps.md) | Context sheet, lists, requirement quality, story maps, tenants, document |
-| 04 | [Risk, Minimum Versions, Hypotheses and Fit](chapters/ch04-risk-experiments-and-fit.md) | Premortem, contingency, behavioural signals, hypotheses, fit signal; four risks, MVP, problem framing, design sprint, value proposition fit, further fit signals |
+| 04 | [Risk, Minimum Versions, Hypotheses and Fit](chapters/ch04-risk-experiments-and-fit.md) | Premortem, contingency, behavioural signals, hypotheses, fit signal; four risks, MVP, problem framing, design sprint, value proposition fit, further fit signals, design thinking with lean tests, desirability-feasibility-viability, growth experiments |
 | 05 | [Roadmaps, Inputs and Communication](chapters/ch05-roadmaps.md) | Inputs, horizons, tree, traps, measurement, audiences, formats |
 | 06 | [Prioritisation](chapters/ch06-prioritisation.md) | Filter, MoSCoW, RICE, ICE, satisfaction view |
-| 07 | [Product Marketing, Onboarding and Launch](chapters/ch07-product-marketing-and-onboarding.md) | Role split, progress indicators; launch planning, gates, timeline, after launch, time to value |
-| 08 | [Rollout, Migration and Delivery](chapters/ch08-delivery-rollout-and-migration.md) | Staged rollout, minimum data, migration; delivery, Scrum, Kanban, indicators, predictive versus adaptive, working method, closure, build-or-buy |
+| 07 | [Product Marketing, Onboarding and Launch](chapters/ch07-product-marketing-and-onboarding.md) | Role split, progress indicators; launch planning, gates, timeline, after launch, time to value, promise versus delivery |
+| 08 | [Rollout, Migration and Delivery](chapters/ch08-delivery-rollout-and-migration.md) | Staged rollout, minimum data, migration; delivery, Scrum, Kanban, indicators, predictive versus adaptive, working method, closure, build-or-buy, B2B approvals as milestones |
 
 ## Related Skills
 - `ux-ui-expert`, `workshop-facilitation`, `software-engineering-practice`, `startup-and-business-models`, `customer-research-and-journey`, `marketing-mba`, `brand-strategy-storytelling`.

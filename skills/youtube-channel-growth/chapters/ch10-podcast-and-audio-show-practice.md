@@ -69,6 +69,11 @@ An audio show follows a fixed sequence: purpose and audience first, then format,
 - **Moves**: Publish clips over the days following the episode, each with a link to listen, so every clip points back to the show; keep a record of which clip brings listeners. Any clip tool is a first draft: review every clip (see ch06.4). Link and clip rules depend on each platform. Measure against the goal chosen in 10.1, with the source and definition of every figure noted.
 - **Evidence**: practitioner.
 
+## 10.11 Study similar shows and ask how listeners arrive (addition)
+- **Principle**: Describe the target as one concrete person, and study similar shows before choosing the angle: the gap is usually an angle on a topic, not a new topic.
+- **Moves**: Listen to about five similar shows and note length, frequency, tone, structure and what they leave out. Ask how listeners find the show: those who arrive through social feeds need short clips; those who search need clear titles and descriptions.
+- **Evidence**: practitioner; discovery habits differ by market and are not measured here.
+
 ## Common Mistakes
 - Choosing equipment before the audience.
 - Launching with one episode and no calendar.

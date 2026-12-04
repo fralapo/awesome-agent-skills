@@ -1,6 +1,6 @@
 ---
 name: workshop-facilitation
-description: "Workshop facilitation: how to plan, run and follow up workshops that end in decisions. Covers agendas (collect, choose, create, commit), the facilitator role and neutrality, instructions and timeboxing, silent-first techniques (note-and-vote, dot voting, decider), difficult participants and the parking lot, alignment exercises (long-term goal, sailboat retrospective, OKR workshop), ideation and decision techniques (How might we, Crazy Eights, Lightning Decision Jam, effort-impact matrix), the design sprint day by day, strategy and brand workshops, remote facilitation, and follow-up and pricing basics. Use whenever the user is planning or running a workshop, kickoff, retrospective, design sprint or strategy session, needs to align a team or client on a goal, wants ice-breakers, voting or prioritisation exercises, an agenda with timings, remote or hybrid facilitation, or help with a dominating or derailing participant, even if they never say 'facilitation'."
+description: "Workshop facilitation: how to plan, run and follow up workshops that end in decisions. Covers agendas (collect, choose, create, commit), the facilitator role and neutrality, instructions and timeboxing, silent-first techniques (note-and-vote, dot voting, decider), difficult participants and the parking lot, alignment exercises (long-term goal, sailboat retrospective, OKR workshop), ideation and decision techniques (How might we, six hats, Crazy Eights, Lightning Decision Jam, effort-impact matrix), the design sprint day by day, strategy and brand workshops, remote facilitation, and follow-up and pricing basics. Use whenever the user is planning or running a workshop, kickoff, retrospective, design sprint or strategy session, needs to align a team or client on a goal, wants ice-breakers, voting or prioritisation exercises, an agenda with timings, remote or hybrid facilitation, or help with a dominating or derailing participant, even if they never say 'facilitation'."
 allowed-tools:
   - Read
   - Grep
@@ -73,7 +73,7 @@ This skill is the **facilitator and workshop designer**: it owns the process by 
 | [ch03](chapters/ch03-running-the-session.md) | Running the Session | What/Why/How, repetition rule, together alone, note-and-vote, energy |
 | [ch04](chapters/ch04-group-dynamics-and-difficult-participants.md) | Group Dynamics and Difficult Participants | Decider, parking lot, four types, escalation, breakouts |
 | [ch05](chapters/ch05-alignment-and-goal-setting.md) | Alignment and Goal Setting | Long-term goal + key questions, sailboat retro, OKR workshop |
-| [ch06](chapters/ch06-ideation-and-decision-techniques.md) | Ideation and Decision Techniques | HMW, 10-for-10, lightning demos, Crazy Eights, LDJ, heat map to super vote |
+| [ch06](chapters/ch06-ideation-and-decision-techniques.md) | Ideation and Decision Techniques | HMW, 10-for-10, lightning demos, Crazy Eights, LDJ, heat map to super vote, why individual first, judgement phases, six hats |
 | [ch07](chapters/ch07-design-sprint.md) | The Design Sprint, Day by Day | Formats, prep, map, test flow, storyboard, prototype, testing |
 | [ch08](chapters/ch08-strategy-and-marketing-workshops.md) | Strategy, Marketing, Brand Workshops | Strategy sequence, growth experiments, positioning moves, design-thinking intro |
 | [ch09](chapters/ch09-remote-facilitation.md) | Remote and Online Facilitation | Half-day timetable, pre-filled boards, dot copying, homework |
@@ -98,6 +98,7 @@ This skill is the **facilitator and workshop designer**: it owns the process by 
 - **Sprint questions** -> ch05, ch07
 - **Storyboard** -> ch07
 - **User tests** -> ch07
+- **Why silent-first works, no-criticism rule, HMW width, six thinking hats** -> ch06
 - **Remote** -> ch09
 
 ## Review Checklist (agenda)

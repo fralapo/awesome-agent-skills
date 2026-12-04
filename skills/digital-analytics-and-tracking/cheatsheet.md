@@ -162,5 +162,16 @@ CRM and survey data are personal data (legal basis, notice, retention); outcomes
 | Data strategy | Decision first; owner per discipline; name the analysis type; count comparisons; one plan row per initiative |
 | Assistant on exports | Test on a reported period; ask permission before uploading client data |
 
+## Late Additions: Parameters, Checkout, Forms, Models, LTV
+| Item | Rule |
+|---|---|
+| Ad traffic by click parameter | Anchor the pattern; "contains" and exact behave differently; test a URL in preview; check which value is kept when automatic and manual tagging both run |
+| Checkout step numbers | Fix before tracking, include optional and guest steps; history is not recalculated when they change |
+| Platform form vs landing page | Instant form: conversion stays in the platform; landing page: send conversion events; optimise by where it is recorded |
+| Mix model inputs | Sales series, spend per channel, promotions, price, distribution, external factors; adstock and saturation curve per channel |
+| Generalising lift | Randomised tests on sampled tactics train a lift model; check it on new tests before use |
+| LTV curve | By first source or launch week; stable identifier needed, cleared cookies inflate users |
+| Consent order (verify the current text) | Default state, consent solution, tags; test accept-all and reject-all in preview |
+
 ## Regulated Items, Cookies and Server-Side (Italy/EU, verify the current text)
 A user in reports is a browser-and-device label; browser policy and device permissions change, so no plan rests on one mechanism; server-side forwarding still checks consent at every step; hashed identifiers only with a lawful basis; exports of user-level data follow retention rules; external data for targeting is constrained.

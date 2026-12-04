@@ -1,12 +1,12 @@
 ---
 name: copywriting-and-email-marketing
-description: "Copy craft and email programmes: writing with a goal, headlines, hooks, subject lines and calls to action, AIDA/PAS/BAB, stories and persuasion, plain language, voice, style guides and claims registers, copy for ads, social, short video, product pages, interface text and cold outreach, newsletters, launch and sales-peak mail, lifecycle automations (welcome, trial, cart, win-back, sunset), segmentation and tags, SMS, proposals and re-contact, deliverability, consent, list hygiene, copy tests and briefing AI assistants. Use when writing or reviewing copy or messages, planning an email or SMS programme, fixing mail that lands in spam, or setting up copy tests. Regulated points are dated Italy/EU theory. Scope: no legal advice; brand positioning, landing-page conversion and paid media are handed off."
+description: "Copy craft and email programmes: writing with a goal, headlines, hooks, subject lines and calls to action, AIDA/PAS/BAB, stories and persuasion, plain language, voice, style guides and claims registers, copy for ads, social, short video, product pages, interface text and cold outreach, newsletters, launch and sales-peak mail, lifecycle automations (welcome, trial, cart, win-back, sunset), segmentation and tags, SMS, proposals and re-contact, deliverability, consent, list hygiene, copy tests, send timing, press releases and personal-brand pages and briefing AI assistants. Use when writing or reviewing copy or messages, planning an email or SMS programme, fixing mail that lands in spam, or setting up copy tests. Regulated points are dated Italy/EU theory. Scope: no legal advice; brand positioning, landing-page conversion and paid media are handed off."
 allowed-tools: Read
 argument-hint: [copy task, channel, email flow, or chapter number]
 ---
 
 # Copywriting and Email Marketing
-**Chapters**: 11 | **Corpus**: practitioner, vendor and platform guidance on copy and email | **Generated**: 2026-12-04
+**Chapters**: 12 | **Corpus**: practitioner, vendor and platform guidance on copy and email | **Generated**: 2026-12-04
 
 ## Role and Boundaries
 
@@ -46,6 +46,8 @@ Diagnose first: who is the reader, what action should they take, in which channe
 | A/B tests, AI-assisted drafting and review | [ch09](chapters/ch09-testing-and-ai-assisted-drafting.md) | ch01 |
 | SMS, choosing a channel for a message | [ch10](chapters/ch10-sms-and-channel-roles.md) | ch07, ch08 |
 | Message architecture, re-contact, proposal, follow-up, project email | [ch11](chapters/ch11-messaging-proposals-and-relationship-email.md) | ch04, ch06 |
+| Press release, journalist outreach, personal-brand page text | [ch12](chapters/ch12-press-releases-media-relations-and-personal-brand-pages.md) | ch04, ch05 |
+| Send day and time, brand recognisability in email, date-triggered flow set-up | [ch06](chapters/ch06-email-campaigns-newsletters-and-subject-lines.md) (6.11 to 6.13) | ch07 (7.10b) |
 | Launch or open-cart sequence | [ch06](chapters/ch06-email-campaigns-newsletters-and-subject-lines.md) (6.8) | ch07 |
 | Quick rules and checks | [cheatsheet](cheatsheet.md) | glossary |
 
@@ -78,8 +80,9 @@ Diagnose first: who is the reader, what action should they take, in which channe
 | 09 | [Testing and AI-Assisted Drafting](chapters/ch09-testing-and-ai-assisted-drafting.md) | One-element tests, metric first, briefing an assistant, review before send, constrained briefs |
 | 10 | [SMS and Channel Roles](chapters/ch10-sms-and-channel-roles.md) | Channel by job, SMS for urgent and transactional, frequency and windows, two-way SMS, welcome and segments |
 | 11 | [Messaging, Proposals and Relationship Email](chapters/ch11-messaging-proposals-and-relationship-email.md) | Value-based messages, message-market fit, re-contact, proposals, follow-up, project email, reusable replies |
+| 12 | [Press Releases, Media Relations and Personal-Brand Pages](chapters/ch12-press-releases-media-relations-and-personal-brand-pages.md) | Release structure, journalist relationships, one-action personal page |
 
-Extended sections: ch03 (3.7 leave a part to complete), ch05 (5.7 short video and captions, 5.8 final copy before layout), ch06 (6.8 launch and open cart, 6.9 clarity rules, 6.10 study other newsletters), ch07 (7.7 to 7.12 automation system, trial, cart, dates and scores, tags, total load and win-back by reason), ch08 (8.6 inactivity windows, 8.7 pre-send check and warm-up), ch09 (9.4 constrained briefs).
+Extended sections: ch06 (6.11 send timing, 6.12 brand recognisability, 6.13 launch subject), ch07 (7.10b clean date field), ch09 (9.5 AI subject lines), ch03 (3.7 leave a part to complete), ch05 (5.7 short video and captions, 5.8 final copy before layout), ch06 (6.8 launch and open cart, 6.9 clarity rules, 6.10 study other newsletters), ch07 (7.7 to 7.12 automation system, trial, cart, dates and scores, tags, total load and win-back by reason), ch08 (8.6 inactivity windows, 8.7 pre-send check and warm-up), ch09 (9.4 constrained briefs).
 
 ## Topic Index
 - **Headline, hook**: ch02 (2.1, 2.4). **CTA**: ch02 (2.7). **Scanning**: ch01 (1.2). **Reading level**: ch01 (1.4).
@@ -95,6 +98,7 @@ Extended sections: ch03 (3.7 leave a part to complete), ch05 (5.7 short video an
 - **Launch sequence, open cart**: ch06 (6.8). **Inactivity windows**: ch08 (8.6). **Warm-up, pre-send check**: ch08 (8.7).
 - **Proposal, re-contact, follow-up**: ch11 (11.3 to 11.5). **Key message testing**: ch04 (4.5), ch11 (11.2).
 - **Short video captions**: ch05 (5.7).
+- **Press release, media relations, personal-brand page**: ch12. **Send time**: ch06 (6.11). **Date field for automations**: ch07 (7.10b).
 
 ## Related Skills
 - `brand-strategy-storytelling`: positioning, brand story, tagline strategy.

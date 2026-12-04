@@ -52,6 +52,12 @@ How to test copy without fooling yourself, and how to use a writing assistant as
 **Trade-off.** Tight constraints cut filler and can flatten a lively voice.
 **Does not hold when.** There is no customer language yet; interview first (1.9).
 
+## 9.5 AI for subject lines and segment versions: variants, not proof
+**Principle.** AI helps generate variants and segment ideas but does not replace judgement. The public sources reviewed did not measure AI's effect on subject lines, so any claim of higher open rates is unverified.
+**Moves.** Give the model the reader's profile, the goal and the tone; ask for five subject lines, choose two and test them (9.1). Rewrite the same email for two distinct segments. Read everything before sending: generic sentences and identical enthusiasm in every line reduce trust.
+**Evidence.** general; no measured effect found.
+**Does not hold when.** The list is too small to test; then choose by judgement and review over several sends.
+
 ## Checklist
 1. Metric and stopping rule before the test.
 2. One element changed.

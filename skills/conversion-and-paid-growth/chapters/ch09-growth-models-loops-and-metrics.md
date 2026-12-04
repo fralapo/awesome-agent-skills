@@ -86,7 +86,7 @@ Growth work treats the whole path from first arrival to return as one system and
 
 ## 9.12 Choosing a lifecycle model
 - **Principle**: No single lifecycle model fits every product; choose by the business question.
-- **Moves**: For digital products the five-stage AARRR sequence (acquisition, activation, retention, referral, revenue) finds where users are lost early; a stage-based lifecycle model suits managing an ongoing subscription relationship. Typical metrics per stage: new sign-ups and acquisition cost; activation rate and time to the first aha moment; return rate and churn; invitations sent and conversion of those invited; recurring revenue and revenue per user. Define "activated" precisely for the product (for a shop the first purchase, for software a completed profile).
+- **Moves**: For digital products the five-stage AARRR sequence (acquisition, activation, retention, referral, revenue) finds where users are lost early; a stage-based lifecycle model suits managing an ongoing subscription relationship. Typical metrics per stage: new sign-ups and acquisition cost; activation rate and time to the first aha moment; return rate and churn; invitations sent and conversion of those invited; recurring revenue and revenue per user. Define "activated" precisely for the product (for a shop the first purchase). For software, a completed profile is only a setup step, not activation unless data shows it predicts retention; activation is the first meaningful use that delivers value, found from cohort data ([ch11](ch11-activation-retention-and-product-led-growth.md) 11.4).
 - **Evidence**: vendor-benchmark for the metric list; definitions vary between sources, so adapt them.
 
 ## 9.13 Reading a launch, loop yield and growth that lasts

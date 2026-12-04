@@ -50,6 +50,19 @@ Evidence labels: primary-source, platform-statement, vendor-benchmark, practitio
 - **Word portraits stay readable**: viewers see the image first, so the portrait needs high contrast and clear face zones; use a high-contrast black-and-white portrait as the displacement source, a large justified block of bold condensed capitals with tight leading and a modest displacement, then check the message still reads in the free zones. Test the workflow on your own file. (practitioner)
 - **Trade-off**: each effect adds distinctiveness and removes legibility or file simplicity; keep one per piece.
 
+## 22.7 Illustrated and Painted Looks from a Photograph
+- **Principle**: An illustrated look comes from taking information away: less detail, stronger outlines, fewer colours. A watercolour look depends more on paper texture and irregular edges than on the filter itself. (general for the illustrated look; practitioner for the watercolour recipe)
+- **How it works**: Smoothing or painterly filters simplify the surface, a posterise step cuts the number of colours, and an edge filter draws outlines; sharpening and noise reduction keep the result clean. For watercolour, the colour comes from a painterly filter, the outline sits in a multiply layer, and a paper texture sits in multiply under the effect.
+- **Moves**:
+  1. Run the filters as editable smart filters so strength can be changed later.
+  2. Mask the effect off faces and key details, and vary its strength between foreground and background so the image keeps a hierarchy.
+  3. For watercolour, reveal the painted area with a mask painted in a textured brush, varying tip and size so the edge is irregular; the mask comes after the filters.
+  4. Keep a clean copy of the photograph and the effect group, as in ch05.
+- **Evidence**: general; settings quoted in different guides are close but not the same.
+- **Sources disagree**: exact filter values differ between guides and between software versions; treat every number as a starting point and judge by eye at the final size. When a painterly filter is missing, a dry-brush style filter is the reported fallback.
+- **Trade-off**: A strong stylisation hides flaws and unifies a set, and it removes the detail some subjects need (products, small print).
+- **Does not hold when**: the photograph itself is the content (a product shot, a document, a portrait that must stay recognisable); then limit the effect to the background. Photo retouching and capture belong to the photography and image-editing skill; clicks in the program: `photocraft-expert`.
+
 ## Common Mistakes
 - A different image treatment on each piece of a set.
 - Text placed on a detailed photo with only a drop shadow to protect it.
@@ -66,3 +79,4 @@ Evidence labels: primary-source, platform-statement, vendor-benchmark, practitio
 5. Pattern subordinate and texture singular; print-tested?
 6. Balance mode chosen once; layout checked mirrored; reading direction considered?
 7. Each effect improves the message, and the text still reads without it?
+8. Illustrated or painted look: effect editable, faces and key details masked, edge irregular, clean copy kept?

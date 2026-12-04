@@ -65,6 +65,23 @@ How keyword-driven campaigns are planned and tended: intent grouping, match type
 - **Trade-off:** More variants, better match, more upkeep.
 - **Does not hold when:** Volume is too low to justify more than one page.
 
+## 7.9 Marketplace advertising by product phase
+- **Principle:** Advertising goals change with the product lifecycle: at launch the aim is visibility, first sales and first reviews; in growth, spend follows real search terms; at maturity, spend goes where profit is proven.
+- **How it works:** Each phase has its own objective and budget ceiling; keywords move from broad discovery to controlled manual campaigns as data arrives (ch07.6). On a small launch budget the conversion rate of the first few dozen clicks is enough to judge whether the listing converts profitably before restocking.
+- **Moves:** Track conversions over the first 40 to 50 clicks, compare the rate with break-even (ch01.2) and reorder stock only once the page is shown to convert (one practitioner testimony; a rule of thumb, not a statistical threshold). Make sure stock can cover demand before pushing the budget.
+- **Evidence:** general (phase convention, not a standard); practitioner (click count).
+- **Trade-off:** Phase boundaries are judgement calls.
+- **Does not hold when:** Stock or price changes make early conversion data unrepresentative.
+
+## 7.10 Standard product listing campaigns and the feed
+- **Principle:** Standard product listing campaigns match products to searches through the feed rather than through keywords, charge per click and give more direct control over bids and product groups than automated feed-linked campaigns (ch08.6). The feed is the ad: targeting is product-based and the creative comes from feed attributes, title included, because other asset types are not available for this campaign type.
+- **How it works:** Choose this type when you need product-level control or a clean benchmark against automated campaigns. Bid strategies include manual cost per click, target ROAS, maximize clicks and maximize conversion value; reporting, share of impressions and bid simulation help find opportunities (platform-statement, dated list). Optimise on two axes: what people search for, and which product spends. Search terms that spend without sales become negatives; products that spend without sales are checked for price, image and availability before bids are lowered or they are excluded.
+- **Moves:** Spend the effort on feed titles and images rather than campaign settings; use custom labels to give different bids to margin or season groups. Review weekly: sort products by spend, find those spending without sales, verify price, image and availability, and only then lower the bid or exclude; with less than a week of data conversion lag distorts the picture, so wait. Prefer exact or phrase negatives: broad or single-word negatives can block useful traffic, so compare against a control before drawing conclusions from a change (one account's testimony, not verified).
+- **Evidence:** platform-statement (mechanism, asset availability, bid strategies; dated); general (two-axis review); practitioner (negatives caution).
+- **Trade-off:** More manual work than automated types; clearer reading of where spend goes.
+- **Does not hold when:** The feed is poor or the catalogue changes daily without an owner.
+- **Risk:** Excluding or cutting a product for spending without sales when the cause is its price, image or stock. Check those first.
+
 ## Checklist
 1. Keywords grouped by intent; one landing page per intent.
 2. Negatives reviewed against search terms; effect on reach checked.

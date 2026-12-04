@@ -63,5 +63,11 @@ Builder is not the judge · plan -> adversarial review by a second tool -> reply
 ## Building and Testing Agents with Workflow Tools (ch10)
 Trigger -> steps -> output; code for logic and dates, model for judgement · generated workflow = skeleton · tool description = contract; one workflow per operation; publish/activate it · narrow scopes, expiring keys in env files · same embedding model both sides; sources and dates on chunks · availability and totals from tools, not words · test: plumbing (test vs production endpoint), each step, end to end, edge cases, misuse, repeat run, polling limits, scale gradually, human approval, logs and cost per task, kill switch.
 
+## Plan First and App Builders (ch11)
+Several files touched: plan mode, ask for the plan and questions, read the file list, approve, keep the plan as a progress file · narrow requests, not "improve this" · builder prompt: product, audience, one key action, layout order top to bottom · build by components with real text · per screen list empty, loading, error and signed-in/signed-out states · requirements document: overview and non-goals, roles, core data, access rules, design, architecture rules, glossary, references · one change per prompt, name what stays untouched, style in project instructions.
+
+## Small Additions (ch03, ch08, ch09)
+Generated snippet for a live page: real element HTML, exact output, no personal data, missing element handled, locale number formats tested, staging copy and console check (ch03 s9) · model inside a product: pin the version, rerun control prompts after any change (ch08 s13) · project file: team rules, release steps, files not to touch, checks to pass; absolute rules as hooks or required tests (ch09 s8).
+
 ## Hand-offs
 Roll-out in a company (training, company knowledge, customer assistants, return) → `ai-adoption-in-organizations` · UI/UX decisions → `ux-ui-expert` · spec workshops → `workshop-facilitation` · pricing → `pricing-and-sales-negotiation` · visuals → `art-director` / `graphic-designer`.

@@ -60,6 +60,12 @@ Most visibility is lost not by weak content but by **events**: a launch that lea
 - **Risk**: marking up content users do not see (invented reviews). **Safe alternative**: markup describes what is visible ([5.13](ch05-technical-seo-and-indexation.md)). Eligibility is not a guarantee; case studies a platform reports are not guarantees.
 - **Evidence**: platform-statement.
 
+## 12.10 Native tools before an app
+- **Principle**: Before installing an SEO app, check whether native tools (the preview editor, redirect management, the import file) can do the job, then pick an app that solves one stated problem (compare 12.6).
+- **Moves**: state the problem first (duplicate titles, incomplete product data, redirects to import); read recent reviews; compare total monthly cost and speed impact; confirm that uninstalling leaves no code in the theme; avoid stacking overlapping apps.
+- **Evidence**: general.
+- **Does not hold when**: the native tool cannot do the job at the scale needed, such as thousands of redirects.
+
 ## Common Mistakes
 - Hiding the site at launch and not checking after go-live.
 - A rebuild with no old-to-new address map; everything redirected to the home page.

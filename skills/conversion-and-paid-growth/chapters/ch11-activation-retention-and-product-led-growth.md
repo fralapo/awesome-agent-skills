@@ -87,6 +87,14 @@ In product-led growth the product itself acquires, activates and retains users: 
 - **Moves**: Compare customers who stayed with those who left and find the first action that separates them; write the goal as the share of new customers doing it within a set number of days, with both numbers from your data (a link to retention does not prove the action causes it). Show progress with a visible checklist or bar; leaderboards can motivate but may discourage people at the bottom. Critics argue early gamification was often not fun and gave an artificial sense of achievement; long-term effects are unclear.
 - **Evidence**: general; no figures from the source.
 
+## 11.12 Payment retries follow the failure cause
+- **Principle**: Failed-payment recovery should follow the reason for the failure. A permanently declined payment (a stolen or lost card, a wrong number) will not succeed on retry until the customer provides a new payment method; a soft failure may.
+- **How it works / sequence**: A payment platform's documentation describes retries timed from dynamic signals, with a retry window and a maximum number of attempts that can be configured; defaults exist and change. (1) Set the retry window. (2) Decide in advance what happens at the end of the sequence: cancel, mark as unpaid, leave the subscription expired or pause it. (3) Tell the customer before each retry and give a direct link to update the card that does not require a login ([ch11](ch11-activation-retention-and-product-led-growth.md) 11.7).
+- **Moves**: Separate hard declines from soft failures in reporting, so that retries are not spent on cards that cannot work. Measure the recovered share per cause, not an overall figure.
+- **Evidence**: platform-statement. Any default number of attempts or days is orientation only; verify the current text.
+- **Does not hold when**: The business is one-off with no stored payment method; then the equivalent is the abandoned-order reminder ([ch15](ch15-shop-pages-checkout-and-offer-audit.md) 15.9).
+- **Regulated topic** (payments, renewals and notices to consumers, Italy/EU, snapshot 2026-12-04): verify the current text.
+
 ## Common Mistakes
 - Adding channels before the path to first value works.
 - Defining activation as sign-up.

@@ -43,6 +43,10 @@ Decision rules, compact tables, and quick heuristics. Every line helps DECIDE so
 - If the idea needs explaining to an outsider → the perception gap is open; fix the concept, not the caption.
 - If picture and headline say the same thing → change one of them.
 - If a persuasion lever is an invented stake (false scarcity, fake urgency) → drop it.
+- If a template is opened before the idea exists → write the concept sentence first ("For [person] who [problem], we show [idea] in [format] with [voice]"); if it will not complete, it is not yet a concept.
+- If one session both produces and chooses ideas → split them, and write the selection criteria before looking at the options.
+- If a stunt or surprise is remembered without the brand → it is not pertinent; pick the surprise that reinforces the promise.
+- If one asset is resized for video, audio, static and search → design a version per medium (opening, length, sound or visuals).
 - If a mapping (colour, shape) is cited as proof → treat it as a hypothesis and check with the actual audience.
 
 ### Creative Leader

@@ -90,3 +90,11 @@ Getting a tool, process or platform adopted is a product problem too. This chapt
 - **Evidence**: general; practitioner for the regret observation (one CIO, not a statistic).
 - **Trade-off**: Buying gives speed and dependence; building gives control and upkeep.
 - **Does not hold when**: A commodity used in a differentiating way needs its own judgement; large or regulated systems need more detail than a one-page template. Architecture detail goes to `software-engineering-practice`.
+
+## 8.12 B2B projects: approvals as milestones
+- **Principle**: Business-to-business projects have more decision-makers, contracts and approvals than consumer ones, so these steps belong in the plan as milestones, not as surprises.
+- **How it works**: Map the stakeholders and the approval each must give, including procurement and legal review, and schedule them as dated milestones with an owner. Keep the project charter with scope, out-of-scope items and a written change process.
+- **Moves**: Ask the client at kickoff who approves what and in which order; add a buffer to the approval steps rather than to the build.
+- **Evidence**: general.
+- **Trade-off**: Early mapping slows the start and removes late blocks.
+- **Does not hold when**: Approval times vary widely by client and cannot be assumed from one case. Contract and procurement terms depend on each agreement; verify the current text.

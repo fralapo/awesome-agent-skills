@@ -49,3 +49,11 @@
 **Tenant**: a customer account that may contain several users (ch03)
 **Walking skeleton**: top row of a story map, the smallest complete system (ch03)
 **Won't**: explicit exclusion for this release; say "not now" or "never" (ch06)
+
+Added terms (alphabetical):
+**A/A test**: test of two identical variants to check that measurement is sound (ch04)
+**Approval milestone**: dated step for a client approval, procurement or legal review in a B2B plan (ch08)
+**Desirability, feasibility, viability**: people want it, it can be built, it is economically sustainable (ch04)
+**Design thinking**: empathy, definition and ideation to understand people and write a credible problem (ch04)
+**Lean testing**: turning a solution into a numeric hypothesis with a threshold (ch04)
+**Promise-delivery match**: the offer is made only if the product sustains it, measured by progress not time spent (ch07)

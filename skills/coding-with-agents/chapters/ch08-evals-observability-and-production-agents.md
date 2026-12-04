@@ -102,6 +102,19 @@ Contested: some teams aim for full autonomy with exception handling; others hold
 
 Contested: whether fine-tuning is the next step or a last resort. This chapter treats it as a last resort, triggered by a measured gap.
 
+## 13. Pinning the Model Version Inside a Product
+**Principle.** When a model runs inside a product, its version is a dependency: fix it and detect behaviour changes with control tests.
+
+**How it works.** Section 5 notes that providers can change a model behind a stable name. A floating alias therefore changes your product without a release. A pinned version plus a small set of control prompts with expected results turns that change into something you notice.
+
+**Moves.** Pin the model version where the platform allows it. Keep a small set of control prompts with expected outcomes (deterministic checks first, section 1) and rerun them after any change of model, prompt, tool or data, and on a schedule. Record which version served each production run in the trace (section 6).
+
+**Evidence.** platform-statement (developer guidance); the number of control tests needed depends on the product and is not given.
+
+**Trade-off.** Pinned versions are eventually retired, so migration work is scheduled instead of surprising; the control set needs upkeep.
+
+**Does not hold when.** The platform offers no pinning: then the scheduled control run is the only protection.
+
 ## Common Mistakes
 - Judging a release by one run or one average.
 - Accepting an eval score of 100%.

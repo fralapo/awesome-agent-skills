@@ -90,3 +90,27 @@ Plans fail from assumptions nobody tested. This chapter covers how to surface ri
 - **Evidence**: practitioner.
 - **Trade-off**: A narrow target limits early volume and sharpens the signal.
 - **Does not hold when**: Samples of about forty answers are only directional; the 40% figure comes from one author's case study and is a heuristic, not a law; anecdotes do not replace the measure. Changing the product instead of the target, or pursuing growth before value, is the risk; narrow the target and prove value first.
+
+## 4.12 Design thinking and lean testing together
+- **Principle**: Design thinking helps understand people and generate solutions; lean testing checks whether the business model holds. The two complement each other: the first writes a credible problem, the second puts a number on the answer.
+- **How it works**: Start with empathy, definition and idea generation to write a problem statement (4.8). Then turn the chosen solution into a numeric hypothesis with a threshold (4.4) and test it with a minimum version (4.7).
+- **Moves**: Stop early if the research shows the problem is not felt by the people you studied; do not move to solutions to rescue the work already done. Declare the threshold before testing.
+- **Evidence**: primary-source.
+- **Trade-off**: Doing both adds a stage before building; it costs less than building for a problem nobody has.
+- **Does not hold when**: Design thinking has critics who fear it can be superficial. The lean approach fits poorly where prototyping is costly.
+
+## 4.13 Desirability, feasibility and viability
+- **Principle**: A good solution balances desirability (people want it), feasibility (it can be built) and viability (it is economically sustainable). It is a close relative of the four risks in 4.6, which add usability as a separate check.
+- **How it works**: Score each idea against all three, not only the one you like best. The process is iterative, not linear: when one criterion fails, return to an earlier step and change the idea or the segment.
+- **Moves**: Name for each idea which of the three is the weakest and test that one first with the cheapest experiment.
+- **Evidence**: primary-source.
+- **Trade-off**: Balancing three criteria slows a quick choice but prevents a solution that people want and nobody can pay for.
+- **Does not hold when**: A fixed constraint (a mandated system, a regulation) already decides one criterion; record it as a constraint (ch03, 3.2) and judge the other two.
+
+## 4.14 Growth experiments and measurement by product builders
+- **Principle**: People who build products can take part in acquisition, activation and retention experiments instead of leaving them to marketing alone. Validate an approach with small experiments before investing in it.
+- **How it works**: Agree with the data team that experiments are measured correctly. Be able to set up A/B tests and A/A tests (an A/A test checks that the measurement itself is sound). Choose metrics that mean something about the user: a saved profile says more than a click on "next". Visualise funnels and flows to see where people drop.
+- **Moves**: Write the metric and the decision it will drive before the test starts. Check the funnel step by step and test the step with the largest drop first.
+- **Evidence**: practitioner (single views; the role has no standard definition yet).
+- **Trade-off**: Shared ownership of growth needs close work with marketing and data, and can blur who decides.
+- **Does not hold when**: Traffic is too small for a controlled test; use interviews or a prototype (4.4) instead.

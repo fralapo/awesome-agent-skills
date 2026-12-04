@@ -97,6 +97,21 @@ Recurring situation → move. Each entry: When / Move / Trade-offs. Chapter in b
 **Move**: write the trigger, steps and "done"; code for logic, dates and lookups, model for judgement; let an assistant draft the flow but review it as a skeleton; expose it to the assistant as one workflow per operation with a contract-style description; scope keys and actions narrowly; test plumbing, each step, edge cases, misuse and repeat runs; ship as drafts with an approval point. [ch10, ch07]
 **Trade-offs**: slower than "it ran once"; avoids silent failures and unsafe effects.
 
+## Change touching many files
+**When**: a task spans several files or shared structure.
+**Move**: ask for a plan and questions first; read the file list against the spec and non-goals; edit and approve; keep the plan as a progress file; then execute step by step. [ch11, ch02]
+**Trade-offs**: one extra round trip; avoids an expensive wrong run.
+
+## Building screens with an AI app builder
+**When**: a generated interface or small app from prompts.
+**Move**: plan first (product, audience, key action, path); a short requirements document; one component per prompt with real text; list empty, loading and error states and signed-in/signed-out views; one change per prompt with the untouched parts named. [ch11]
+**Trade-offs**: more, smaller prompts; easier to find which step broke something.
+
+## AI-written snippet for a live page
+**When**: a tracking or page-tweak snippet is generated.
+**Move**: give the real element HTML, an exact output format, a ban on personal data and a missing-element rule; test empty values and locale number formats on a staging copy; check the console before publishing. [ch03]
+**Trade-offs**: review time on small code; avoids silent data errors.
+
 ## Test endpoint works, production does not
 **When**: a flow passes in the editor but never fires from the real source.
 **Move**: check it is saved, published or activated and flagged available to the protocol; use the production endpoint in production; confirm credentials and schedule; inspect run history. [ch10]

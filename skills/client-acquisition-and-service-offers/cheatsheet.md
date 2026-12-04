@@ -40,5 +40,14 @@ Invitations not passwords. Baseline first. Frequent updates early, monthly repor
 ## English (ch07)
 Clarity over grammar. Daily short spoken practice, record and listen next day. Five standard answers, three question stems, three-sentence introduction. Written summary after every call. Tax, legal, payment: ask a professional.
 
+## Prospecting and first clients (ch09)
+Offer sentence: for whom, one result, in what time, on what fixed basis, one differentiator; cannot say it in one sentence = still selling hours.
+Three levers, change one at a time: segment, first message, follow-up timing.
+Nothing yet: one sentence -> two or three honest pieces -> tell everyone you know -> every job becomes a written reference. Dry spell: weekly quota of direct conversations, not profile polishing.
+Brand message: person in charge, one specific reference, one proposal, one next step; kit only when asked.
+Marketplace: are my buyers there? what does the fee cost net? can I keep the client under the current terms? Time-box it.
+Sending work: few pieces most like their project, one result line each, links tested on a phone.
+Unsolicited commercial contact: Italy/EU snapshot 2026-12-04, verify the current text.
+
 ## Refuse (ch08)
 Fake or bought proof, link schemes, mass unsolicited messages, unkeepable guarantees, off-platform payment where forbidden, unreviewed AI output, mixing client data, advance-payment and sponsorship scams.

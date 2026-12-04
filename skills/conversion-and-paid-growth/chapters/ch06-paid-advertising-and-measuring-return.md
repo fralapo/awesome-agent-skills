@@ -13,6 +13,7 @@ Paid traffic is arithmetic before it is creativity. Decide the **maximum accepta
 - **Formula (Fact)**: CPA from paid clicks = cost per click divided by the conversion rate. With a click cost of 2 and a conversion of 1% the cost is 200 per result; at 10% it is 20. Compare it with the maximum.
 - **Moves**: Stop raising budget as CPA approaches the maximum; shift budget from channels above the threshold to those below. Investing in a first sale can be rational if repeat purchases reliably repay it; measure repeat purchase, do not assume it.
 - **Evidence**: Fact for the arithmetic; Practitioner consensus for the process.
+- **Sources disagree:** this section uses gross margin for a first, quick ceiling; [ch13](ch13-budget-break-even-and-scaling-paid-spend.md) 13.2 uses contribution margin (after shipping, fees, returns). Use gross margin while variable costs are unknown, and switch to contribution margin as soon as they are known, because gross margin overstates what you can pay.
 - **Does not hold when**: Margin or close rate is unknown. Estimate with a range and revisit; do not skip.
 
 ## 6.2 Preconditions

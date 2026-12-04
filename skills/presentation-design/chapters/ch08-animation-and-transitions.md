@@ -128,3 +128,12 @@ Evidence: practitioner.
 - **Trade-off**: fewer showy moments; practitioners generally prefer simple fades to moving shapes, and specific durations are individual opinions.
 - **Risk**: surprise visual effects can distract in a professional meeting, and keyboard shortcuts that trigger them can fire by accident when switching windows or handing over control. Safe alternative: rehearse on the same computer you will use and brief whoever shares the controls; shortcut behaviour changes between versions, so check it before the event.
 - **Risk**: long or decorative transitions break the rhythm of the talk. Safe alternative: a simple fade or no transition, kept to a fraction of a second.
+
+## Static Design First, Then Automatic Animation (addition)
+Evidence: practitioner.
+- **Principle**: Finish the static layout and check its reading order before adding automatic animation, because an automatic animation feature decides for itself which element enters first.
+- **How it works**: tools that animate a whole slide, or a whole deck, in one step choose the entrance order from layer or position, which often does not match the order of the message. A fixed layout makes the result predictable and any problem visible in the preview.
+- **Moves**: fix layout, hierarchy and text first; then apply the animation and watch the preview slide by slide. Keep a logical order such as title, then image, then text, and remove redundant effects. Export a test file and watch it on the device or channel where it will be published.
+- **Trade-off**: an extra review pass after the design is "done".
+- **Does not hold when**: the animation is the design itself (a hand-built morph sequence, see above); then the order is built deliberately from the start.
+- **Risk**: export formats and limits depend on the tool version and on what the tool supports. Safe alternative: test the final export early, not on the day.

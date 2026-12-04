@@ -54,6 +54,21 @@ Let the prospect experience a short, free scoping session instead of a sales cal
 - Cold-call pattern: introduce yourself and what you do, offer something useful for free with no commitment, accept whatever time they choose and let them bring colleagues.
 - Aim for the first meeting, not the job. Research the principals, find common ground, lead with their problem rather than your capabilities, call as well as email. When asked for capabilities, ask for their ideas about the problem. If you have no clients, make a spec piece as proof.
 
+## Proposal Additions: Recognition, Success Criteria, Proof and a Defensible Number
+Only what the sections above, ch16.9 and ch20.5 do not already say.
+- **Principle**: For services where the result depends on people, trust, references and a clear scope sell better than a list of features, and a proposal wins when the client recognises their own problem in it. (General for the B2B point, consulting-specific practice not tested against data; practitioner for the structure.)
+- **Moves**:
+  - **Open with the client's problem in their own words**, then scope and deliverables with exclusions, **phases with milestones**, the price linked to the results, payment terms and concrete next steps.
+  - State **success criteria** next to the expected results, so "done" and "worked" are both defined before work starts (ch09).
+  - Offer a **small, paid first phase** to lower the buyer's risk; put review, approval and start dates in the shared plan, and with a committee map who holds veto power (ch16.4, ch16.6).
+  - **Put proof inside the proposal**: measurable results from past clients and one or two testimonials, not only in the portfolio (ch20.6 on what a case must show).
+  - **Quote a figure you can defend.** Include a stated margin for delays and overruns (ch03 contingency): this is what makes the number defensible later. Practitioner guidance adds that lowering a price later is easier than raising one; read it as a reason to start from a figure you can hold, not as a plan to cut.
+- **Sources disagree:** ch07 above prefers a short form with no padding, while these proposal guides put proof in the document; reconcile by keeping the proof to one or two results and testimonials chosen for this client, and nothing else. Likewise, "lowering is easier than raising" sits against ch08 and ch09 (do not discount to close); the safe reading is to hold the price and trade scope or terms, using the margin for real overruns.
+- **Evidence**: practitioner; general for the trust point.
+- **Trade-off**: A proposal with phases and proof takes longer to write; spend it only after qualification.
+- **Does not hold when**: the buyer's template or tender fixes the structure (follow it, ch16.9).
+- Proposal, payment and contract terms are regulated: dated theory, Italy/EU, snapshot 2026-12-04; verify the current text with a professional.
+
 ## Example Phrasings
 - "A firm number needs a short discovery phase; based on what you have told me the build is likely in this range, assuming X and Y."
 - "You might be considering a larger firm for safety. Here is what you gain with a team that works directly with you, and here is the capacity I am committing to."
@@ -72,6 +87,7 @@ Let the prospect experience a short, free scoping session instead of a sales cal
 - [ ] Scope fixed in quantities with exclusions and change orders?
 - [ ] Options or one number, no hours?
 - [ ] Next step, validity date, and acceptance method clear?
+- [ ] Opens with the client's problem, success criteria stated, one or two proofs inside?
 
 ## Connects To
 - ch03 (bid numbers), ch04 (options), ch05 (discovery), ch09 (scope control).

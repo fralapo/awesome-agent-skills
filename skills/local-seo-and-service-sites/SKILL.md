@@ -12,7 +12,7 @@ argument-hint: [business type, problem, or chapter number]
 
 ## Role and Boundaries
 
-This skill **decides how a local service business becomes findable and chosen**: what the listing must say, which pages the site needs, how to earn and display reviews, which local signals are worth building, how to read a local rank map, and which shortcuts to refuse. It gives methods, decision rules and checklists; the business owns its facts, its customers and its compliance.
+This skill **decides how a local service business becomes findable and chosen**: what the listing must say, which pages the site needs, how to earn and display reviews, which local signals are worth building, how to read a local rank map and compare competitors, and which shortcuts to refuse. It gives methods, decision rules and checklists; the business owns its facts, its customers and its compliance.
 
 | This skill decides | This skill hands off |
 |---|---|
@@ -54,6 +54,8 @@ Diagnose first: business type (storefront, service-area, multi-site), what the o
 | Something is offered that sounds too easy | ch07 | ch02, ch04 |
 | Local social profile, small-radius ads, referral, shop-to-screen touchpoints | ch08 | ch02, ch06 |
 | What platforms state about ranking, descriptions, review policy | ch01 (1.8), ch02 (2.8) | ch07 |
+| Category intent, service wording, listing posts policy, site link | ch01 (1.10) | ch03 |
+| Read the local landscape and compare competitors on a fixed grid | ch06 (6.11) | ch01, ch04 |
 | General SEO or AI-answer questions | `seo-practice`, `geo-ai-visibility` | |
 | Quick lookup | [cheatsheet.md](cheatsheet.md), [glossary.md](glossary.md) | |
 
@@ -74,12 +76,12 @@ Diagnose first: business type (storefront, service-area, multi-site), what the o
 
 | # | Title | Key frameworks |
 |---|---|---|
-| [ch01](chapters/ch01-business-listing-and-data-consistency.md) | The Business Listing and Data Consistency | three local factors, storefront vs service area, categories, services, name rule, verification, suspension triggers, consistency test |
+| [ch01](chapters/ch01-business-listing-and-data-consistency.md) | The Business Listing and Data Consistency | three local factors, storefront vs service area, categories, services, name rule, verification, suspension triggers, consistency test, category intent, posts policy, listing-to-site link |
 | [ch02](chapters/ch02-reviews.md) | Reviews: Earning, Answering, Displaying | fair request flow, no gating, reply rules, negative reviews, sensitive sectors, embedding, disagreements |
 | [ch03](chapters/ch03-service-and-area-pages-without-duplication.md) | Service and Area Pages Without Duplicate Content | one page per service, gap analysis, area-page rule, reproducibility test, difference per page, indexing states |
 | [ch04](chapters/ch04-citations-and-local-links.md) | Citations, Local Links and Mentions | consistency audit first, verified platforms, local link sources, anchor and outreach limits, community forums |
 | [ch05](chapters/ch05-structure-of-a-service-business-site.md) | Structure of a Service-Business Site | home as listing landing, hierarchy, title and H1, first screen, prices, multi-location, schema, content from the owner, AI use, technical checks |
-| [ch06](chapters/ch06-measurement-and-rank-tracking.md) | Measurement and Rank Tracking | grid map, top-3 coverage, two searches, public-view audit, Search Console, call and form tracking, AI answer checks, cadence |
+| [ch06](chapters/ch06-measurement-and-rank-tracking.md) | Measurement and Rank Tracking | grid map, top-3 coverage, two searches, public-view audit, Search Console, call and form tracking, AI answer checks, cadence, competitor comparison grid |
 | [ch07](chapters/ch07-mistakes-and-risky-practices.md) | Mistakes and Risky Practices | practice -> risk -> safe alternative table, contested claims, guarantees, red flags in vendors |
 | [ch08](chapters/ch08-local-presence-beyond-the-listing.md) | Local Presence Beyond the Listing | found-chosen-remembered, social profile as bridge, local video and place tags, referral, small-radius ads judged by bookings, shop and screen, doing less |
 
@@ -89,6 +91,8 @@ Diagnose first: business type (storefront, service-area, multi-site), what the o
 - **Area pages, doorway risk, duplicate content** -> ch03
 - **Categories, services, description, hours** -> ch01
 - **Citations, directories, consistency of name, address, phone** -> ch01, ch04
+- **Listing posts policy, listing link to site, category intent** -> ch01 (1.10)
+- **Competitor comparison grid, reading the map block** -> ch06 (6.11)
 - **Grid rank map, top-3 coverage** -> ch06
 - **Home page, title, H1, first screen** -> ch05
 - **Multi-location businesses** -> ch01, ch05

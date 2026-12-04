@@ -127,6 +127,16 @@ Figures are dated snapshots; re-check. "Position" = judgment, not fact. Chapter 
 | Dollar | Shapes financial conditions for dollar borrowers and importers [ch14] | Depends on the currency pair |
 | Oil | Direct weight in prices plus second-round effects; supply and demand shocks differ [ch14] | Quantities are needed to tell them apart |
 
+## GDP, Cycles and Recession Dating (dated theory, snapshot 2026-12-04; verify the current text)
+| Item | Rule of thumb | Watch for |
+|---|---|---|
+| Official statistic | Read the release itself: date, first print or revision, trend over several readings [ch18] | Second-hand summaries |
+| Inflation aim | Euro-area aim is inflation near 2% over the medium term, symmetric [ch18] | One reading is not the medium term |
+| GDP | Market value of final output; use real growth; silent on unpaid work and distribution [ch18] | Treating it as wellbeing |
+| Debt as a path | Several-year trend; rate paid versus nominal growth [ch18, ch04] | One-year ratio as verdict |
+| Cycles | Not periodic, many sectors, timing hard to forecast; build rules, not a recession forecast [ch18] | Plans that need a date |
+| Recession label | Dated by committee after the fact, weighing depth, breadth and duration [ch18] | Sources disagree: two-quarter rule versus no fixed threshold (US practice only) |
+
 ## Dated Figures Worth Knowing (snapshots)
 | Figure | Context |
 |---|---|

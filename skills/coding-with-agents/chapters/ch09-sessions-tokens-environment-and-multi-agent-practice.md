@@ -62,6 +62,23 @@ Think of five components of a persistent assistant (a position that works as a c
 - **When to switch tools**: a bug the first agent circles on, a full context, a usage limit, or a need for an independent opinion.
 - **Cost of two subscriptions or two tools** is often smaller than the cost of one unreviewed mistake; decide on measured value, not preference.
 
+## 8. What the Project File Must Carry
+**Principle.** The agent cannot know what the team knows; the shared file exists to write that down, and absolute rules belong in automatic checks, not sentences.
+
+**How it works.** Every line of the shared file is read in every task and competes for attention (section 4). So it should hold facts the code does not show, and nothing the agent can discover by reading the repository.
+
+**Moves.**
+- Write down project rules, **release steps, files not to touch and checks that must pass**.
+- Keep the file short; one platform suggests staying under roughly 200 lines for its own tool (orientation only, see the Contested note in section 4).
+- Move rules that admit no exception into **hooks or required tests** so they run whether or not the agent reads the sentence (section 6).
+- Prefer narrow requests and reset context between unrelated tasks (section 3); a vague request makes the tool scan the whole project.
+
+**Evidence.** platform-statement (a vendor's suggestion for its own tool; the line count may differ elsewhere).
+
+**Trade-off.** Maintenance of the file and of the checks; fewer repeated corrections.
+
+**Does not hold when.** The project is tiny and the code already shows everything.
+
 ## Common Mistakes
 - Never checking how full the session is at the start.
 - Switching model or effort mid-session, then wondering why cost jumped.

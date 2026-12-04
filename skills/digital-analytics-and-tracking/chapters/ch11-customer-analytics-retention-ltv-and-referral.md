@@ -231,6 +231,21 @@ Data protection: survey and CRM data are personal data; verify the current text 
 
 **Does not hold when.** Cohorts are too small or too young for repeat behaviour to show (11.12).
 
+## 11.17 Lifetime-value curve by first source and by launch week
+
+**Principle.** A lifetime-value curve shows the average value of a customer group from first contact, and its accuracy depends on recognising the same person across visits.
+
+**How it works.** Group customers by first source or first campaign and follow each group's cumulative value over time. Weekly cohorts before and after a launch show whether retention improves. Without a stable user identifier, cleared cookies make one person appear as several users, which inflates the user count and lowers value per user.
+
+**Moves.**
+- Compare groups acquired from different first sources or campaigns and see whether value rises or falls over time.
+- Compare weekly cohorts before and after a launch.
+- Use a stable identifier where one exists (11.11, with its data-protection note) and say when it does not.
+
+**Evidence.** practitioner (one analysis; the platform's cohort documentation does not describe lifetime value, so the behaviour is not checked against a primary source; data start dates are dated).
+
+**Does not hold when.** The history is too short or the groups too small to read a curve (11.3).
+
 ## Handoffs
 - Foundations: chapter 1. Experiments: chapter 12. Data protection: chapter 5.
 - Sales-side measurement and cost per customer: chapter 19. Early-stage product measurement: chapter 20.

@@ -38,6 +38,12 @@ The click is the first bottleneck: a strong piece nobody opens does nothing. Tit
 ## 3.6 Where time goes
 Spend a large share of production effort on the idea, title and thumbnail, because they gate everything else. If pieces repeatedly get very few views, the usual cause named in the notes is that they were chosen for the creator rather than the viewer: revisit the idea and packaging before the edit.
 
+## 3.7 Thumbnail: faithful, one idea, change the idea (addition)
+- **Principle**: A thumbnail must represent the piece faithfully; misleading or prohibited imagery can be refused by the platform (platform-statement; rules and upload limits change, check the current help pages).
+- **Moves**: Show the real content, consistent with the title. Carry one idea, readable at small size, completing the title rather than repeating it: a face with a readable emotion, high contrast, three or four words at most. If an idea does not perform, change the idea rather than tweaking colours (practitioner; no official design guidance exists).
+- **Risk**: Misleading or prohibited thumbnails can be refused and can bring penalties on the account. Safe alternative: depict what is actually in the piece.
+- Title and description length: see ch06.7 (sources disagree on the exact figure).
+
 ## Common Mistakes
 - Descriptive titles that state a topic with no promise; or titles so clever nobody searches them.
 - Titles and thumbnails that repeat each other word for word.

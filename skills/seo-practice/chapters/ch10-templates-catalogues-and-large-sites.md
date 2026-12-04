@@ -66,6 +66,14 @@ On a site with hundreds or thousands of similar pages (an online shop, a directo
 - **Moves**: check which technical elements your store platform handles (sitemap generation and updating are often automatic) and concentrate on titles, descriptions and category copy, starting with home, main collections and best sellers; confirm canonical tags and structured data in the page source, since defaults were not confirmed. Redirect extra domains that do not serve regional targeting to the primary one ([5.11](ch05-technical-seo-and-indexation.md)).
 - **Evidence**: general; platform-statement for platform handling.
 
+## 10.12 Flat product addresses, category pages and product markup: additions
+Evidence: general and platform-statement; the guidance comes from a shop vendor and the ranges are rules of thumb. Platform documentation lists required properties: check the current text and test each template.
+- **Flat product structure**: avoid redundant address levels for a product that belongs to several categories, because each path creates a duplicate page. Give each product one stable address and let the category hierarchy appear through links and breadcrumbs. Plan the hierarchy as home, category, subcategory, product, with each level linking to the next. The right depth depends on catalogue size (compare [10.8](ch10-templates-catalogues-and-large-sites.md)).
+- **Category page as the commercial entry**: use the category name as the main heading; apply a template for title and description to most categories and write them by hand for the important ones; add a short introduction covering long-tail variants; feature subcategories (around three to ten per shop). For filter combinations, a beginner can point the canonical to the main category, while a filter with real search demand can canonicalise to itself ([10.6](ch10-templates-catalogues-and-large-sites.md)).
+- **Product pages and markup**: tell apart a page that presents a product without selling it from one where it is bought, since each uses different details (reviews versus shipping and returns). Include price, currency and availability; add review markup only if the reviews are visible on the page; use breadcrumbs that reflect the typical path of the user; pair the on-page markup with the product feed where the platform supports one. Price-drop and delivery indicators are computed by the platform and not guaranteed.
+- **Trade-off**: a flat structure gives up address-based grouping; breadcrumbs and links carry it instead.
+- **Does not hold when**: a very large catalogue needs directories for operations; keep one canonical per product.
+
 ## Common Mistakes
 - Optimising titles before deciding which pages exist.
 - Products only reachable through internal search.

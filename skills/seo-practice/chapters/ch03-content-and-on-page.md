@@ -88,6 +88,13 @@ Content that earns references is useful, specific, numeric or emotional, and dis
 - **Checks**: unique, concise titles; short and distinct descriptions per page; logical headings; descriptive link text; images with alternative text and descriptive file names; valid structured data; crawlable CSS and scripts; one URL per piece of content (through a redirect or canonical); original, current and reliable content.
 - **Moves**: run it page by page and record each failure with its URL ([9.1](ch09-assistant-supported-workflows.md)); on high-traffic pages check for missing images and that filters do not create indexable duplicates. On-page SEO is the content inside the page aligned with the intent of the results, not keyword repetition. Useful, original, people-first content has the most influence on visibility; the guide says the keywords meta tag has no effect; effects take hours to months, so judge only after several weeks.
 
+## 3.14 The editorial audit sheet and one pillar per quarter
+- **Principle**: An organic editorial audit classifies each piece as keep, update, merge or delete (see 3.6), based on its type, funnel stage and performance.
+- **Moves**: list each piece with its address, type, funnel stage ([16.2](ch16-strategy-funnel-roadmap-and-return.md)) and results; decide the outcome for each; then group the remaining articles around a small number of pillar pages, working on one pillar per quarter.
+- **Evidence**: practitioner (a method from a marketing-software guide; no quantitative claims).
+- **Trade-off**: the sheet takes time to build; it pays off on sites with many articles.
+- **Does not hold when**: the site has few pages; judge them one by one.
+
 ## Common Mistakes
 - Repeating the keyword, copying competitor headings, publishing without a read-through.
 - Chasing a plugin's green score or a social-share count as ranking.

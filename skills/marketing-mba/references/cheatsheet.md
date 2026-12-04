@@ -134,3 +134,9 @@ Backward from the date; one action per post; waitlist with a concrete benefit; t
 | Retention test | target sentence; one indicator each at primary, secondary, health level; random control group; exit condition per journey |
 | Expansion | one or two markets with demand; rewrite, not translate; measure before adding a market |
 | Scenarios | two critical uncertainties -> four quadrants; ask what to do, which signal warns, which move survives several |
+| Awareness campaign | success = reach, attention, ad recall; check sales effect separately (lift study, brand searches, unprompted enquiries) (Ch25) |
+| Buyer choice | find which meaning of value customers use before cutting price; reassurance and clear information at evaluation (Ch25) |
+| Competitor content | note free resource -> next action; engagement is attention, not return (Ch25) |
+| Post-promotion dip | compare with same period last year and a no-promotion product before calling it pulled-forward sales (Ch25) |
+| Local business | ideal customer from best customers; verify AI-proposed demographics against sources and by counting (Ch25) |
+| Line extension | start from customers of the nearest product; broad enough to read as a collection; keep parent values (Ch25) |

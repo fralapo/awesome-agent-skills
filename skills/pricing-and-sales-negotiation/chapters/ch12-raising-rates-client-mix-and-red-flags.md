@@ -74,6 +74,18 @@ If nearly every proposal is accepted, your price is too low. Rates should rise i
 - Have a documented process; do not freestyle delivery.
 - Good, reliable service on small or difficult jobs earns trust that opens bigger, higher-level work and referrals.
 
+## 7. A Very Low First Job and the Level It Sets
+- **Principle**: Accepting very low-paid first jobs can set a price level that is hard to climb out of. (Practitioner; one forum comment reports the cost of having underpriced early clients, so anecdotal.)
+- **How it works**: The first price a client sees becomes their reference for the next one, and an open-ended low fee has no moment at which it ends (see also ch21.2 on penetration pricing and ch12.2 on price as information).
+- **Moves**:
+  - Set a **minimum rate** before accepting any first job (ch13.1 for how to compute it).
+  - If you do accept a discounted first job, limit it in **time and scope** and write the agreement down: what is included, for how long, and the full price that applies afterwards.
+  - Say at the start that the discounted terms are for this job only (ch09 concession rules).
+- **Risk**: working for a very low fee with no end date. Safe alternative: a minimum rate and a time-limited trial.
+- **Evidence**: practitioner.
+- **Trade-off**: A trial with a stated end may lose the client who wanted the low price permanently, which is the intended filter.
+- **Does not hold when**: you have no portfolio at all and need a first case; then keep the limit and trade the discount for a documented result and a testimonial (ch20.6).
+
 ## Example Phrasings
 - "My rates for new projects have changed. For this scope the investment is X."
 - "That is outside what I can do at that level. I can refer you to someone who may fit better."
@@ -93,6 +105,7 @@ If nearly every proposal is accepted, your price is too low. Rates should rise i
 - [ ] Close rate and average project value tracked?
 - [ ] Red flags screened at qualification (ch05)?
 - [ ] A rule for when to refer, decline or accept low work?
+- [ ] Any discounted first job limited in time and scope, in writing?
 
 ## Connects To
 - ch01, ch05, ch08, ch10; `freelance-designer-ops` ch01 (saying no, working hours, delegation), ch04 (yearly review: revenue goal, pause when the goal is reached).

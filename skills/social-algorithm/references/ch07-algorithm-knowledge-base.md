@@ -42,6 +42,7 @@ A framework to diagnose content from the numbers and figure out what to fix:
 ### LOTS OF SAVES, FEW LIKES
 - **Meaning**: the audience finds you useful but considers the save the "real" action
 - **Fix**: ask explicitly for likes / CTA before the halfway mark / insert a goal to reach
+- Sources disagree: Ch 20 section 5 and Ch 28 section 8 say platforms reduce engagement bait and pre-agreed likes. Reconcile by asking for one concrete action with a reason or a specific question, never a bare "like if you agree"; test on your own account.
 
 ### LOTS OF VIEWS, FEW FOLLOWERS
 - **Meaning**: the content works but does not build a relationship
@@ -79,6 +80,7 @@ You redistribute one of your pieces of content in the feed as a **new post** (no
 
 ### Best practice
 - **Repost within 3 hours** of publishing → the first hours decide distribution
+- Sources disagree: Ch 28 section 7 says no official early window is documented, and Ch 29 section 14 says to judge results over 30 to 90 days. Treat the 3-hour figure as one practitioner's starting hypothesis.
 - **Publishing time** = when the audience is online → use insights / analytics
 - Diagram: `Post → Repost → Your Followers`
 - The repost influences distribution in the following hours (cascade effect)
@@ -199,7 +201,7 @@ Know the audience + what they want + what they expect. Reply to comments with **
 ### Categorisation Check and Trial Reels as a Training Tool (reported tactic)
 Two signals decide whether small accounts break out: **categorisation** (the system classifies you as an active creator in a topic and as a producer, not only a consumer) and **dwell time** (people stay and finish, more than they stop).
 - **Check categorisation**: scroll your Explore and Reels feed on the professional account; if what it suggests is unrelated to your positioning, the account is probably mislabelled. Some profiles also show a "creators" subset inside the followers list.
-- **Re-run best performers as Trial Reels** (never to the feed): pull the reels of the last year that brought the most views *and* followers and republish them repeatedly through the trial feature. In this account's reported experience there was no visible frequency limit and no penalty, in contrast with the deduplication caution in Ch 4; treat the platform behaviour as changeable and watch for it.
+- **Re-run best performers as Trial Reels** (never to the feed): pull the reels of the last year that brought the most views *and* followers and republish them repeatedly through the trial feature. In this account's reported experience there was no visible frequency limit and no penalty, in contrast with the deduplication caution in Ch 4; treat the platform behaviour as changeable and watch for it. Sources disagree: Ch 20 section 4 and Ch 29 section 4 say duplicated or already-seen material can be ineligible for recommendation, so vary the cut and check the current behaviour.
 - **Test hooks**: record the central body once and three different intros, then compare in trial mode before publishing the winner officially.
 - **Watch who arrives**: check that the new viewers are in target; stop content that pulls the wrong audience.
 - **Catch cold traffic**: attach a keyword automation (free guide) to trial content; a cold viewer who does not follow is otherwise lost.

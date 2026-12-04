@@ -1,6 +1,6 @@
 ---
 name: freelance-designer-ops
-description: "Operating manual for a freelance designer: choosing a niche, scoping and timing client projects, consultation and training formats, client communication rules, handling criticism; a buildable Notion workspace (projects, clients, CRM pipeline, hour tracker formulas, invoices, content calendar); time management with calendar blocks, batching and energy mapping; tool stack and yearly review; finding and winning clients (referrals, prospect lists, time-boxed free audits), onboarding and contracts, presenting design and handling rejection, a portfolio and content system that converts, career habits and side projects. Use when the user is a freelancer or solo creative planning their week, setting up Notion or an hour tracker, estimating how long a project takes, organising clients and invoices, deciding whether to take on work, looking for clients, or growing a freelance practice, even if they don't say 'freelance'."
+description: "Operating manual for a freelance designer: choosing a niche, scoping and timing client projects, consultation and training formats, client communication rules, handling criticism; a buildable Notion workspace (projects, clients, CRM pipeline, hour tracker formulas, invoices, content calendar); time management with calendar blocks, batching and energy mapping; tool stack and yearly review; finding and winning clients (referrals, prospect lists, time-boxed free audits), onboarding and contracts, presenting design and handling rejection, a portfolio and content system that converts, career habits and side projects, starting out and buffer, angry clients, service packages. Use when the user is a freelancer or solo creative planning their week, setting up Notion or an hour tracker, estimating how long a project takes, organising clients and invoices, deciding whether to take on work, looking for clients, or growing a freelance practice, even if they don't say 'freelance'."
 allowed-tools:
   - Read
   - Grep
@@ -8,7 +8,7 @@ argument-hint: [topic or chapter number]
 ---
 
 # Freelance Designer Ops
-**Chapters**: 10 | **Corpus**: ~35 theoretical notes on freelance design practice and productivity, extended with notes on client acquisition, portfolios, content, rejection handling and designer-founder projects | **Generated**: 2026-11-05 (extended 2026-11-18)
+**Chapters**: 11 | **Corpus**: ~35 theoretical notes on freelance design practice and productivity, extended with notes on client acquisition, portfolios, content, rejection handling and designer-founder projects | **Generated**: 2026-11-05 (extended 2026-11-18)
 
 ## How to Use This Skill
 
@@ -56,6 +56,8 @@ argument-hint: [topic or chapter number]
 
 **Decisions, delegation and career moves (ch10)**: sort decisions by reversibility (fast for reversible ones, slow for one-way ones); a decision memo with alternatives, scenarios and a pre-mortem; a four-week time audit before reorganising; few priorities and a "not now" list; delegation in seven steps with a paid test; attract work with costly signals instead of only applying; a cash cushion and a financial check before changing job. Cash collection and late-payer handling sit in ch06.
 
+**Starting out, routine and client care (ch11)**: write down why you freelance and test it against the worst month; know what an employer covered and keep a buffer; compare flat-rate and real-cost tax regimes with a professional (dated snapshot); state availability windows and fixed work hours; timed focus blocks (lengths disagree across chapters); a monthly checkable sales goal; standardise only low-variability services; set up reporting access at handover; with an angry client, listen and acknowledge before solving.
+
 ---
 
 ## Chapter Index
@@ -72,8 +74,17 @@ argument-hint: [topic or chapter number]
 | [ch08](chapters/ch08-portfolio-and-content-that-convert.md) | Portfolio and Content That Convert | user path, value proposition formula, checkpoints, content pipeline, trust ladder, content mix, email, attribution |
 | [ch09](chapters/ch09-career-habits-and-designer-founder-projects.md) | Career Habits and Designer-Founder Side Projects | six habits, time-boxed experiment, lifecycle email, growth loop, realistic expectations |
 | [ch10](chapters/ch10-decisions-delegation-and-career-moves.md) | Decisions, Delegation and Career Moves | reversibility test, decision memo, time audit, few priorities, 7-step delegation, costly signals, job-loss sequence, cushion |
+| [ch11](chapters/ch11-starting-out-routine-and-client-care.md) | Starting Out, Routine and Client Care | reason test, employer-covered list, buffer, regime comparison, availability windows, focus blocks, monthly sales goal, standard packages, post-sale reporting, angry-client de-escalation, subscription choice |
 
 ## Topic Index
+
+- **Angry client, de-escalation** → ch11, ch07
+- **Why freelance, buffer, starting out** → ch11, ch10
+- **Flat-rate vs real-cost tax regime (dated)** → ch11, ch01
+- **Availability windows, time zones, routine** → ch11, ch03
+- **Timed focus blocks** → ch11, ch03
+- **Monthly sales goal, standard packages, post-sale reporting** → ch11, ch05
+- **Choosing a design subscription** → ch11, ch04
 
 - **Backups, files, handoff structure** → ch06
 - **Contracts, deposit, revisions (operational)** → ch06

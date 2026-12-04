@@ -94,6 +94,15 @@ In this model, "decentralised" is a **matter of degree, not a label**. A service
 - **Trade-off**: ambition versus delivery. Metaverse claims often outrun delivery: weak infrastructure, control by a few platforms, unclear governance, and usage figures that conflict between sources. When they conflict, report both with their origin.
 - **Does not hold when**: a roadmap has independently sourced usage figures and working infrastructure. Verify the current text.
 
+## 14.12 Legal status of a DAO (dated, unsettled)
+- **Principle**: the legal status of DAOs is unsettled and varies by jurisdiction; in the sources reviewed, at least one US state recognised DAOs as entities in 2021 (general; the sources reviewed do not cover Italy or the EU specifically).
+- **How it works**: a DAO that signs contracts, receives payments or engages staff needs a legal person that can be liable. Where no entity is recognised, it is an open question who answers for a collective decision.
+- **Moves**: before a DAO takes on contracts, payments or staff, check which legal entity, if any, is liable and under which jurisdiction; take qualified advice (`business-law-basics-italy` for the Italian entity logic).
+- **Evidence**: general.
+- **Trade-off**: an entity wrapper gives a liable counterparty and costs some of the on-chain-only character (14.1).
+- **Does not hold when**: the DAO only holds a treasury for its members and never contracts with outsiders.
+- **Verify the current text**: snapshot 2026-12-04; check the current law of the relevant jurisdiction.
+
 ## Common mistakes
 - Treating "on a public chain" as "decentralised".
 - Assuming that automatic execution means correct execution.

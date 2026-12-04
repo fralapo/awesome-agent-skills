@@ -1,6 +1,6 @@
 ---
 name: personal-finance-italy
-description: "Concepts and tax mechanics of Italian personal finance, not advice: bank products and deposit guarantee, government bonds (BTP, accrued interest, 12.5% versus 26%), corporate and structured bonds, ETF and fund taxation, capital losses, foreign-broker filings (RW, RT, RM, F24), pensions, mortgages and property taxes, inheritance, PIR and flat regimes, scams, how to verify a rule, plus household budget and reserve, credit (TAEG) and credit records, return arithmetic and ETF checklist, late-2026 snapshots, fraud and trading-risk checks. Use when asked how an Italian instrument or tax works, how to compare products net of tax, or how to check the rule in force. Theory only, dated Italy/EU snapshots; no recommendations or personal tax advice. Allocation and behaviour go to investing-and-financial-history."
+description: "Concepts and tax mechanics of Italian personal finance, not advice: bank products and deposit guarantee, government bonds (BTP, accrued interest, 12.5% versus 26%), corporate and structured bonds, ETF and fund taxation, capital losses, foreign-broker filings (RW, RT, RM, F24), pensions, mortgages and property taxes, inheritance, PIR and flat regimes, scams, how to verify a rule, plus household budget and reserve, credit (TAEG) and credit records, return arithmetic and ETF checklist, late-2026 snapshots, fraud and trading-risk checks, broker criteria, best execution, estate inventory. Use when asked how an Italian instrument or tax works, how to compare products net of tax, or how to check the rule in force. Theory only, dated Italy/EU snapshots; no recommendations or personal tax advice. Allocation and behaviour go to investing-and-financial-history."
 allowed-tools:
   - Read
   - Grep
@@ -8,7 +8,7 @@ argument-hint: [instrument, tax rule, form, or chapter number]
 ---
 
 # Personal Finance Italy
-**Chapters**: 17 | **Corpus**: ~200 theoretical transcripts on Italian personal finance, plus general knowledge where marked | **Generated**: 2026-11-14
+**Chapters**: 18 | **Corpus**: ~200 theoretical transcripts on Italian personal finance, plus general knowledge where marked | **Generated**: 2026-11-14
 
 ## Role and Boundaries
 
@@ -53,6 +53,7 @@ Diagnose first: which instrument, which person (employee, self-employed, company
 | Annualised or real return, compounding, ETF structure and checklist | [ch15](chapters/ch15-return-arithmetic-and-fund-selection.md) | ch04, ch02 |
 | Late-2026 snapshots: guarantee cap, deposit tax, pension cap | [ch16](chapters/ch16-savings-bond-and-pension-snapshots-2026.md) | ch01, ch07, ch12 |
 | Authorised intermediary, fraud signals, trading and leverage risk | [ch17](chapters/ch17-intermediary-checks-fraud-signals-and-trading-risk.md) | ch11, ch12 |
+| Comparing intermediaries beyond price, best execution, estate inventory | [ch18](chapters/ch18-broker-criteria-best-execution-and-estate-inventory.md) | ch11, ch09, ch17 |
 | Quick lookup | [cheatsheet.md](cheatsheet.md), [patterns.md](patterns.md), [glossary.md](glossary.md) | |
 
 ## The Core Principles (recurrence order)
@@ -89,6 +90,7 @@ Diagnose first: which instrument, which person (employee, self-employed, company
 15. [Return arithmetic and fund selection](chapters/ch15-return-arithmetic-and-fund-selection.md)
 16. [Savings, bond and pension snapshots (late 2026)](chapters/ch16-savings-bond-and-pension-snapshots-2026.md)
 17. [Intermediary checks, fraud signals and trading risk](chapters/ch17-intermediary-checks-fraud-signals-and-trading-risk.md)
+18. [Broker criteria, best execution and estate inventory](chapters/ch18-broker-criteria-best-execution-and-estate-inventory.md)
 
 ## Topic Index
 
@@ -119,6 +121,7 @@ Diagnose first: which instrument, which person (employee, self-employed, company
 - **Annualised and real return, rule of 72, ETF checklist, ETN creditor risk** -> ch15
 - **Deposit cap and groups, pension deduction cap 2026, deposit stamp duty** -> ch16
 - **Authorisation check, fraud signals, leverage, scalping, disposition effect** -> ch17
+- **Broker comparison criteria, best execution, estate inventory and beneficiaries** -> ch18
 
 ## Related Skills
 

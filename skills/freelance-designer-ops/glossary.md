@@ -100,3 +100,9 @@
 **Reversibility test** — sorting decisions by how hard they are to undo, to set speed (Ch10)
 **Time audit** — recording real time use for about four weeks before reorganising (Ch10)
 **Trust but verify** — remote-team rule: autonomy plus checks on results (Ch10)
+
+**Availability window** — stated hours (and reply speed outside them) that set the boundary with clients in other time zones (Ch11)
+**Focus block** — fixed-length single-task work period with a protected rule and a short break (Ch11)
+**De-escalation** — easing an angry client by listening and acknowledging before proposing a fix (Ch11)
+**Standardised service** — a service with fixed scope, price and audience, suited to low-variability work (Ch11)
+**Post-sale care** — reporting and review work that starts at handover (Ch11)

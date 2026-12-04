@@ -158,3 +158,7 @@
 **Ten-second test** — a reader should understand what you do and for whom within ten seconds (Ch18)
 **Trademark** — a registered right to use a sign for named goods and services; not the same as brand or copyright (Ch15)
 **Voice package** — three traits with examples, three never-dos, tone scales, a payoff, written so others can apply it (Ch17)
+
+**Champion** — the buyer-side person who wants the offer and receives the differentiated message; objections from other stakeholders get separate materials (Ch19)
+**Stable core** — the three answers (who for, how different, what it does) from which campaign messages are built (Ch19)
+**Values walk-through** — a three-column table comparing a declared value with what a candidate actually meets (Ch19)

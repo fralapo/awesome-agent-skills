@@ -113,6 +113,12 @@ How to design emails triggered by behaviour: what an automation is, which trigge
 **Does not hold when.** The deadline is a fixed date for everyone; use a plain countdown with a real end (6.6).
 **Risk.** Repeated discounts train customers to wait for the next offer; keep offers rare and tied to a real deadline (consumer rules on misleading urgency: dated theory, Italy/EU, snapshot 2026-12-04; verify the current text).
 
+## 7.10b A date-triggered flow needs a clean date field
+**Principle.** A date-triggered automation can start only if the date is stored in a contact field, so missing or wrongly formatted dates silently prevent sends.
+**Moves.** Store each date the automation depends on in a custom date field and normalise every date at entry to one format, such as year-month-day. Before activating, count how many contacts have that field empty, and test with a contact whose date falls tomorrow.
+**Evidence.** general; field setup differs by tool and was not verified, the format rule is general.
+**Does not hold when.** The trigger is an action (a purchase, a sign-up) and not a stored date.
+
 ## 7.11 Groups and tags: lists, tags, fields, segments
 **Principle.** Most email tools share the same concepts under different names: triggers, contact state, dynamic groups and results. Each grouping mechanism has a role: lists give a broad first grouping, tags record interests or actions, custom fields hold data, and segments combine conditions into dynamic groups that update when the data changes.
 **How it works.** For any tool, answer four questions: where do I define the trigger, where do I record a contact's state, how do I get a dynamic group, and where do I read results. Tags set with conditions "all, any or none" and saved segments can be reused in campaigns and automations. Interfaces and limits change; the current manual is the source of truth.

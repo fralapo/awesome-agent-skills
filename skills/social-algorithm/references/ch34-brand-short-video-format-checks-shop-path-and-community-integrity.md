@@ -5,7 +5,7 @@ Ch 21 defines a format and Ch 24 and Ch 31 give channel roles and shop roles. Th
 
 ## 1. Four Checks for a Format Worth Keeping
 - **Principle**: a format is worth keeping when it produces its intended result, and a memorable format rests on four checks: recognisability, repeatability, value for the target and distinctiveness.
-- **How it works**: recognisability, one fixed element understood in two seconds; repeatability, you can produce twenty videos with the same recipe; value, viewers get entertainment, information or a sense of identity; distinctiveness, a personal or brand trait that is hard to copy.
+- **How it works**: recognisability, one fixed element understood in two seconds; repeatability, you can keep producing from the same recipe (the twenty-videos test is in Ch 21 section 2); value, viewers get entertainment, information or a sense of identity; distinctiveness, a personal or brand trait that is hard to copy.
 - **Quick tests**: explain the format in one sentence to someone, and if they cannot repeat it, recognisability is missing; write the script of three episodes in ten minutes, and if you cannot, repeatability is missing; ask a customer why they would watch, and if they cannot say, value is missing.
 - **Evidence**: practitioner. Derived from examples and practice, not a validated framework.
 - **Trade-off**: four checks can reject a format that needed time to find its voice.

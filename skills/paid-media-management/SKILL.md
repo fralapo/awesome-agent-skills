@@ -1,12 +1,12 @@
 ---
 name: paid-media-management
-description: "Evergreen practice of planning, buying and steering paid media: unit economics (margin, break-even ROAS and CPA, targets), budgets, allocation, schedules, scaling; channel roles, frequency, attribution limits; auction delivery, learning phase, consolidation; account ownership, objectives, structure; audiences, lookalikes, retargeting, catalogue ads; search keywords, negatives, responsive ads; bidding and automated campaigns; creative testing, creators, boosting, ad libraries; conversion signals; launch checklists, diagnosis, policy, AI analysis; affiliate, comparison shopping, display, video, audio, out-of-home, programmatic, seasonal peaks. Use when the user plans, structures, tests, scales or audits paid campaigns or asks why results moved. Platform thresholds are dated orientation; consent and data protection are Italy/EU theory, verify the current text. Measurement setup goes to digital-analytics-and-tracking; organic reach to social-algorithm."
+description: "Evergreen practice of planning, buying and steering paid media: unit economics (margin, break-even ROAS and CPA, targets), budgets, allocation, schedules, scaling; channel roles, frequency, attribution limits; auction delivery, learning phase, consolidation; account ownership, objectives, structure; audiences, lookalikes, retargeting, catalogue ads; search keywords, negatives, responsive ads; bidding and automated campaigns; creative testing, experiments, boosting organic posts, creators, boosting, ad libraries; conversion signals; launch checklists, diagnosis, policy, AI analysis; affiliate, comparison shopping, display, video, audio, out-of-home, programmatic, seasonal peaks. Use when the user plans, structures, tests, scales or audits paid campaigns or asks why results moved. Platform thresholds are dated orientation; consent and data protection are Italy/EU theory, verify the current text. Measurement setup goes to digital-analytics-and-tracking; organic reach to social-algorithm."
 allowed-tools: Read
 argument-hint: [campaign question, platform, budget, structure or chapter number]
 ---
 
 # Paid Media Management
-**Chapters**: 12 (extended through part 3 of 3) | **Corpus**: practitioner notes and platform documentation on paid media | **Snapshot**: 2026-12-04
+**Chapters**: 14 (extended through part 3 of 3, plus a reroute pass) | **Corpus**: practitioner notes and platform documentation on paid media | **Snapshot**: 2026-12-04
 
 ## Role and Boundaries
 
@@ -47,6 +47,9 @@ Diagnose first: business goal, margin, measurement state, data volume, platform,
 | Conversion signals for platforms | [ch10](chapters/ch10-conversion-signals-and-data-quality.md) | `digital-analytics-and-tracking` |
 | Launch, drop diagnosis, rejections, AI use | [ch11](chapters/ch11-launch-diagnosis-policy-and-ai-assisted-analysis.md) | ch04 |
 | Affiliate, comparison shopping, display, video, audio, local, seasonal peaks | [ch12](chapters/ch12-other-paid-media-affiliate-comparison-display-video-audio-and-peaks.md) | ch03 |
+| Test budgets, native experiments, winners and scaling terms | [ch13](chapters/ch13-experiments-and-optimisation-loops.md) | ch09 |
+| Sponsoring organic posts, creative vs objective, customer content, competitor logs | [ch14](chapters/ch14-sponsoring-organic-content-and-creative-fit.md) | ch09 |
+| Marketplace phases, product listing campaigns, final-URL expansion | [ch07.9-7.10](chapters/ch07-search-keywords-and-marketplace-ads.md), [ch08.10](chapters/ch08-bidding-strategies-and-automated-campaigns.md) | ch01 |
 | Quick rules | [cheatsheet](cheatsheet.md) | glossary |
 
 ## Core Principles
@@ -78,6 +81,10 @@ Diagnose first: business goal, margin, measurement state, data volume, platform,
 | 10 | [Conversion Signals and Data Quality](chapters/ch10-conversion-signals-and-data-quality.md) | Verification, dedup, matching, linking |
 | 11 | [Launch, Diagnosis, Policy, AI Analysis](chapters/ch11-launch-diagnosis-policy-and-ai-assisted-analysis.md) | Checklists, drop diagnosis, rejections, AI |
 | 12 | [Other Paid Media and Seasonal Peaks](chapters/ch12-other-paid-media-affiliate-comparison-display-video-audio-and-peaks.md) | Affiliate, comparison shopping, display, video, audio, local, promotions, peaks, out-of-home, programmatic, seasonal phases |
+| 13 | [Experiments, Optimisation Loops and Native Tests](chapters/ch13-experiments-and-optimisation-loops.md) | Loop and plan, test budget, test order, native experiments, hit rate, scaling terms |
+| 14 | [Sponsoring Organic Content and Creative Fit](chapters/ch14-sponsoring-organic-content-and-creative-fit.md) | Sponsor signals, organic effect, creative vs objective, customer proof, competitor logs |
+
+Also extended: ch07.9-7.10 (marketplace phases, product listing campaigns) and ch08.10 (final-URL expansion).
 
 ## Topic Index
 
@@ -91,6 +98,9 @@ Diagnose first: business goal, margin, measurement state, data volume, platform,
 - **Scaling rules**: ch02.11. **Mix modelling, B2B plan**: ch03.8-3.9. **What resets learning**: ch04.7. **Campaign-level budget**: ch04.8. **Audience minimum, placements, lead forms**: ch05.9.
 - **Stage messages, retargeting windows**: ch06.7. **Audience size, signal loss**: ch06.8. **Landing variants**: ch07.8. **Goal-based campaigns**: ch08.9.
 - **Ad look, seven-point check**: ch09.7. **Staged tests, fatigue**: ch09.8. **Short vertical video**: ch09.9. **Restrictions, rules, AI exports**: ch11.6. **Out-of-home, programmatic, audio**: ch12.10-12.12.
+
+- **Optimisation loop, plan**: ch13.1. **Test budget, inconclusive results**: ch13.2. **Test order, control**: ch13.3. **Native experiments**: ch13.4. **Cost per winner, rotation**: ch13.5. **Vertical vs horizontal scaling**: ch13.6. **Small-budget routine, holdout**: ch13.7.
+- **Sponsor organic posts**: ch14.1. **Paid vs organic effect**: ch14.2. **Creative vs objective, call to action**: ch14.4. **Customer content**: ch14.5. **Competitor concept log**: ch14.6. **Marketplace phases**: ch07.9. **Product listing campaigns, feed review**: ch07.10. **Final-URL expansion**: ch08.10.
 
 ## Related Skills
 

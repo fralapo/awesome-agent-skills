@@ -154,7 +154,7 @@ The flow is **no longer linear** (`content → inquiry` is dead) — build 1-3 t
 ### Bio Anatomy — 3-4 Lines That Convert (Ch 4)
 Line-1 wording help: the two-word descriptor and known-unknown twist in `brand-strategy-storytelling` ch04.
 The bio is the first outpost that converts traffic; a prospect who doesn't understand you is a lost client (goes to the clearer competitor). ~150 chars, expect to rewrite it often. Test: *"1-10, from this bio alone, would I give this person my money?"*
-- **Line 1 (decisive)**: who you are + what you do + what you do DIFFERENTLY. Must be **clear** (the target's own words) + **specific**. **Kill the verb "help"** → alternatives: "They call me when…", imperative ("Acquire steady clients organically"), first-person verb ("I build personal brands that sell organically"), "You find me when…" (for coaching/mental niches)
+- **Line 1 (decisive)**: who you are + what you do + what you do DIFFERENTLY. Must be **clear** (the target's own words) + **specific**. **Kill the verb "help"** in your own wording (a rule of thumb; Ch 32 says the headline names whom you help, so name the audience) → alternatives: "They call me when…", imperative ("Acquire steady clients organically"), first-person verb ("I build personal brands that sell organically"), "You find me when…" (for coaching/mental niches)
 - **Line 2 (differentiation)**: deepen line 1 / show *how* you impact them. No empty fillers, no invented method names unless certified. The distinctive tail clause = the core of your method
 - **Line 3 (authority)**: prove you're not a nobody — case studies / years / client numbers (uncopyable). At the start with no cases → drop it and be more specific above
 - **Line 4 (optional CTA)**: "write INFO in DM" (mass/aware B2C) · book now (short purchase window) · simple "click" + arrow
@@ -162,14 +162,14 @@ The bio is the first outpost that converts traffic; a prospect who doesn't under
 
 ### Performance Diagnostic Matrix (Ch 7)
 The "**lots of X but few Y**" framework reads insights and points to a targeted fix. Examples:
-- **↑ Saves / ↓ Likes** → explicit CTA before the halfway mark of the content
+- **↑ Saves / ↓ Likes** → explicit CTA before the halfway mark (a concrete question, not bait: Ch 20 s5, Ch 28 s8)
 - **↑ Views / ↓ Followers** → visual identity + repeated distinctive format
 - **↑ Followers / ↓ Interactions** → personal content, talk about the target
 - **↑ Likes / ↓ Comments** → polarizing questions + personal experiences
 - **↑ Profile visits / ↓ Followers** → clear bio + 3-second hook + vertical topics
 
 ### Repost Strategy (Ch 7)
-The discovery-first algorithm means followers don't see your posts. **Repost within 3 hours** of publishing to bypass topic-centric distribution. Publish when your audience is online; the repost shapes distribution in the following hours.
+The discovery-first algorithm means followers don't see your posts. A practitioner **repost within 3 hours** is said to bypass topic-centric distribution (Sources disagree: Ch 28 s7 and Ch 29 s14 find no official window; judge over 30-90 days). Publish when your audience is online.
 
 ### Non-Inflated Hooks (Ch 7)
 Replace clichéd formulas with specific framing:
@@ -489,8 +489,8 @@ Share with a position, tag only involved people, republish with a new hook, repl
 
 ## Supporting Files
 
-- [references/glossary.md](references/glossary.md) — ~127 key terms (frameworks, anti-patterns, tools, metrics)
-- [references/patterns.md](references/patterns.md) — 71 operational techniques (indirect selling, delegation, scripting, metrics, funnels, hook patterns, repost strategy)
+- [references/glossary.md](references/glossary.md) — ~224 key terms (frameworks, anti-patterns, tools, metrics)
+- [references/patterns.md](references/patterns.md) — 94 operational techniques (indirect selling, delegation, scripting, metrics, funnels, hook patterns, repost strategy)
 - [references/cheatsheet.md](references/cheatsheet.md) — quick-reference tables (3 pillar metrics, old vs new algorithm, 4 elements, 5 principles, 6 funnels, diagnostic matrix, the Loop)
 
 ---
@@ -502,7 +502,7 @@ A skill on the organic personal brand system and IG algorithm dynamics. **Langua
 **Does not cover**:
 - ADV tactics (Meta Ads, Google Ads) — only the complementarity principle
 - Paid delivery and creator or event campaigns (see `paid-media-management`, `influencer-pr-and-events`); channel-specific YouTube tactics (`youtube-channel-growth`); editing craft (`video-editor`); brand voice and positioning (`brand-strategy-storytelling`). Ch 19 to Ch 34 stay at platform-neutral level and rely on platform statements, vendor studies and practitioner rules, labelled as such.
-- Platforms: TikTok / LinkedIn are mentioned but without vertical strategies. YouTube now has a dedicated chapter (ch11) covering on-camera energy, positioning, showcase/sponsor monetization, and constancy — but not YouTube-specific tactics like SEO, thumbnails, or the algorithm itself
+- Platforms: professional-network practice (ch27-ch28) and short-video feed practice (ch29-ch30) are covered at platform-neutral level, not as full per-platform tactics. YouTube has ch11 (on-camera energy, positioning, sponsors, constancy) but not YouTube SEO, thumbnails or its algorithm
 - Legal, fiscal, and accounting aspects of the creator business
 - Tools other than Turbo Scribe + an AI assistant
 

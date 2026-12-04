@@ -50,3 +50,11 @@ Check for: weak content quality; irregular activity; fake followers or engagemen
 **Evidence**: practitioner (one vendor and testimony). A track from a personal playlist may not be licensed for sponsored content; check the licence first.
 **Trade-off**: Narrow brand matching limits the number of offers.
 **Does not hold when**: The archive is too small to show a pattern.
+
+## 5.7 The publisher side: audience data presented credibly
+**Principle**: A media company or newsletter publisher sells attention to sponsors, so its audience data is presented credibly, with estimates clearly labelled as estimates.
+**How it works**: For a newsletter, present sending frequency, main audience segments with demographic composition, subscriber count, open rate, year-on-year growth and monthly reach where available. Mark unverified figures as estimates and tailor the statistics to the advertisers being approached.
+**Moves**: Keep a dated version of the sheet; a brand vetting the publisher (5.4) should be able to ask where each figure comes from.
+**Evidence**: vendor-benchmark (format guidance from an email-advertising vendor; no reported results).
+**Trade-off**: Honest labels make a small audience look smaller, but they protect trust in later deals.
+**Does not hold when**: The publisher sells on a fixed relationship rather than on metrics.

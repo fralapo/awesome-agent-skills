@@ -1,6 +1,6 @@
 ---
 name: ecommerce-operations
-description: "Practical theory for running an online shop behind the storefront: channel and platform choice by total cost, payment mix, store set-up and client handover, catalogue and product data, feeds and marketplace listings, inventory, reorder arithmetic, pre-orders and cash, fulfilment, couriers, outsourcing, logistics KPIs, omnichannel stock and returns, contribution margin, order and lifetime value, launch checklists and full test orders, peak and limited-release preparation, RFM, cart-recovery flows and store automation. Use when planning, auditing or operating a shop or marketplace presence, preparing a launch or sales peak, fixing feed rejections, diagnosing delivery or return problems, or judging whether an offer is profitable. Labels evidence level. Platform limits and fees are out; page and checkout persuasion go to conversion-and-paid-growth, search to seo-practice, campaigns to paid-media-management, tracking to digital-analytics-and-tracking."
+description: "Practical theory for running an online shop behind the storefront: channel and platform choice by total cost, payment mix, store set-up and client handover, catalogue and product data, feeds and marketplace listings, keywords and feed images, inventory, reorder arithmetic, pre-orders and cash, fulfilment, couriers, outsourcing, logistics KPIs, omnichannel stock and returns, contribution margin, hidden costs, order and lifetime value, launch checklists and full test orders, peak and limited-release preparation, RFM, cart-recovery flows and store automation. Use when planning, auditing or operating a shop or marketplace presence, preparing a launch or sales peak, fixing feed rejections, diagnosing delivery or return problems, or judging whether an offer is profitable. Labels evidence level. Platform limits and fees are out; page and checkout persuasion go to conversion-and-paid-growth, search to seo-practice, campaigns to paid-media-management, tracking to digital-analytics-and-tracking."
 allowed-tools: Read
 argument-hint: [situation, topic, or chapter number]
 ---
@@ -28,11 +28,11 @@ Diagnose first: what channel, what stage (pre-launch, running, peak), what is fa
 |---|---|
 | Choose platform, payments, integrations, set up or hand over a store | [ch01](chapters/ch01-operating-model-and-platform-choice.md) |
 | Product data, typed fields, variants, imports, retired products, search | [ch02](chapters/ch02-catalogue-and-product-data.md) |
-| Feed rejected, merchant account, marketplace listing text and upkeep | [ch03](chapters/ch03-product-feeds-and-marketplace-listings.md) |
+| Feed rejected, merchant account, marketplace listing text and upkeep, listing keywords, feed image rules | [ch03](chapters/ch03-product-feeds-and-marketplace-listings.md) |
 | How much to buy, when to reorder, pre-orders, dropshipping, cash | [ch04](chapters/ch04-inventory-sourcing-and-cash.md) |
 | Slow delivery, couriers, outsourcing, stock errors, returns, digital goods, new countries | [ch05](chapters/ch05-fulfilment-logistics-and-returns.md) |
-| Is it profitable, order value, bundles, lifetime value | [ch06](chapters/ch06-margins-and-unit-economics.md) |
-| Launch, test order, peak season, drops, reference prices | [ch07](chapters/ch07-launch-readiness-and-peak-season.md) |
+| Is it profitable, order value, bundles, lifetime value, hidden costs | [ch06](chapters/ch06-margins-and-unit-economics.md) |
+| Launch, test order, peak season, off-peak promotion timing, owned channels, drops, reference prices | [ch07](chapters/ch07-launch-readiness-and-peak-season.md) |
 | Segments, cart recovery, automations, reading reports | [ch08](chapters/ch08-retention-and-automation.md) |
 | Quick rules | [cheatsheet](cheatsheet.md), [glossary](glossary.md) |
 
@@ -52,11 +52,11 @@ Diagnose first: what channel, what stage (pre-launch, running, peak), what is fa
 |---|---|---|
 | 01 | Operating model and platform choice | Marketplace vs store, total cost, payment methods, integrations and ERP, set-up, handover, owners, live selling |
 | 02 | Catalogue and product data | Roles, typed fields and reusable content, variants, collections, imports, retired products, search |
-| 03 | Product feeds and marketplace listings | Feed, identifiers, titles, labels, managers, verification, listing text and upkeep |
+| 03 | Product feeds and marketplace listings | Feed, identifiers, titles, labels, managers, verification, listing text and upkeep, keyword lists and placement, feed image fidelity |
 | 04 | Inventory, sourcing and cash | ABC, lean models, dropshipping checks, reorder point, staged validation, pre-orders |
 | 05 | Fulfilment, logistics and returns | Order path, stock accuracy, KPIs, abandonment reasons, couriers, outsourcing, omnichannel, countries, returns, digital goods |
-| 06 | Margins and unit economics | Contribution margin, order value, median thresholds, bumps, lifetime value |
-| 07 | Launch readiness and peak season | Review, test order, freeze, spikes, creator traffic, campaign phases, drops, reference price |
+| 06 | Margins and unit economics | Contribution margin, order value, median thresholds, bumps, lifetime value, hidden costs |
+| 07 | Launch readiness and peak season | Review, test order, freeze, spikes, creator traffic, campaign phases, drops, reference price, off-peak timing, owned channels |
 | 08 | Retention and automation | RFM, repeat rate, automation rules, recovery flows, consent, reading a funnel, product clustering |
 
 ## Scope and Limits

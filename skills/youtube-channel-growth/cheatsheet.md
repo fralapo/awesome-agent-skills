@@ -31,6 +31,19 @@
 - Live: announce, test, one audience-influenced moment, second person on chat, cut the replay (ch11).
 - Monetisation rules apply to the whole channel; re-used material needs your own analysis; permission is not enough (ch11).
 
+## Added rules (ch12 and small additions)
+- One weak piece does not harm a channel; judge the trend over many pieces: returning audience, topic popularity, rhythm (ch12.1; platform statement, re-check).
+- Improve the clarity of the promise (click rate) and whether it is kept (retention), not tricks (ch12.1).
+- Sources open at different stages: affiliate, list and a small product early, memberships once demand is shown; read the current panel, not an old guide (ch12.2).
+- Mix by size is a commercial opinion: test the next source only when the current one works (ch12.3).
+- Merchandise follows a community, never creates one; show it in use (ch12.5).
+- Say the affiliate link aloud, link early, use the disclosure setting; verify the current rules (ch12.6).
+- Keep discovery public, give members extras; define the split first (ch12.7).
+- Topic size sets the starting ceiling; describe the viewer by situation (ch01.6).
+- Optimise for the query; sources disagree on title length, so test on your phone (ch06.7).
+- Thumbnail: faithful, one idea; change the idea, not the colours (ch03.7).
+- Write strategy once, a brief per piece (ch05.8). Study about five similar shows before an audio show (ch10.11).
+
 ## Decision: which opening pattern (ch09)
 | Content | Try |
 |---|---|

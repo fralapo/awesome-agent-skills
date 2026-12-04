@@ -1,6 +1,6 @@
 ---
 name: digital-analytics-and-tracking
-description: "Evergreen practice of measuring digital marketing and products: business question to KPIs and comparisons; the event-based analytics model, campaign parameters, cross-domain; tag management, data layer, audit, server-side tagging; cart, purchase, lead and form tracking with store reconciliation; consent, cookies and data governance (Italy/EU theory); ad-platform conversion signals; credit versus cause and mix modelling; search and SEO reporting; churn, LTV, RFM; KPI design; CRM measurement; experiments; store, email, SMS, event, PR and social KPIs; data strategy and quality; reports and assistant-assisted analysis. Use when the user sets up, audits, reads or reports on tracking and analytics, or asks why two numbers disagree. Labels evidence level. No legal advice; running campaigns goes to paid-media-management and conversion-and-paid-growth; SEO work goes to seo-practice."
+description: "Evergreen practice of measuring digital marketing and products: business question to KPIs and comparisons; the event-based analytics model, campaign parameters, cross-domain; tag management, data layer, audit, server-side tagging; cart, purchase, lead and form tracking with store reconciliation; consent, cookies and data governance (Italy/EU theory); ad-platform conversion signals; credit versus cause and mix modelling; search and SEO reporting; churn, LTV, RFM; KPI design; CRM measurement; experiments; store, email, SMS, event, PR and social KPIs; data strategy and quality; click-parameter trigger conditions, checkout step numbering, mix-model inputs, LTV curves; reports and assistant-assisted analysis. Use when the user sets up, audits, reads or reports on tracking and analytics, or asks why two numbers disagree. Labels evidence level. No legal advice; running campaigns goes to paid-media-management and conversion-and-paid-growth; SEO work goes to seo-practice."
 allowed-tools: Read
 argument-hint: [tracking problem, report, metric, or chapter number]
 ---
@@ -74,6 +74,11 @@ Diagnose first: what decision depends on the number, which system produced it, w
 | Audience and usage figures, podcast, virtual platforms, outdoor | [ch16](chapters/ch16-event-pr-and-brand-measurement.md) (16.6) | ch07 |
 | Data strategy, data quality, architecture, measurement plan | [ch21](chapters/ch21-data-strategy-quality-and-operating-models.md) | ch13, ch19 |
 | Cookies, browser policy, untracked share, server-side outline, retiring a platform | [ch22](chapters/ch22-cookies-browser-policy-and-platform-lifecycle.md) | ch05, ch06 |
+| Ad traffic by click-parameter conditions, automatic versus manual tagging | [ch02](chapters/ch02-analytics-platform-model-events-users-sessions-channels.md) (2.12) | ch03 |
+| Checkout step numbering, platform form versus landing-page conversion | [ch04](chapters/ch04-ecommerce-and-lead-tracking.md) (4.10, 4.11) | ch06 |
+| Consent platform order, accept-all and reject-all preview test | [ch05](chapters/ch05-consent-privacy-and-data-governance.md) (5.9) | ch03 |
+| Mix-model inputs, generalising tested lift | [ch07](chapters/ch07-attribution-incrementality-and-mix-modelling.md) (7.10) | ch12 |
+| LTV curve by first source or launch week | [ch11](chapters/ch11-customer-analytics-retention-ltv-and-referral.md) (11.17) | ch02 |
 | Quick checks and formulas | [cheatsheet](cheatsheet.md) | glossary |
 
 ## The Core Principles (recurrence order)
@@ -139,6 +144,7 @@ Diagnose first: what decision depends on the number, which system produced it, w
 
 - **Cart events, lead steps, offline events**: ch04 (4.8, 4.9). **Automated bidding signals**: ch06 (6.11). **Model families, Shapley, adstock, mix modelling**: ch07 (7.8, 7.9). **Low-volume blocks, early fatigue sign**: ch08 (8.9).
 - **Weekly video review, hits and misses**: ch09 (9.16). **Indexing, competing pages, analysis sequence**: ch10 (10.14). **Retention set, effort score**: ch11 (11.16). **Assistant analysis of exports**: ch13 (13.9). **Payment methods, peak period**: ch14 (14.6). **SMS, frequency**: ch15 (15.5). **Audience figures, offline media**: ch16 (16.6).
+- **Click-parameter conditions**: ch02 (2.12). **Checkout step numbering, instant form versus landing page**: ch04 (4.10, 4.11). **Consent order and preview test**: ch05 (5.9). **Mix-model inputs, generalising lift**: ch07 (7.10). **LTV curve**: ch11 (11.17).
 - **Data strategy, quality, operating models**: ch21. **Cookies, browser policy, untracked share, platform retirement**: ch22.
 
 ## Related Skills

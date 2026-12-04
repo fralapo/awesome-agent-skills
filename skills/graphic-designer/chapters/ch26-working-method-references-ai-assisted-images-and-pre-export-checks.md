@@ -74,6 +74,25 @@ Evidence labels: primary-source, platform-statement, vendor-benchmark, practitio
 - **Palette from the brand**: start from the client's logo colour, then a supporting colour, an accent for actions and two neutrals; name each colour, record its hex value and its use ("orange only for buttons") in one place; apply it to three different materials (a post, a presentation, a flyer): if it works unchanged it is a palette rather than a selection. (practitioner)
 - **Image as content**: images should show what words explain poorly, and one large image usually works better than several small ones, all from the same visual family. (general)
 
+## 26.8b Brand Kit as the Working Version of the Guidelines
+- **Principle**: Brand guidelines govern how an identity is applied (approved palettes, typefaces and layouts) so every touchpoint conveys the same message; consistency across pieces then comes from stored styles, not from memory. A brand kit is the working version of those guidelines, and a generated image is not a brand system. (practitioner; kit features are tool-specific and change over time)
+- **Moves**:
+  1. Collect the client's official fonts and colours and the logo in three variants (colour, white, black), as PNG for flexible use and SVG for scalable print use.
+  2. Define the palette with roles (primary, secondary, neutral) and two fonts with defined title, subtitle and body styles.
+  3. Save them with two or three templates in the shared kit; where the tool allows it, restrict non-designers to the approved choices.
+  4. Where images are generated, keep palette and style consistent and a base set of saved prompts, but define grid, typography and usage rules separately; the generator does not supply them.
+- **Does not hold when**: the identity is still being designed; the kit follows the approved guidelines, it does not replace them (`art-director`).
+
+## 26.8c Design Thinking Applied to a Poster
+- **Principle**: Design thinking is a cycle of five phases (empathise, define, ideate, prototype, test) that can repeat or overlap; it puts what people want first, then checks feasibility and viability. (general; other frameworks use other names, the logic is the same: understand before drawing)
+- **Moves**:
+  1. Empathise: observe the viewer's situation, meaning where the poster is seen and for how long.
+  2. Define the problem in one sentence.
+  3. Ideate three different directions as sketches.
+  4. Prototype quick rough drafts.
+  5. Test them with a few viewers and go back a phase when the test shows the problem was misframed.
+- **Does not hold when**: the brief and direction are already fixed and approved; then use only the prototype and test phases (ch01, ch07). Problem framing as a discipline belongs to `creative-director`.
+
 ## 26.9 Pre-Export Check
 A short technical checklist before export catches most avoidable errors (general; thresholds are set in ch22 and ch23, the checklist is a reminder, not a substitute for the specification):
 1. Text contrast against the minimum thresholds, checked behind the text.

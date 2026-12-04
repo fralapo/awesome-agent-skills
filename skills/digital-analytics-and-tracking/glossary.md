@@ -89,3 +89,10 @@
 **Shapley value** — average marginal contribution of a channel across all orders of joining (ch07)
 **Untracked share** — part of real sales the analytics tool does not record (ch22)
 **Value event** — the event closest to business value used as optimisation target (ch06)
+
+Added later (alphabetical):
+
+**Instant form** — a lead form held inside an ad platform, so the conversion is recorded there and not on the site (ch04)
+**LTV curve** — cumulative value of a customer group over time since first contact, by first source or launch week (ch11)
+**Manual overwrite (tagging)** — setting that lets manual campaign parameters replace automatic click tagging values (ch02)
+**Step numbering (checkout)** — the fixed numbers given to checkout steps before tracking; changing them splits the history (ch04)

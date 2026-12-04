@@ -116,3 +116,33 @@ Concrete, repeatable techniques. Each entry: When to use / How / Trade-offs.
 **When**: a talk that must change behaviour.
 **How**: who I help; the problem they recognise; my story with failures; old versus new; the framework; three do and three do not; call to action. See ch16.
 **Trade-offs**: longer than a pitch; needs an honest personal story.
+
+## Recorded Rehearsal and Two-Step Debrief
+**When**: preparing a talk and reviewing it afterwards.
+**How**: short recorded sessions over weeks, listening for pace, pauses and fillers; memorise the opening and the structure only; within hours write three things that went well and three to improve (feelings first, then structure and results); collect feedback now and one or two weeks later; end with one owned, dated improvement. See ch17.
+**Trade-offs**: costs calendar time; for a short talk one recorded run and the three-and-three note are enough.
+
+## Pause, Count Fillers, Fall at the End
+**When**: delivery habits that undercut authority.
+**How**: record two minutes unscripted; place one deliberate pause after each key point; count fillers and act only when they cluster; end statements on a falling tone; hold gaze for one thought; close with one idea and one action. See ch18.
+**Trade-offs**: over-managed delivery looks staged; a falling ending can sound blunt in a rapport chat.
+
+## Tough-Question Sequence
+**When**: Q&A, interviews, hostile or ambiguous questions.
+**How**: anticipate; pause two to three seconds; restate; answer in point, reason, example, point; stop. "I don't know" comes with a time or channel for the follow-up. See ch19.
+**Trade-offs**: restating every question slows the room; restating only to dodge reads as evasion.
+
+## Script for the Ear
+**When**: podcast, audio, voice-over or any spoken text.
+**How**: hook, promise, at most three points each with an example, recap, one call to action; short sentences, round numbers, spoken signposts; read aloud and rewrite what trips you. See ch19.
+**Trade-offs**: a full script can sound read; an outline can ramble.
+
+## Camera-Ready Call Routine
+**When**: video or audio calls with clients or audiences.
+**How**: run a fixed technical checklist before; look at the lens at key moments; give pauses a visual signal and allow for audio delay; build low-effort participation (chat reply, rating, named people) before open questions; close with one clear request. See ch20.
+**Trade-offs**: over-signalling sounds mechanical; too many polls turns a talk into a workshop.
+
+## Phrase Sets for Work English
+**When**: calls and meetings in a second language.
+**How**: aim to be understood the first time; choose five real situations and learn two phrases for each; prepare one set per function (open, repeat, confirm, take the floor, clarify, buy time, close); keep repair phrases ready; practise a few high-impact sounds in short repeated sessions. See ch21.
+**Trade-offs**: memorised chunks sound stiff if over-used.

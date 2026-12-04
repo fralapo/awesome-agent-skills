@@ -58,13 +58,19 @@
 
 **Note and vote** — write silently, vote silently, then decider chooses (ch03, ch05)
 
+**Nominal group** — individuals write ideas alone, then share and vote; reported to outperform free group brainstorming (ch06)
+
 **Objective** — short, concrete, action-oriented, inspiring goal (ch05)
 
 **Parking lot** — visible list of deferred topics with owner and return time (ch04)
 
+**Production blocking** — idea loss in a group because only one person can speak at a time; a reason for silent, simultaneous writing (ch06)
+
 **Priming** — deliberate pre-session routine for the facilitator's own state (ch02)
 
 **Sailboat** — retro exercise: sail = what helps, anchor = what holds back (ch05)
+
+**Six thinking hats** — a discussion structure with one thinking mode at a time (process, facts, feelings, caution, optimism, alternatives); a conversation aid, not a quality check (ch06)
 
 **Solution sketch** — anonymous three-panel self-explanatory concept poster (ch06)
 

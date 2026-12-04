@@ -8,7 +8,7 @@ After the talk comes the room: audience questions, a hostile challenge, a team o
 - **How it works**: Anticipating turns surprise into rehearsal (ch08, weighted-bat rehearsal). Restating buys time and moves the question onto ground you can handle. A fixed answer structure keeps the answer short.
 - **Moves**:
   1. **Anticipate**: list likely hard questions and rehearse the answers aloud.
-  2. **Pause** two to three seconds (practitioner), then answer or restate.
+  2. **Pause** two to three seconds (three if in doubt; practitioner), then answer or restate.
   3. **Restate** in your own words: "If I understand correctly, you are asking whether..." Then answer on the merits.
   4. **Structure the answer**: point, reason, example, point (PREP); for experience questions, situation, task, action, result (STAR). In content questions: first sentence answers, then the reason, then an example. Then stop.
   5. **Ask why it matters** to the questioner, or ask the room who has experience with it.
@@ -59,7 +59,7 @@ After the talk comes the room: audience questions, a hostile challenge, a team o
 - **Moves**:
   - Learn the host's style (listen to a few episodes), agree the topics and the takeaway in advance, prepare three or four key points and a few stories; learn examples rather than answers.
   - Rehearse aloud with a friend who asks surprise questions. Use a dedicated headset and microphone.
-  - Divide the time into a limited number of main messages, each with one example. Answer the question that was asked, then stop. Go deeper only if asked. The last thing said is the one that stays, so end on a clear message.
+  - Divide the time into a limited number of main messages, each with one example. Answer the question that was asked, then stop. Go deeper only if asked. End on a clear message (ch18.8).
   - With a live countdown, agree a signal with the host in advance.
 - **Evidence**: practitioner. Structure helps make answers comparable, a finding from job-interview research applied here by analogy.
 - **Does not hold when**: the interview is a hostile one; then use ch16.
@@ -78,7 +78,7 @@ After the talk comes the room: audience questions, a hostile challenge, a team o
 
 ## 19.9 Scripts for the ear (spoken and audio formats)
 - **Principle**: Writing for the ear differs from writing for the page: the listener cannot go back, so sentences must be short, concrete and easy to follow the first time.
-- **How it works**: Recaps and signposts do the work that headings do on a page.
+- **How it works**: Recaps and signposts do the work that headings do on a page. This differs from the written advice in ch11 (roadmap sentences can usually be deleted): a reader can scan back and a listener cannot, so spoken signposts earn their place while written ones often do not.
 - **Moves**:
   - One idea per sentence, concrete words, a subject close to its verb. Round numbers ("almost a third"). Repeat the key concept once, since repetition helps a listener who has just looked away. Address one listener, not "everyone". Read each script aloud and rewrite any sentence that trips you.
   - **Monologue format**: a hook, a promise, at most three points each with an example or story, a recap and one call to action. Use signposts ("later we will see the strangest case"). Keep one clear call to action, not several.

@@ -1,6 +1,6 @@
 ---
 name: crypto-and-digital-assets
-description: "Conceptual knowledge of crypto-assets, not advice and not forecasts: blockchain, UTXO and account models, consensus and forks, Bitcoin issuance and mining, wallets and custody, Lightning, exchange and lender failures as case cards, notes and funds versus the asset, digital money as claim versus bearer value, DeFi (stablecoin pegs, market makers, liquidation, staking), smart contracts, oracles, dapps, DAOs and degrees of decentralisation, NFTs and token-based games or loyalty programmes, derivatives and on-chain metrics with cycle claims as hypotheses, valuation without cash flows, token launch controls, risk sizing, tax concepts (dated Italy/EU snapshot 2026-12-04) and scams. Use when asked how a crypto or web3 mechanism works, what a risk is, how to test a claim, how custody compares, or how a failure or launch happened. No recommendations, no price forecasts; Italian filing detail goes to personal-finance-italy."
+description: "Conceptual knowledge of crypto-assets, not advice and not forecasts: blockchain, UTXO and account models, consensus and forks, Bitcoin issuance and mining, wallets and custody, Lightning, exchange and lender failures as case cards, notes and funds versus the asset, digital money as claim versus bearer value, DeFi (stablecoin pegs, market makers, liquidation, staking), smart contracts, oracles, dapps, DAOs and degrees of decentralisation, NFTs and token-based games or loyalty programmes, derivatives and on-chain metrics with cycle claims as hypotheses, analysis frames, valuation without cash flows, token launch controls, risk sizing, tax concepts (dated Italy/EU snapshot 2026-12-04) and scams. Use when asked how a crypto or web3 mechanism works, what a risk is, how to test a claim, how custody compares, or how a failure or launch happened. No recommendations, no price forecasts; Italian filing detail goes to personal-finance-italy."
 allowed-tools:
   - Read
   - Grep
@@ -8,7 +8,7 @@ argument-hint: [mechanism, risk, claim to test, case, token launch, or chapter n
 ---
 
 # Crypto-Assets and Digital Assets
-**Chapters**: 15 | **Corpus**: a synthesis of theoretical material on crypto-assets and digital finance | **Generated**: 2026-11-14 | **Extended**: 2026-12-04
+**Chapters**: 16 | **Corpus**: a synthesis of theoretical material on crypto-assets and digital finance | **Generated**: 2026-11-14 | **Extended**: 2026-12-04
 
 ## Role and Boundaries
 
@@ -52,6 +52,8 @@ Diagnose first: is the question a mechanism, a risk comparison, a claim to test,
 | Token launches, mint and freeze controls, pool depth, insiders and snipers, creator fees, unlocks | [ch13](chapters/ch13-token-launches-memecoins-and-insider-advantage.md) | ch07, ch10 |
 | Smart contracts, oracles, dapps, DAOs, "is it really decentralised?", TVL, signing risks | [ch14](chapters/ch14-smart-contracts-oracles-daos-and-degrees-of-decentralisation.md) | ch07, ch10 |
 | NFTs, checking a contract address, play-to-earn, token-based loyalty or phygital projects | [ch15](chapters/ch15-nfts-tokenised-items-and-token-based-rewards.md) | ch14, ch10 |
+| Fundamentals versus timing, defining the trend, long-term holding argument, investment versus trading capital, correlation in sell-offs | [ch16](chapters/ch16-analysis-frames-fundamentals-trend-cycles-and-stress-correlation.md) | ch08, ch11 |
+| Legal status of a DAO, who is liable | [ch14](chapters/ch14-smart-contracts-oracles-daos-and-degrees-of-decentralisation.md) section 14.12 | `business-law-basics-italy` |
 | Proof of work vs stake, node roles, forks | [ch01](chapters/ch01-blockchain-ledgers-and-utxo.md) section 1.9 | ch02 |
 | Quick lookup | [cheatsheet.md](cheatsheet.md), [patterns.md](patterns.md), [glossary.md](glossary.md) | |
 
@@ -92,6 +94,7 @@ Diagnose first: is the question a mechanism, a risk comparison, a claim to test,
 13. [Token launches, memecoins and insider advantage](chapters/ch13-token-launches-memecoins-and-insider-advantage.md)
 14. [Smart contracts, oracles, dapps, DAOs and degrees of decentralisation](chapters/ch14-smart-contracts-oracles-daos-and-degrees-of-decentralisation.md)
 15. [NFTs, tokenised items and token-based rewards](chapters/ch15-nfts-tokenised-items-and-token-based-rewards.md)
+16. [Analysis frames: fundamentals, trend, cycles, capital separation and stress correlation](chapters/ch16-analysis-frames-fundamentals-trend-cycles-and-stress-correlation.md)
 
 ## Topic Index
 
@@ -145,6 +148,11 @@ Diagnose first: is the question a mechanism, a risk comparison, a claim to test,
 - **Loyalty and phygital projects, benefit before technology** -> ch15
 - **Stablecoin backing types** -> ch07 (7.10)
 - **Payment requests in crypto, look-alike transfers** -> ch10 (10.12)
+- **Fundamental versus technical reading, timing versus selection** -> ch16
+- **Trend definition, cycles as past phases, "months to the top" claims** -> ch16, ch11
+- **Investment capital versus trading capital, long-term holding driver** -> ch16, ch11
+- **Correlation in stress, diversification across crypto-assets** -> ch16, ch08
+- **Legal status of a DAO, entity and liability** -> ch14 (14.12)
 
 ## Related Skills
 
